@@ -147,14 +147,16 @@ function levelsScreen(cat, size = store.settings.size || 15) {
 
 // Play
 
-function playScreen(p, again = false) {
+/** Plays a puzzle. `game` picks up one already in progress, undo and all. */
+function playScreen(p, again = false, game = null) {
   const saved = store.play(p.id);
   if (store.done[p.id] && !saved && !again) return finishedScreen(p);
 
-  const game = new Game(p, saved && saved.marks);
-  if (saved) game.jump(saved.x, saved.y);
+  if (!game) {
+    game = new Game(p, saved && saved.marks);
+    if (saved) game.jump(saved.x, saved.y);
+  }
   const board = new Board(game);
-  const used = { hints: saved ? saved.hints : 0, checks: saved ? saved.checks : 0 };
   const back = () => levelsScreen(p.cat, p.n);
 
   // Time only runs while the puzzle is on screen.
@@ -164,7 +166,7 @@ function playScreen(p, again = false) {
 
   const save = () => {
     if (game.marks.some((v) => v)) {
-      store.savePlay(p.id, { marks: game.marks.join(''), ms: elapsed(), ...used, x: game.x, y: game.y });
+      store.savePlay(p.id, { marks: game.marks.join(''), ms: elapsed(), x: game.x, y: game.y });
       if (!store.working) say("Progress can't be saved on this device");
     } else if (store.play(p.id)) store.forgetPlay(p.id);
   };
@@ -177,9 +179,9 @@ function playScreen(p, again = false) {
     quiet = setTimeout(() => { status.textContent = ''; }, ms);
   }
 
-  const tool = (name, label, act) => h('button', { onclick: act }, icon(name), label);
-  const undoButton = tool('undo', 'Undo', () => step(game.undo()));
-  const redoButton = tool('redo', 'Redo', () => step(game.redo()));
+  // These sit in the top bar, as far from both thumbs as they can be.
+  const undoButton = h('button', { 'aria-label': 'Undo', onclick: () => step(game.undo()) }, icon('undo'));
+  const redoButton = h('button', { 'aria-label': 'Redo', onclick: () => step(game.redo()) }, icon('redo'));
   const refreshTools = () => {
     undoButton.setAttribute('aria-disabled', String(!game.past.length));
     redoButton.setAttribute('aria-disabled', String(!game.future.length));
@@ -216,31 +218,11 @@ function playScreen(p, again = false) {
     },
     onKey(key, shift) {
       if (key === 'z') step(shift ? game.redo() : game.undo());
-      else if (key === 'h') hint();
-      else if (key === 'c') check();
       else if (key === 'Escape') back();
       else return false;
       return true;
     },
   };
-
-  function hint() {
-    const found = game.hint;
-    if (!found || found.kind === 'done') return;
-    used.hints++;
-    const where = found.line < p.n ? `Row ${found.line + 1}` : `Column ${found.line - p.n + 1}`;
-    board.showHint(found.line);
-    if (found.kind === 'mistake') say(`${where} has a mistake`);
-    else say(found.fills ? `${where} has a square you can fill` : `${where} has a square you can cross out`);
-    save();
-  }
-  function check() {
-    const wrong = game.mistakes;
-    used.checks++;
-    board.flagWrong(wrong);
-    say(wrong.length ? `${wrong.length} ${wrong.length === 1 ? 'square is' : 'squares are'} wrong` : 'No mistakes so far');
-    save();
-  }
 
   const pad = createPad({
     onMove: actions.onMove,
@@ -251,15 +233,21 @@ function playScreen(p, again = false) {
     createMarkButton({ mark: CROSS, label: 'X', name: 'Mark with an X', ...actions }),
     createMarkButton({ mark: FILL, label: 'Fill', name: 'Fill square', ...actions }),
   ];
-  const tools = h('div', { class: 'tools' }, undoButton, redoButton, tool('hint', 'Hint', hint), tool('check', 'Check', check));
   const controls = h('div', { class: `controls${store.settings.lefty ? ' lefty' : ''}` },
-    pad.element, h('div', { class: 'marks' }, buttons.map((b) => b.element)));
+    pad.element,
+    h('div', { class: 'side' }, board.mini, h('div', { class: 'marks' }, buttons.map((b) => b.element))));
   const stage = h('div', { class: 'stage' }, board.root);
-  const bar = h('header', { class: 'bar' },
+  const openSettings = () => {
+    // Leaving the screen ends this round, so note now whether to come back to it.
+    const unfinished = over ? null : game;
+    settingsScreen(() => playScreen(p, again, unfinished));
+  };
+  const bar = h('header', { class: 'bar playing' },
     h('button', { 'aria-label': 'Levels', onclick: back }, icon('back')),
     h('h1', null, categoryName(p.cat), h('small', null, `${sizeName(p.n)} level ${p.level}`)),
-    h('button', { 'aria-label': 'Settings', onclick: () => settingsScreen(() => playScreen(p, again)) }, icon('settings')));
-  const screen = h('main', { class: 'screen play' }, bar, stage, status, tools, controls);
+    undoButton, redoButton,
+    h('button', { 'aria-label': 'Settings', onclick: openSettings }, icon('settings')));
+  const screen = h('main', { class: 'screen play' }, bar, stage, status, controls);
 
   // Tapping the grid moves the cursor there. It never marks anything.
   board.root.addEventListener('pointerdown', (e) => {
@@ -284,17 +272,34 @@ function playScreen(p, again = false) {
   };
   document.addEventListener('visibilitychange', onHide);
 
-  // Gives the board as much room as it can while keeping the D-pad usable.
+  // Gives the board as much room as it can while keeping the controls usable.
   const layout = () => {
     const style = getComputedStyle(screen);
     const width = screen.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight);
     const height = screen.clientHeight - parseFloat(style.paddingTop) - parseFloat(style.paddingBottom);
     if (!width || !height) return;
-    const fixed = 48 + 26 + 50;
-    const boardHeight = board.fit(width - 12, height - fixed - 150);
-    const key = Math.max(38, Math.min(66, (height - fixed - boardHeight - 16) / 3, (width - 52) / 5.6));
-    controls.style.setProperty('--key', `${Math.floor(key)}px`);
-    controls.style.setProperty('--button', `${Math.round(Math.max(56, key * 1.3))}px`);
+    const bars = 48 + 26; // title and message line
+    const room = height - bars - board.fit(width - 12, height - bars - 200);
+    const key = Math.floor(Math.max(38, Math.min(66, (room - 66) / 3, (width - 52) / 5.6)));
+    const button = Math.round(Math.max(56, key * 1.3));
+
+    // The D-pad's middle sits 25 below the middle of the space. X and Fill line
+    // up with it, then drop a little if that gives the small picture more room.
+    const frame = 14;
+    const place = (stagger) => {
+      const marks = button + stagger;
+      const top = room / 2 + 25 - marks / 2;
+      const drop = Math.max(0, Math.min(16, room - top - marks - 10));
+      return { stagger, bottom: room - top - marks - drop, mini: top + drop - frame - 10 };
+    };
+    let side = place(36);
+    if (side.mini < 88) side = place(18);
+    // Whole screen pixels per square keep the small picture sharp.
+    const dpr = window.devicePixelRatio || 1;
+    const square = Math.floor((Math.min(128, side.mini) * dpr) / p.n) / dpr;
+    for (const [name, value] of Object.entries({
+      key, button, stagger: side.stagger, bottom: side.bottom, mini: square * p.n + frame,
+    })) controls.style.setProperty(`--${name}`, `${value}px`);
   };
   const watcher = new ResizeObserver(layout);
 
@@ -311,10 +316,11 @@ function playScreen(p, again = false) {
   function finish() {
     const ms = elapsed();
     stopPlaying();
-    store.finish(p.id, { ms, at: Date.now(), ...used });
+    store.finish(p.id, { ms, at: Date.now() });
     board.reveal();
     status.remove();
-    tools.remove();
+    undoButton.remove();
+    redoButton.remove();
     controls.replaceWith(finishPanel(p, ms));
   }
 

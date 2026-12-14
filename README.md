@@ -37,7 +37,7 @@ This stamps `sw.js` with a new version so phones pick up the change. Then push.
 
 | | |
 |---|---|
-| `js/engine.js` | Clues, line logic, solving, difficulty, hints. No page code. |
+| `js/engine.js` | Clues, line logic, solving, difficulty. No page code. |
 | `js/game.js` | One puzzle in play: cursor, painting runs, undo. No page code. |
 | `js/board.js` | Draws the grid and its animations |
 | `js/controls.js` | D-pad, Fill and X, keyboard |

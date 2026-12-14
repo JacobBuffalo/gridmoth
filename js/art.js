@@ -121,8 +121,6 @@ const SYMBOLS = {
   settings: '<path d="M4 7.5h8m6 0h2M4 16.5h2m6 0h8"/><circle cx="15" cy="7.5" r="2.6"/><circle cx="9" cy="16.5" r="2.6"/>',
   undo: '<path d="M8 5 3.5 9.5 8 14"/><path d="M4 9.5h10a5.5 5.5 0 0 1 0 11H9"/>',
   redo: '<path d="m16 5 4.5 4.5L16 14"/><path d="M20 9.5H10a5.5 5.5 0 0 0 0 11h5"/>',
-  hint: '<path d="M9.5 18h5M10.5 21h3"/><path d="M12 3a6.2 6.2 0 0 0-3.7 11.2c.8.6 1.2 1.2 1.2 1.8h5c0-.6.4-1.2 1.2-1.8A6.2 6.2 0 0 0 12 3z"/>',
-  check: '<path d="m5 12.5 4.8 4.8L19.5 7"/>',
   arrow: '<path class="solid" d="M12 8.5 17 15H7z"/>',
   next: '<path d="m9.5 5 7 7-7 7"/>',
 };

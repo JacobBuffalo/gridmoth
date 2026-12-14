@@ -143,7 +143,7 @@ test('every puzzle can be played to the end', () => {
       g.release();
     }
     ok(g.solved, `${p.id} never finished`);
-    equal(g.mistakes, [], `${p.id} mistakes`);
+    ok(!g.marks.some((_, i) => g.isWrong(i)), `${p.id} has a wrong square`);
   }
 });
 

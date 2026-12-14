@@ -71,6 +71,12 @@ a { color: inherit; }
 .bar h1 { font-weight: 650; line-height: 1.2; white-space: nowrap; }
 .bar h1 small { display: block; font-size: 13px; font-weight: 500; color: var(--muted); }
 
+/* While playing, undo and redo sit up here so a thumb can't hit them by accident. */
+.bar.playing { display: flex; text-align: left; padding-right: 4px; }
+.bar.playing h1 { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; font-size: 16px; }
+.bar.playing button { flex: none; width: 42px; }
+.bar.playing button[aria-disabled="true"] { opacity: .3; }
+
 .primary {
   display: block; width: 100%; min-height: 52px; padding: 12px 20px; border-radius: 14px;
   background: var(--ink); color: var(--paper); font-weight: 650;
@@ -128,15 +134,11 @@ a { color: inherit; }
 .play { touch-action: none; }
 .stage { flex: none; display: grid; justify-content: center; }
 .status { flex: none; height: 26px; padding: 0 12px; text-align: center; font-size: 15px; line-height: 26px; color: var(--text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.tools { flex: none; display: flex; justify-content: center; gap: 8px; height: 50px; }
-.tools button { display: grid; justify-items: center; align-content: center; gap: 1px; width: 72px; height: 50px; border-radius: 12px; font-size: 12px; font-weight: 600; }
-.tools button:active { background: var(--paper); }
-.tools button[aria-disabled="true"] { opacity: .35; }
 
 .controls { flex: 1; min-height: 0; display: flex; align-items: center; justify-content: space-evenly; }
 .controls.lefty { flex-direction: row-reverse; }
 
-.pad { position: relative; flex: none; width: calc(var(--key) * 3); height: calc(var(--key) * 3); touch-action: none; }
+.pad { position: relative; flex: none; width: calc(var(--key) * 3); height: calc(var(--key) * 3); margin-top: 50px; touch-action: none; }
 .arm, .hub { position: absolute; width: var(--key); height: var(--key); background: var(--pad); color: var(--pad-text); }
 .arm { display: grid; place-items: center; pointer-events: none; }
 .hub, .arm.up, .arm.down { left: var(--key); }
@@ -154,10 +156,13 @@ a { color: inherit; }
 .pad[data-direction="down"] .down .symbol, .pad[data-direction="left"] .left .symbol { color: var(--accent); scale: 1.35; }
 [data-theme="handheld"] .pad[data-direction] .symbol, [data-theme="classic"] .pad[data-direction] .symbol { color: var(--pad-text); }
 
+/* The small picture sits above X and Fill, like a picture-in-picture window. */
+.side { align-self: stretch; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 10px; padding-bottom: var(--bottom); }
+.mini { display: block; width: var(--mini); height: var(--mini); padding: 5px; border: 2px solid var(--ink); border-radius: 11px; background: var(--paper); image-rendering: pixelated; }
 .marks { display: flex; gap: 12px; }
 .mark { flex: none; width: var(--button); height: var(--button); border-radius: 50%; font-size: 17px; font-weight: 700; touch-action: none; transition: transform .08s; }
-.mark.fill { background: var(--ink); color: var(--paper); margin-bottom: 36px; }
-.mark.cross { border: 3px solid var(--ink); color: var(--ink); margin-top: 36px; font-size: 21px; }
+.mark.fill { background: var(--ink); color: var(--paper); margin-bottom: var(--stagger); }
+.mark.cross { border: 3px solid var(--ink); color: var(--ink); margin-top: var(--stagger); font-size: 21px; }
 .lefty .marks { flex-direction: row-reverse; }
 
 /* The board. Layers, back to front: paper, bands, clues and squares, lines, cursor. */
@@ -178,7 +183,6 @@ a { color: inherit; }
 .clue span { transition: opacity .25s; }
 .clue .done { opacity: .34; }
 .clue.col .wide { letter-spacing: -.06em; }
-.thumb { position: absolute; left: 2px; top: 2px; width: var(--thumb); height: var(--thumb); image-rendering: pixelated; border-radius: 3px; background: var(--paper); }
 
 .cells { display: grid; grid-template: repeat(var(--n), var(--cell)) / repeat(var(--n), var(--cell)); }
 .c { position: relative; display: block; }
@@ -226,13 +230,8 @@ a { color: inherit; }
 .bubble.nudge-left { margin-left: -22px; }
 [hidden] { display: none !important; }
 
-.hint-box { position: absolute; display: none; border: 3px solid var(--accent); border-radius: 6px; pointer-events: none; animation: breathe 1s ease-in-out 3; }
-.hint-box.row { display: block; left: 0; right: -2px; top: calc(var(--gh) + var(--i) * var(--cell) - 2px); height: calc(var(--cell) + 4px); }
-.hint-box.col { display: block; top: 0; bottom: -2px; left: calc(var(--gw) + var(--i) * var(--cell) - 2px); width: calc(var(--cell) + 4px); }
-@keyframes breathe { 50% { opacity: .35; } }
-
 /* The finish: color sweeps across and the picture slides to the middle. */
-.reveal .band, .reveal .cursor, .reveal .bubble, .reveal .hint-box, .reveal .thumb { display: none; }
+.reveal .band, .reveal .cursor, .reveal .bubble { display: none; }
 .reveal .clue { opacity: 0; transition: opacity .4s; }
 .reveal .lines { opacity: 0; }
 .reveal .cells, .reveal .paper, .reveal .lines { transform: translate(calc(var(--gw) / -2), calc(var(--gh) / -2)); transition: transform .6s .25s ease-in-out, opacity .5s; }

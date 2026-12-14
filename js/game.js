@@ -3,7 +3,7 @@
 //
 // Methods that change squares return a list of [index, before, after].
 
-import { CROSS, EMPTY, FILL, columns, mistakes, nextStep, runs } from './engine.js';
+import { CROSS, EMPTY, FILL, columns, runs } from './engine.js';
 
 export class Game {
   constructor(puzzle, marks) {
@@ -154,10 +154,6 @@ export class Game {
   }
 
   #goTo(i) { this.jump(i % this.n, (i / this.n) | 0); }
-
-  get mistakes() { return mistakes(this.puzzle.fill, this.n, this.marks); }
-
-  get hint() { return nextStep(this.puzzle.fill, this.n, this.marks); }
 
   isWrong(i) {
     const on = (this.puzzle.fill[(i / this.n) | 0] >> (i % this.n)) & 1;

@@ -59,6 +59,31 @@ await sleep(800);
 q('.arm.left').click();
 must(cursor()[0] === was[0] - 2, 'the pad answers a click alone');
 return 'taps count once, plain clicks work';
+//# layout
+const rect = (s) => q(s).getBoundingClientRect();
+const apart = (a, b) => Math.hypot(Math.max(0, b.left - a.right, a.left - b.right), Math.max(0, b.top - a.bottom, a.top - b.bottom));
+for (const control of ['.pad', '.mark.fill', '.mark.cross']) {
+  must(apart(rect('[aria-label="Undo"]'), rect(control)) > 250, `undo is far from ${control}`);
+}
+must(q('.bar h1').scrollWidth <= q('.bar h1').clientWidth, 'the title fits');
+const mini = q('.mini');
+must(rect('.mini').width >= 80, 'the small picture is big enough');
+must(rect('.mini').top >= rect('.board').bottom && rect('.mini').bottom <= rect('.mark.fill').top, 'the small picture has its own space');
+const pixels = mini.getContext('2d').getImageData(0, 0, 20, 20).data;
+const cells20 = [...document.querySelectorAll('.cells .c')];
+must(cells20.every((c, i) => (pixels[i * 4 + 3] > 0) === (c.classList.contains('f') && !c.classList.contains('gone'))), 'the small picture matches the board');
+return `small picture ${Math.round(rect('.mini').width)} wide, undo ${Math.round(apart(rect('[aria-label="Undo"]'), rect('.pad')))} from the D-pad`;
+//# undo-after-settings
+const held = filled();
+q('[aria-label="Settings"]').click();
+q('[aria-label="Back"]').click();
+await sleep(200);
+must(filled() === held, 'marks survive a trip to settings');
+q('[aria-label="Undo"]').click();
+must(filled() !== held, 'undo still works after settings');
+q('[aria-label="Redo"]').click();
+must(filled() === held, 'redo puts it back');
+return 'undo history survives a trip to settings';
 //# reload
 const marks = filled();
 q('.bar button').click();
@@ -70,7 +95,7 @@ must(filled() === marks, 'marks came back');
 must(!document.querySelector('.c.in'), 'loaded marks stay still');
 return `${marks} marks restored`;
 //# every-puzzle
-const source = await (await fetch('/tests/browser/play.js')).text();
+const source = await (await fetch('tests/browser/play.js')).text();
 return await new Function(`return (async () => {${source}})()`)();
 //# settings
 await sleep(300);

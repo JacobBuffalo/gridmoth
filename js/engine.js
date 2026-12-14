@@ -1,4 +1,4 @@
-// Puzzle engine: clues, line logic, solving, difficulty and hints.
+// Puzzle engine: clues, line logic, solving and difficulty.
 //
 // A line is a bitmask: bit 0 is the leftmost square of a row or the top square
 // of a column. This file is shared by the app, the workshop and the tests, so
@@ -7,12 +7,6 @@
 export const EMPTY = 0;
 export const FILL = 1;
 export const CROSS = 2;
-
-const bits = (m) => {
-  let c = 0;
-  while (m) { m &= m - 1; c++; }
-  return c;
-};
 
 /** Lengths of the filled runs in a line. A blank line gives []. */
 export function runs(mask, n) {
@@ -223,58 +217,4 @@ export function rate(rows, n) {
     rounds++;
   }
   return { score: Math.round(score * 10) / 10, rounds, tricky };
-}
-
-/** Squares that disagree with the picture: wrong fills and wrong crosses. */
-export function mistakes(rows, n, marks) {
-  const out = [];
-  for (let i = 0; i < n * n; i++) {
-    const on = (rows[(i / n) | 0] >> (i % n)) & 1;
-    if ((marks[i] === FILL && !on) || (marks[i] === CROSS && on)) out.push(i);
-  }
-  return out;
-}
-
-/**
- * Points at a line worth looking at, without giving the answer away.
- * Returns {kind: 'mistake' | 'step', line, ...} or {kind: 'done'}. `line`
- * counts rows first, then columns.
- */
-export function nextStep(rows, n, marks) {
-  const answer = [...rows, ...columns(rows, n)];
-  const clues = answer.map((m) => runs(m, n));
-  const wrong = mistakes(rows, n, marks);
-  if (wrong.length) return { kind: 'mistake', line: (wrong[0] / n) | 0, squares: wrong.length };
-
-  const known = new Known(n);
-  for (let y = 0; y < n; y++) {
-    let fill = 0;
-    let cross = 0;
-    for (let x = 0; x < n; x++) {
-      if (marks[y * n + x] === FILL) fill |= 1 << x;
-      else if (marks[y * n + x] === CROSS) cross |= 1 << x;
-    }
-    known.add(y, fill, cross);
-  }
-  if (rows.every((r, y) => known.filled[y] === r)) return { kind: 'done' };
-
-  // Many people never cross out the blanks of a finished line. They still
-  // know those squares are blank, so the hint should too.
-  answer.forEach((m, i) => {
-    if (known.filled[i] === m) known.add(i, 0, known.full & ~m & ~known.crossed[i]);
-  });
-
-  for (const logic of [overlap, deduce]) {
-    let best = null;
-    for (let i = 0; i < 2 * n; i++) {
-      if (known.lineDone(i)) continue;
-      const r = logic(n, clues[i], known.filled[i], known.crossed[i]);
-      const fills = bits(r.filled & ~known.filled[i]);
-      const crosses = bits(r.crossed & ~known.crossed[i]);
-      const gain = fills * 10 + crosses;
-      if (gain && (!best || gain > best.gain)) best = { kind: 'step', line: i, fills, crosses, gain };
-    }
-    if (best) return best;
-  }
-  return null;
 }

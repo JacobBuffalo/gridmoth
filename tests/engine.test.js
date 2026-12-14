@@ -1,5 +1,5 @@
 import {
-  CROSS, FILL, columns, deduce, lineClues, mistakes, nextStep, overlap, rate, runs, solve,
+  deduce, lineClues, overlap, rate, runs, solve,
 } from '../js/engine.js';
 import { equal, ok, random, report, test } from './check.js';
 
@@ -107,40 +107,6 @@ test('a heart solves, a diagonal needs guessing', () => {
 test('a full grid is easier than a heart', () => {
   const full = Array(7).fill(127);
   ok(rate(full, 7).score < rate(HEART, 7).score, 'scores');
-});
-
-test('mistakes finds wrong fills and wrong crosses only', () => {
-  const marks = Array(49).fill(0);
-  marks[0] = FILL;
-  marks[1] = CROSS;
-  marks[2] = FILL;
-  marks[3] = CROSS;
-  equal(mistakes(HEART, 7, marks), [0, 1]);
-  equal(nextStep(HEART, 7, marks).kind, 'mistake');
-});
-
-test('following hints always finishes the puzzle', () => {
-  const n = 7;
-  const marks = Array(49).fill(0);
-  const answer = [...HEART, ...columns(HEART, n)];
-  for (let t = 0; t < 99; t++) {
-    const step = nextStep(HEART, n, marks);
-    if (step.kind === 'done') return;
-    equal(step.kind, 'step');
-    const i = step.line;
-    for (let k = 0; k < n; k++) {
-      const at = i < n ? i * n + k : k * n + (i - n);
-      marks[at] = (answer[i] >> k) & 1 ? FILL : CROSS;
-    }
-  }
-  throw new Error('never finished');
-});
-
-test('a finished line needs no crosses before the hint moves on', () => {
-  const marks = Array(49).fill(0);
-  for (let x = 0; x < 7; x++) marks[7 + x] = FILL;
-  const step = nextStep(HEART, 7, marks);
-  ok(step.line !== 1, 'hint pointed at the finished row');
 });
 
 report('engine');

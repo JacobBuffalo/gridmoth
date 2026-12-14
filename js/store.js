@@ -19,7 +19,7 @@ const read = (key) => {
 class Store {
   constructor() {
     const saved = read(STATE) || {};
-    /** Finished puzzles: id -> {ms, at, hints, checks}. */
+    /** Finished puzzles: id -> {ms, at}. */
     this.done = saved.done || {};
     /** The puzzle to offer under Continue. */
     this.last = saved.last || null;
@@ -46,7 +46,7 @@ class Store {
     this.save();
   }
 
-  /** An unfinished game: {marks, ms, hints, checks, x, y} or null. */
+  /** An unfinished game: {marks, ms, x, y} or null. */
   play(id) { return read(PLAY + id); }
 
   savePlay(id, play) {

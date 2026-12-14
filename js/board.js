@@ -34,12 +34,14 @@ export class Board {
       (clue.length ? clue : [0]).forEach((v) => { make(v > 9 ? 'wide' : '', line, 'span').textContent = v; });
       return line;
     });
-    this.thumb = make('thumb', this.root, 'canvas');
-    this.thumb.width = this.thumb.height = n;
+    // The whole picture so far, small. The play screen decides where it goes.
+    this.mini = make('mini', null, 'canvas');
+    this.mini.width = this.mini.height = n;
+    this.mini.setAttribute('role', 'img');
+    this.mini.setAttribute('aria-label', 'Your picture so far');
     const cells = make('cells', this.root);
     this.cells = Array.from({ length: n * n }, () => make('c', cells, 'i'));
     this.lines = svgNode('svg', { class: 'lines', 'aria-hidden': 'true' }, this.root);
-    this.hintBox = make('hint-box', this.root);
     this.cursor = make('cursor', this.root);
     this.bubble = make('bubble', this.root);
     this.bubble.hidden = true;
@@ -77,9 +79,6 @@ export class Board {
     style.setProperty('--gw', `${s.gw}px`);
     style.setProperty('--gh', `${s.gh}px`);
     style.setProperty('--clue-size', `${s.font}px`);
-    const thumb = Math.min(s.gw, s.gh) - 10;
-    style.setProperty('--thumb', `${thumb}px`);
-    this.thumb.hidden = thumb < 26;
 
     const size = n * cell;
     this.lines.setAttribute('viewBox', `0 0 ${size} ${size}`);
@@ -108,13 +107,13 @@ export class Board {
     this.matched = new Set(game.clues.keys());
     for (const i of this.matched) if (!game.lineMatches(i)) this.matched.delete(i);
     game.clues.forEach((_, i) => this.#drawClue(i));
-    this.drawThumb();
+    this.drawMini();
     this.moveCursor(true);
   }
 
-  drawThumb() {
+  drawMini() {
     const { n, marks } = this.game;
-    const g = this.thumb.getContext('2d');
+    const g = this.mini.getContext('2d');
     g.clearRect(0, 0, n, n);
     g.fillStyle = getComputedStyle(document.documentElement).getPropertyValue('--ink');
     marks.forEach((v, i) => { if (v === FILL) g.fillRect(i % n, (i / n) | 0, 1, 1); });
@@ -146,8 +145,7 @@ export class Board {
       if (matches) this.matched.add(i);
       else this.matched.delete(i);
     }
-    this.drawThumb();
-    this.showHint(null);
+    this.drawMini();
   }
 
   #ripple(i) {
@@ -176,13 +174,6 @@ export class Board {
     this.bubble.textContent = length;
     this.bubble.classList.toggle('below', y < 2);
     this.bubble.classList.toggle('nudge-left', x === n - 1);
-  }
-
-  /** Outlines a whole line, or clears the outline when given null. */
-  showHint(line) {
-    const { n } = this.game;
-    this.hintBox.className = `hint-box${line === null ? '' : line < n ? ' row' : ' col'}`;
-    if (line !== null) this.hintBox.style.setProperty('--i', line % n);
   }
 
   flagWrong(squares) {

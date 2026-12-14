@@ -1,6 +1,6 @@
 // Checks every puzzle in data/puzzles.json, including that a person can finish
 // it without guessing.
-import { CROSS, FILL, columns, lineClues, nextStep, rate, solve } from '../js/engine.js';
+import { lineClues, rate, solve } from '../js/engine.js';
 import { equal, ok, report, test } from './check.js';
 
 const PER_SIZE = 43;
@@ -51,23 +51,6 @@ test('clues fit beside the board', () => {
   each((p) => {
     const longest = Math.max(...lineClues(p.fill, p.n).map((c) => c.length));
     ok(longest <= (p.n === 15 ? 6 : 7), `${longest} clue numbers on one line`);
-  });
-});
-
-test('hints alone can finish every puzzle', () => {
-  each((p) => {
-    const answer = [...p.fill, ...columns(p.fill, p.n)];
-    const marks = Array(p.n * p.n).fill(0);
-    for (let t = 0; t <= 2 * p.n; t++) {
-      const step = nextStep(p.fill, p.n, marks);
-      if (step && step.kind === 'done') return;
-      ok(step && step.kind === 'step', 'no hint available');
-      for (let k = 0; k < p.n; k++) {
-        const at = step.line < p.n ? step.line * p.n + k : k * p.n + step.line - p.n;
-        marks[at] = (answer[step.line] >> k) & 1 ? FILL : CROSS;
-      }
-    }
-    throw new Error('hints went in circles');
   });
 });
 
