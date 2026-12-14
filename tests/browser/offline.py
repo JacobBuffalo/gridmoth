@@ -147,7 +147,9 @@ def main():
         check("server is really off", page.run("return fetch('/workshop/index.html').then(() => false, () => true)"))
         page.call("Page.reload")
         time.sleep(2)
-        check("opens offline", page.run("return document.querySelectorAll('.category').length") == 7)
+        with open(f"{site}/data/puzzles.json") as f:
+            categories = len(json.load(f)["categories"])
+        check("opens offline", page.run("return document.querySelectorAll('.category').length") == categories)
         check("plays offline", True, page.run(open(f"{HERE}/play.js").read()))
         count = "return document.querySelector('.masthead p').textContent"
         solved = page.run(count)

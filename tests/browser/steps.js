@@ -3,8 +3,8 @@
 window.q = (s) => document.querySelector(s);
 window.sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 window.must = (ok, what) => { if (!ok) throw new Error(what); };
-must(document.querySelectorAll('.category').length === 7, 'seven categories');
-return 'seven categories';
+must(document.querySelectorAll('.category').length === 8, 'eight categories');
+return 'eight categories';
 //# painting
 q('.category').click();
 document.querySelectorAll('.choice button')[1].click();
@@ -13,7 +13,7 @@ await sleep(300);
 window.event = (el, type, id, x = 0, y = 0) => el.dispatchEvent(new PointerEvent(type, { bubbles: true, cancelable: true, pointerId: id, clientX: x, clientY: y, pointerType: 'touch' }));
 window.at = (d) => { const r = q('.pad').getBoundingClientRect(); const [cx, cy, k] = [r.left + r.width / 2, r.top + r.height / 2, r.width / 3]; return { up: [cx, cy - k], down: [cx, cy + k], left: [cx - k, cy], right: [cx + k, cy] }[d]; };
 window.tap = (d) => { event(q('.pad'), 'pointerdown', 1, ...at(d)); event(q('.pad'), 'pointerup', 1, ...at(d)); };
-window.cursor = () => ['--x', '--y'].map((v) => Number(q('.board').style.getPropertyValue(v)));
+window.cursor = () => q('.board').dataset.cursor.split(',').map(Number);
 const start = cursor();
 event(q('.mark.fill'), 'pointerdown', 2);
 for (let i = 0; i < 4; i++) tap('left');
@@ -98,6 +98,8 @@ must(filled() === marks, 'marks came back');
 must(!document.querySelector('.c.in'), 'loaded marks stay still');
 return `${marks} marks restored`;
 //# playthrough
+// Every puzzle at one phone size, and a sample at the others.
+window.playAll = innerWidth === 393;
 const source = await (await fetch('tests/browser/play.js')).text();
 return await new Function(`return (async () => {${source}})()`)();
 //# settings

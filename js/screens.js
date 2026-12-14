@@ -8,7 +8,13 @@ import { categoryPicture, colorAt, moth, pixelCanvas, symbol } from './art.js';
 import { store } from './store.js';
 
 const app = document.getElementById('app');
-const TIERS = [['easy', 'Easy'], ['medium', 'Medium'], ['hard', 'Hard']];
+const TIERS = [
+  ['easy', 'Easy'], ['medium', 'Medium'], ['hard', 'Hard'],
+  // Only Monsters and magic has these. See workshop/difficulty.js.
+  ['expert', 'Expert', "You'll get stuck a few times"],
+  ['master', 'Master', "You'll get stuck again and again"],
+  ['legend', 'Legend', 'Good luck'],
+];
 const THEMES = [['moth', 'Moth'], ['handheld', 'Handheld'], ['berry', 'Berry'], ['forest', 'Forest'], ['midnight', 'Midnight'], ['classic', 'Classic']];
 
 let categories = [];
@@ -133,10 +139,10 @@ function levelsScreen(cat, size = store.settings.size || 15) {
       h('div', { class: 'choice', role: 'group', 'aria-label': 'Puzzle size' },
         [15, 20].map((s) => h('button', { 'aria-pressed': String(s === n), onclick: () => chooseSize(s) },
           sizeName(s), h('small', null, `${solvedIn(ladder(cat, s))} of ${ladder(cat, s).length}`)))),
-      TIERS.map(([id, name]) => {
+      TIERS.map(([id, name, note]) => {
         const inTier = list.filter((p) => p.tier === id);
         return inTier.length > 0 && [
-          h('h2', { class: 'tier' }, name, h('span', null, `${solvedIn(inTier)} of ${inTier.length}`)),
+          h('h2', { class: 'tier' }, name, h('span', null, `${solvedIn(inTier)} of ${inTier.length}`), note && h('small', null, note)),
           h('div', { class: 'levels' }, inTier.map(tile)),
         ];
       }).flat()),

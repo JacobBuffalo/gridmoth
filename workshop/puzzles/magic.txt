@@ -1,0 +1,318 @@
+# Monsters and magic
+
+== potion | 15 | Potion | drawn
+a #8a5a34
+b #4fb04a
+c #9fb8c9
+d #b6ec8a
+e #2f7a3a
+--
+......AAA......
+......AAa...B..
+.....CCCCC.....
+......C.C....b.
+.B....C.C......
+......C.C..b...
+.....Cd.CC.....
+....CD...CC....
+...Cd..B..CC...
+..CBBBBBdBBCC..
+..CbBdbbBBBeC..
+..CbbBBBbdBeC..
+..CCbBdBBBeeC..
+...CCBbbBeeC...
+....CcCCCCC....
+
+== raven | 15 | Raven | drawn
+a #2a2a38
+b #f5c542
+c #8f9bb3
+d #5566a0
+e #7a4e2b
+--
+....AAAA.......
+...AAaAaA......
+...AAbAaAA.....
+CCCaAAaaAA.....
+.CC.AADaAaA....
+...AAaAdAaAA...
+...AAaAAdaAaA..
+..AAdaAaAdAdAA.
+..AaAdAaAAdadA.
+..AaAAdaAaAdAA.
+...AAaaDAaAAdaA
+....AaAAAAA.AAA
+EEE..B..B....AA
+.EEEEEEEeEEE...
+....EE....EEEEe
+
+== skull | 15 | Skull | drawn
+a #ddd6ba
+b #b0a67f
+c #23202b
+d #d1413b
+--
+....AAAAAAA....
+..AAaaaaAAaBB..
+.AaaaaaaCAaABB.
+.AAAaaaaAcaaABB
+AAAAAaaAcAAAABB
+ACCCAaaAcccAABB
+cCCCCaAcccccABB
+CcdCCAAcCDccABB
+CCCCAAAcccccABB
+.CCAAcAAcccAAB.
+.AAAccAaAAAABB.
+..AaAAAaAaaBB..
+..CacAcAcaCB...
+..CAcAcAcAC....
+...A.A.A.A.....
+
+== mimic | 15 | Mimic | drawn
+a #8a5a34
+b #f2c14e
+c #23202b
+d #5a3a22
+e #f4f1e4
+f #d1413b
+--
+...AAAAAAAAA...
+..AAbbAAAbbAA..
+.AAAbcAAAbcbAA.
+.DdddddddddddD.
+.aaEaEAeAEaEaA.
+.CeCeCeCEceCeC.
+.CCCCCCCCCCCCC.
+.CcccFFFFCcccC.
+.CECFffffFCeCEC
+AeaeaFFfffAeAEa
+DDDDDDFFffDDDDD
+AaaaaaFFffFaaaa
+AabbAaaFFffFAAA
+AabbAAaaFFfffF.
+.AAaaaaaA.FFff.
+
+== ghost | 15 | Ghost | drawn
+a #dfe9f5
+b #a3b8d6
+c #2b2f45
+--
+....AAAAA......
+..AAaaaaaAA....
+.AAAaaaAaaAB...
+.AccAaACCaAB.A.
+.AccAaAccAaAbAA
+.AccAaAccAaaAAB
+AaAAAAAAAaaaAB.
+AAaaCCCAaaaAB..
+AbAACCCAaaaAB..
+B.AaaCAaaaAAB..
+..AaaAaaaaaAB..
+..AaaAaaaaAaAB.
+..bAaaAaaaAaAbB
+...BAaBAaAbAAaB
+....BB..BB..BB.
+
+== fireball | 15 | Fireball | drawn
+a #c8322b
+b #f08a24
+c #fbd34d
+d #fff6d0
+--
+............A..
+........A..AA..
+.....A..AAAA..A
+....AA.AAbAAAAA
+...AAAAAbbAAbAa
+..AAbAAbbbAbbAA
+.AAbbbbbCBbbAA.
+.AbbCcbbCCbbAA.
+AAbbCdcCCCCbAA.
+AbbCCdDdCCbBAA.
+abbCDDDDCCbAA..
+AbbCCDDCCbbAA..
+AAbbCCCCbbAA...
+.AAbbbbbbAA....
+...AAAAAAA.....
+
+== wizard | 20 | Wizard | drawn
+a #3b4ea3
+b #4fc3d9
+c #f5c542
+d #d8fbff
+e #7a4e2b
+f #f0c39b
+g #23202b
+h #eef1f5
+i #c96a5a
+--
+.......AA...........
+......AAAA......B...
+.....AAAAA.....BBB..
+.....ACaAAA...BBdBB.
+....AaaaAAA....BBB..
+....AAAAcaA..B..B...
+..AAaaaaAaAAA...E...
+.AACCCCCCcCCAA..E...
+...FfFFFFFF.....E...
+...FgFFfgFF....FE...
+..hFFFeFFFhh..FFEF..
+..Hhhhhhhhhh.AAAE...
+..HhhIIIhhhhAAAAE...
+...hhhhhhhhAAAA.E...
+..AAhhhhhhAAAA..E...
+.AAAAhhhhAACAA..E...
+.AAcaAhhAAAAAA..E...
+AAAAAAhAAAAAAAA.E...
+AAcAAAAAAcaAAAA.E...
+AAaAAAAAAAAAcAaAE...
+
+== haunted-house | 20 | Haunted house | drawn
+a #f4d35e
+b #17141f
+c #3d3557
+d #d9b23c
+e #7d6b91
+f #5a3e2b
+g #3f6b3a
+--
+...........AAAA.....
+.B.B......AAAaAA....
+..B...C..AAAAdAAA...
+.....CCC.AAdAAaAA...
+....CCcCCAAAAAdAA...
+...CCcccCCAAAAAA....
+....EEEEE..AAACC....
+....EaaEE....CCCC...
+....EaaEECCCCCccCC..
+....EEEECCCCCccccCC.
+f...EEECCCccccccccCC
+.F.FEeeEEEEEEEEEEEE.
+.FFF.EaaEEEEEaaEaaE.
+F.F..EaaEbbEEaaEaaE.
+.FF..EEEEbbbEEEEEE..
+..F..EaEEEbbbEEaEEE.
+..F.GEeEEbbbbEeeEEEg
+.GFGGEEEbbbbbEEEEEgg
+B.bGB.bbb.bbb.B.B.BB
+GGGgGGGGGFFGgggggggg
+
+== walking-tree | 20 | Walking tree | drawn
+a #4f9a4a
+b #8cc665
+c #4d3220
+d #7a5230
+e #f5c542
+f #23202b
+--
+...Aa....AAA..Aa....
+.AABAA.AAbaaAAAbAA..
+AAbaAAAAbAaaabAAabA.
+.AAACAAAaCAaaAACAAA.
+..A.CC.AAC.AA.CC.AA.
+.....CC..CC..CC.....
+.AA...CDddDDCC...AA.
+AABA..dDDddDDD..abAA
+.AAAC.DcddDDCD.CCAA.
+...CCDDccDDCCddC....
+....CCDeeDDeeDCC....
+.....DDfeDdFeDD.....
+.....dDDDcDDDDD.....
+.....DDDDccDdDc.....
+.....DCffffffCD.....
+.....DDCfCFCfDD.....
+......DDDddDDDD.....
+.....DDc.DD.CDDD....
+...CDDC..DD...CDDC..
+..CC.C..CDDC...C.CC.
+
+== skeleton-warrior | 20 | Skeleton warrior | drawn
+a #d8d0b0
+b #9c9272
+c #9fb2bf
+d #23202b
+e #7a2430
+f #6b4a2f
+g #d9a441
+h #b5302f
+i #f2cf5b
+--
+......AaAAAb.....C..
+.....AAAAAaAB....CC.
+.....AddAddAB...CCC.
+.....AddAddAB...CC..
+.....AaAdAAAB...CC..
+.E....AAAAAB...CCC..
+.EE...ADADABe..CC...
+.EEE....AB.Ee..CC...
+..FFFF.AAAAAAAGGGG..
+.FFHHFFA.Ab.A.Ab.A..
+.FHHiHFAAaAAbE.AAB..
+.FHiiiFA.aB.aEE.AB..
+.FHHiHFAAaaabEEE....
+.FFHHFF..AbEEEe.....
+..FFFF.AAAAAb.EEE...
+...E...AAdAAbEEEE...
+..EE..AAb.EAAB.EE...
+..E...AB.E..AB..E...
+.....AAB....AAB.....
+....AAAB....AAAB....
+
+== kraken | 20 | Kraken | drawn
+a #7b4fa3
+b #c9a3e0
+c #f5c542
+d #1f1b2e
+e #2f6fa8
+f #bfe3f2
+--
+..AAA...............
+.AA.AA.......AAA....
+.Ab..A......AA.BA...
+.AA.......A.A...AA..
+.AAb....AAAAAA...AA.
+..AA...AAAaaAAA..bA.
+..BAA.AAAAaaAAA..AA.
+...AA.AaAaaaaAAA.AA.
+...bA.AaCCAAAAccABA.
+...AA.ACCDAAACDcAAA.
+.A.AA.aaCcAAAAAcAA..
+AA.bAAAAaaaAaAaAAA..
+A..AAAaAaaAAaAaAA.A.
+AA..AAAbAAABAAABA.AA
+.AAAABA.AA.AA.AA...A
+..AAAA.AA..BA..AA.AA
+EE.AAE.AaeE.AAE.AAA.
+EEEfeEEfAaEEFAAeefEE
+EffEEffEEEffEEEffEEf
+EEEeeeeeeeeeeeeeeeee
+
+== medusa | 20 | Medusa | drawn
+a #4f9a4a
+b #f5c542
+c #23202b
+d #d1413b
+e #2f6b38
+f #cfe0b0
+g #8a6bb0
+--
+..AA.....AAA...AA...
+.AbcA...AA.CA.ACBA..
+DAAaAA..A...A.AAAAD.
+....EA.AA..AA.AE....
+.AA..A.A..AA..A..AA.
+AcbA.AAaAAaaAAA.AbCA
+AAAAAeAaeaaAEaaAAAA.
+D..EAaAAAAAAAAaAe..d
+...AAfFfFfFFFFAaA...
+..AAAFeeFfFeeFFaEA..
+.AA.aFFFFffFFffFA.A.
+.A..aFbcFfFbcFFeA.AA
+AA..AFBBFFFbbFFAA..A
+A.A.EFFFFeFFFfFA.A.A
+.AA..FffFeeFffF..AaA
+.dA...FFddddFF...AD.
+.......FFFFFF.......
+.....G..fffF.GG.....
+...GggGFFffFGggGG...
+..GGgGGggFFGGGGGGGG.

@@ -1,4 +1,5 @@
-// Puzzle engine: clues, line logic, solving and difficulty.
+// Puzzle engine: clues, line logic and solving. Difficulty is in
+// workshop/difficulty.js.
 //
 // A line is a bitmask: bit 0 is the leftmost square of a row or the top square
 // of a column. This file is shared by the app, the workshop and the tests, so
@@ -34,58 +35,68 @@ export function lineClues(rows, n) {
   return [...rows, ...columns(rows, n)].map((m) => runs(m, n));
 }
 
-// Works out where each block of a clue can still start, given the squares
-// already known to be filled or crossed. Returns null if nothing fits.
-function placements(n, clue, filled, crossed) {
+// Places along a line are bitmasks too, so a whole line is worked out at once.
+// Boundary i sits just before square i. Boundary n is the far edge.
+
+// Every square covered by blocks of one length starting at `starts`.
+const cover = (starts, len) => {
+  let m = starts;
+  for (let have = 1; have < len; have *= 2) m |= m << Math.min(have, len - have);
+  return m;
+};
+// Where a block of one length can start without touching a cross.
+const roomFor = (n, len, crossed) => {
+  let m = crossed;
+  for (let have = 1; have < len; have *= 2) m |= m >> Math.min(have, len - have);
+  return ~m & ((1 << Math.max(0, n - len + 1)) - 1);
+};
+// Boundaries that can be reached by leaving squares blank.
+const slideRight = (from, blank) => {
+  let m = from;
+  let b = blank;
+  for (let s = 1; s < 32; s *= 2) { m |= (m & b) << s; b &= b >> s; }
+  return m;
+};
+const slideLeft = (from, blank) => {
+  let m = from;
+  let b = blank;
+  for (let s = 1; s < 32; s *= 2) { m |= (m >> s) & b; b &= b >> s; }
+  return m;
+};
+
+/**
+ * Where each block of a clue can still start, given the squares already known
+ * to be filled or crossed. Returns null if nothing fits.
+ */
+export function placements(n, clue, filled, crossed) {
   const k = clue.length;
-  const w = k + 1;
-  const size = (n + 1) * w;
-  // before[i*w+j]: the first i squares can hold exactly the first j blocks.
-  // after[i*w+j]:  squares i onward can hold exactly the blocks from j onward.
-  // The *Gap versions also need a blank (or the edge) at that boundary.
-  const before = new Uint8Array(size);
-  const beforeGap = new Uint8Array(size);
-  const after = new Uint8Array(size);
-  const afterGap = new Uint8Array(size);
-  const fits = (s, len) => ((crossed >> s) & ((1 << len) - 1)) === 0;
-
-  before[0] = beforeGap[0] = 1;
-  for (let i = 1; i <= n; i++) {
-    for (let j = 0; j <= k; j++) {
-      const at = i * w + j;
-      if (!((filled >> (i - 1)) & 1) && before[at - w]) before[at] = beforeGap[at] = 1;
-      if (j) {
-        const len = clue[j - 1];
-        const s = i - len;
-        if (s >= 0 && (j > 1 ? beforeGap : before)[s * w + j - 1] && fits(s, len)) before[at] = 1;
-      }
-    }
+  const blank = ((1 << n) - 1) & ~filled;
+  const room = Array(k);
+  // before[j]: boundaries with exactly the first j blocks behind them.
+  // ready[j]: the same, where the next block may start right away.
+  const ready = Array(k + 1);
+  const before = Array(k + 1);
+  ready[0] = before[0] = slideRight(1, blank);
+  for (let j = 0; j < k; j++) {
+    room[j] = roomFor(n, clue[j], crossed);
+    const ends = (ready[j] & room[j]) << clue[j];
+    ready[j + 1] = slideRight((ends & blank) << 1, blank);
+    before[j + 1] = ends | ready[j + 1];
   }
-  if (!before[n * w + k]) return null;
+  if (!((before[k] >> n) & 1)) return null;
 
-  after[n * w + k] = afterGap[n * w + k] = 1;
-  for (let i = n - 1; i >= 0; i--) {
-    for (let j = k; j >= 0; j--) {
-      const at = i * w + j;
-      if (!((filled >> i) & 1) && after[at + w]) after[at] = afterGap[at] = 1;
-      if (j < k) {
-        const len = clue[j];
-        const e = i + len;
-        if (e <= n && (j < k - 1 ? afterGap : after)[e * w + j + 1] && fits(i, len)) after[at] = 1;
-      }
-    }
+  // after[j]: boundaries with exactly the blocks from j onward ahead of them.
+  const after = Array(k + 1);
+  const starts = Array(k);
+  let closed = slideLeft(1 << n, blank);
+  after[k] = closed;
+  for (let j = k - 1; j >= 0; j--) {
+    const from = (closed >> clue[j]) & room[j];
+    starts[j] = from & ready[j];
+    closed = slideLeft((from >> 1) & blank, blank);
+    after[j] = from | closed;
   }
-
-  const starts = clue.map((len, j) => {
-    let m = 0;
-    for (let s = 0; s + len <= n; s++) {
-      if ((j ? beforeGap : before)[s * w + j]
-        && (j < k - 1 ? afterGap : after)[(s + len) * w + j + 1]
-        && fits(s, len)) m |= 1 << s;
-    }
-    return m;
-  });
-  return { before, after, starts, w };
+  return { before, after, starts };
 }
 
 /** Everything that can be known about a line: the strongest line logic. */
@@ -93,37 +104,11 @@ export function deduce(n, clue, filled, crossed) {
   const p = placements(n, clue, filled, crossed);
   if (!p) return null;
   let canFill = 0;
-  let canCross = 0;
-  clue.forEach((len, j) => {
-    for (let s = 0; s + len <= n; s++) if ((p.starts[j] >> s) & 1) canFill |= ((1 << len) - 1) << s;
-  });
-  for (let i = 0; i < n; i++) {
-    if ((filled >> i) & 1) continue;
-    for (let j = 0; j <= clue.length; j++) {
-      if (p.before[i * p.w + j] && p.after[(i + 1) * p.w + j]) { canCross |= 1 << i; break; }
-    }
-  }
-  return { filled: canFill & ~canCross, crossed: canCross & ~canFill };
-}
-
-/**
- * What a person usually spots: slide each block as far left and right as it
- * goes, fill where the two positions overlap, cross what no block can reach.
- */
-export function overlap(n, clue, filled, crossed) {
-  const full = (1 << n) - 1;
-  if (!clue.length) return filled ? null : { filled: 0, crossed: full };
-  const p = placements(n, clue, filled, crossed);
-  if (!p) return null;
-  let sure = 0;
-  let reach = 0;
-  clue.forEach((len, j) => {
-    const first = 31 - Math.clz32(p.starts[j] & -p.starts[j]);
-    const last = 31 - Math.clz32(p.starts[j]);
-    for (let i = last; i < first + len; i++) sure |= 1 << i;
-    for (let i = first; i < last + len; i++) reach |= 1 << i;
-  });
-  return { filled: filled | sure, crossed: (crossed | ~reach) & full };
+  let canBlank = 0;
+  for (let j = 0; j < clue.length; j++) canFill |= cover(p.starts[j], clue[j]);
+  for (let j = 0; j <= clue.length; j++) canBlank |= p.before[j] & (p.after[j] >> 1);
+  canBlank &= ((1 << n) - 1) & ~filled;
+  return { filled: canFill & ~canBlank, crossed: canBlank & ~canFill };
 }
 
 // Known squares, kept for rows (0..n-1) and columns (n..2n-1) at once.
@@ -182,39 +167,4 @@ export function solve(rows, n) {
     for (let x = 0; x < n; x++) if ((open >> x) & 1) stuck.push([y, x]);
   }
   return { solved: !stuck.length, stuck, clues, answer: known.filled.slice(0, n) };
-}
-
-/**
- * Scores how hard a puzzle is for a person by solving it in rounds. Each round
- * looks at every line at once. The fewer lines that offer a next step, the
- * longer the search, so the more the round costs. Rounds where simple overlap
- * finds nothing cost double. Returns null if the puzzle needs guessing.
- */
-export function rate(rows, n) {
-  const clues = lineClues(rows, n);
-  const known = new Known(n);
-  let score = 0;
-  let rounds = 0;
-  let tricky = 0;
-  while (!known.done) {
-    let found = [];
-    for (const logic of [overlap, deduce]) {
-      for (let i = 0; i < 2 * n; i++) {
-        if (known.lineDone(i)) continue;
-        const r = logic(n, clues[i], known.filled[i], known.crossed[i]);
-        const fill = r.filled & ~known.filled[i];
-        const cross = r.crossed & ~known.crossed[i];
-        if (fill || cross) found.push([i, fill, cross]);
-      }
-      if (found.length) {
-        if (logic === deduce) tricky++;
-        score += Math.log2(1 + (2 * n) / found.length) * (logic === deduce ? 2 : 1);
-        break;
-      }
-    }
-    if (!found.length) return null;
-    found.forEach(([i, fill, cross]) => known.add(i, fill, cross));
-    rounds++;
-  }
-  return { score: Math.round(score * 10) / 10, rounds, tricky };
 }

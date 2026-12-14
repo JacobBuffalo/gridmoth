@@ -6,7 +6,8 @@
 //    look most like the picture.
 // 4. Make sure each can be solved by logic, changing a few squares if needed.
 
-import { columns, rate, runs, solve } from '../js/engine.js';
+import { columns, runs, solve } from '../js/engine.js';
+import { play } from './difficulty.js';
 
 const SIZE = 432;
 const SAMPLES = 9;
@@ -248,7 +249,7 @@ export function versions(squares, palette, n, limit = 5) {
     const { average } = measure(fixed.rows, n);
     out.push({
       ...fixed,
-      ...rate(fixed.rows, n),
+      score: play(fixed.rows, n).effort,
       likeness: o.likeness,
       value: o.likeness - fixed.flipped.length * 0.06 + Math.min(average, 2.2) * 0.1,
     });

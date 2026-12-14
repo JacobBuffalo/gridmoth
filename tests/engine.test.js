@@ -1,6 +1,4 @@
-import {
-  deduce, lineClues, overlap, rate, runs, solve,
-} from '../js/engine.js';
+import { deduce, lineClues, runs, solve } from '../js/engine.js';
 import { equal, ok, random, report, test } from './check.js';
 
 const rowsOf = (text) => text.trim().split('\n')
@@ -47,20 +45,7 @@ test('line logic matches brute force on 4,000 random lines', () => {
 test('line logic spots contradictions', () => {
   equal(deduce(5, [5], 0, 1), null);
   equal(deduce(5, [1, 1], 0b00111, 0), null);
-  equal(overlap(5, [], 1, 0), null);
-});
-
-test('overlap never claims more than full line logic', () => {
-  const rnd = random(11);
-  for (let t = 0; t < 4000; t++) {
-    const n = 8 + Math.floor(rnd() * 13);
-    const secret = Math.floor(rnd() * (1 << n));
-    const seen = Math.floor(rnd() * (1 << n)) & Math.floor(rnd() * (1 << n));
-    const clue = runs(secret, n);
-    const a = overlap(n, clue, secret & seen, ~secret & seen);
-    const b = deduce(n, clue, secret & seen, ~secret & seen);
-    ok((a.filled & ~b.filled) === 0 && (a.crossed & ~b.crossed) === 0, `n=${n} secret=${secret} seen=${seen}`);
-  }
+  equal(deduce(5, [], 1, 0), null);
 });
 
 test('all 65,536 pictures at 4×4: solved means unique and correct', () => {
@@ -101,12 +86,6 @@ const DIAGONAL = rowsOf(`
 test('a heart solves, a diagonal needs guessing', () => {
   ok(solve(HEART, 7).solved, 'heart');
   equal(solve(DIAGONAL, 5).stuck.length, 25);
-  equal(rate(DIAGONAL, 5), null);
-});
-
-test('a full grid is easier than a heart', () => {
-  const full = Array(7).fill(127);
-  ok(rate(full, 7).score < rate(HEART, 7).score, 'scores');
 });
 
 report('engine');

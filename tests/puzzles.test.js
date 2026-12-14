@@ -1,6 +1,7 @@
 // Checks every puzzle in data/puzzles.json, including that a person can finish
 // it without guessing.
-import { lineClues, rate, solve } from '../js/engine.js';
+import { lineClues, solve } from '../js/engine.js';
+import { TIERS, play } from '../workshop/difficulty.js';
 import { equal, ok, report, test } from './check.js';
 
 const PER_SIZE = 43;
@@ -70,27 +71,35 @@ test('clues fit beside the board', () => {
   });
 });
 
-test('each ladder climbs from easy to hard with no gaps', () => {
-  for (const c of categories) {
-    for (const n of [15, 20]) {
-      const ladder = puzzles.filter((p) => p.cat === c.id && p.n === n);
-      const where = `${c.id} ${n}`;
-      equal(ladder.map((p) => p.level), ladder.map((_, i) => i + 1), `${where} levels`);
-      ladder.forEach((p, i) => {
-        equal(p.score, rate(p.fill, p.n).score, `${p.id} score`);
-        ok(!i || p.score >= ladder[i - 1].score, `${p.id} is easier than the level before`);
-      });
-      ok(ladder.length <= PER_SIZE, `${where} has ${ladder.length} levels`);
-      if (ladder.length === PER_SIZE) {
-        equal(['easy', 'medium', 'hard'].map((t) => ladder.filter((p) => p.tier === t).length), [15, 14, 14], `${where} tiers`);
-      }
-    }
+const HARD = 'magic';
+const finished = puzzles.filter((p) => p.cat !== HARD);
+const ladders = (cats) => cats.flatMap((cat) => [15, 20].map((n) => puzzles.filter((p) => p.cat === cat && p.n === n)));
+
+test('the seven finished categories are just as they were published', () => {
+  equal(finished.length, 602);
+  for (const ladder of ladders(categories.map((c) => c.id).filter((id) => id !== HARD))) {
+    equal(ladder.map((p) => p.level), ladder.map((_, i) => i + 1), `${ladder[0].id} levels`);
+    equal(['easy', 'medium', 'hard'].map((t) => ladder.filter((p) => p.tier === t).length), [15, 14, 14], `${ladder[0].id} tiers`);
   }
+  // Saved games depend on these squares. If you mean to change one, update this.
+  const text = JSON.stringify(finished.map((p) => [p.id, p.level, p.tier, p.name, p.pal, p.cells, p.fill]));
+  equal([...text].reduce((sum, c) => (Math.imul(sum, 31) + c.charCodeAt(0)) >>> 0, 0), 3076417159);
 });
 
-test('all 602 puzzles are there', () => {
-  equal(puzzles.length, categories.length * 2 * PER_SIZE);
-  equal(puzzles.length, 602);
+test('the hard category climbs, and gets you stuck as often as it says', () => {
+  for (const ladder of ladders([HARD])) {
+    ok(ladder.length > 0 && ladder.length <= PER_SIZE, `${ladder.length} levels`);
+    let before = 0;
+    ladder.forEach((p, i) => {
+      const { effort, stuck } = play(p.fill, p.n);
+      const tier = TIERS.find((t) => t.id === p.tier);
+      equal(p.level, i + 1, `${p.id} level`);
+      ok(effort >= before, `${p.id} is easier than the level before`);
+      ok(stuck >= tier.stuck[0] && stuck <= tier.stuck[1], `${p.id} is ${tier.id} but gets you stuck ${stuck} times`);
+      ok(!i || TIERS.indexOf(tier) >= TIERS.findIndex((t) => t.id === ladder[i - 1].tier), `${p.id} steps back a tier`);
+      before = effort;
+    });
+  }
 });
 
 report('puzzles');

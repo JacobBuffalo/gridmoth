@@ -30,8 +30,7 @@ async function play(p) {
   const on = (x, y) => x < n && (p.fill[y] >> x) & 1 && !cells[y * n + x].classList.contains('f');
   const go = (x, y) => {
     for (let guard = 0; guard < 60; guard++) {
-      const cx = Number(board.style.getPropertyValue('--x'));
-      const cy = Number(board.style.getPropertyValue('--y'));
+      const [cx, cy] = board.dataset.cursor.split(',').map(Number);
       if (cx !== x) tap((x - cx + n) % n <= n / 2 ? 'right' : 'left');
       else if (cy !== y) tap((y - cy + n) % n <= n / 2 ? 'down' : 'up');
       else return;

@@ -115,6 +115,7 @@ export class Board {
     const { n, marks } = this.game;
     const g = this.mini.getContext('2d');
     g.clearRect(0, 0, n, n);
+    // Remembered for later squares, because looking it up is slow.
     g.fillStyle = getComputedStyle(document.documentElement).getPropertyValue('--ink');
     marks.forEach((v, i) => { if (v === FILL) g.fillRect(i % n, (i / n) | 0, 1, 1); });
   }
@@ -132,9 +133,11 @@ export class Board {
     const { game } = this;
     const { n } = game;
     const lines = new Set();
+    const mini = this.mini.getContext('2d');
     for (const [i, before, after] of changes) {
       // Only fresh marks animate. An erased one keeps its shape while it shrinks.
       this.cells[i].className = after ? `c${MARK_CLASS[after]} in` : `c${MARK_CLASS[before]} gone`;
+      mini[after === FILL ? 'fillRect' : 'clearRect'](i % n, (i / n) | 0, 1, 1);
       lines.add((i / n) | 0);
       lines.add(n + (i % n));
     }
@@ -145,7 +148,6 @@ export class Board {
       if (matches) this.matched.add(i);
       else this.matched.delete(i);
     }
-    this.drawMini();
   }
 
   #ripple(i) {
@@ -163,8 +165,13 @@ export class Board {
   moveCursor(instant = false) {
     const { x, y } = this.game;
     this.cursor.classList.toggle('instant', instant);
-    this.root.style.setProperty('--x', x);
-    this.root.style.setProperty('--y', y);
+    // Set only on the parts that move. On the board itself, every step would
+    // make the browser restyle all 400 squares.
+    for (const part of [this.rowBand, this.colBand, this.cursor, this.bubble]) {
+      part.style.setProperty('--x', x);
+      part.style.setProperty('--y', y);
+    }
+    this.root.dataset.cursor = `${x},${y}`;
   }
 
   /** The little counter beside the cursor while painting a run. */
