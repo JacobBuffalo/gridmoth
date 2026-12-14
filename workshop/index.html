@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GridMoth workshop</title>
+<style>
+  :root { color-scheme: light; font: 14px/1.4 -apple-system, system-ui, sans-serif; }
+  body { margin: 0; background: #f4f4f1; color: #222; }
+  header { position: sticky; top: 0; z-index: 2; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; padding: 10px 14px; background: #fff; border-bottom: 1px solid #ddd; }
+  header strong { margin-right: 8px; }
+  select, button { font: inherit; padding: 5px 10px; border: 1px solid #bbb; border-radius: 6px; background: #fff; color: inherit; }
+  #status { margin-left: auto; color: #555; }
+  main { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 10px; padding: 12px; }
+  .card { background: #fff; border: 2px solid transparent; border-radius: 8px; padding: 8px; }
+  .card.picked { border-color: #2f7d4f; }
+  .card.rejected { opacity: .35; }
+  .pictures { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+  .pictures canvas { width: 100%; aspect-ratio: 1; background: #f1f1ec; border-radius: 3px; }
+  .card p { margin: 6px 0; display: flex; gap: 8px; justify-content: space-between; }
+  .card small { color: #a33; }
+  .card menu { display: flex; gap: 6px; margin: 0; padding: 0; }
+  .card menu button { flex: 1; padding: 3px 6px; }
+</style>
+<header>
+  <strong>GridMoth workshop</strong>
+  <select id="cat" aria-label="Category"></select>
+  <select id="size" aria-label="Size"><option value="15">15×15</option><option value="20">20×20</option></select>
+  <select id="show" aria-label="Show">
+    <option value="good">Passes checks</option>
+    <option value="picked">Picked</option>
+    <option value="all">Everything</option>
+  </select>
+  <button id="build">Build puzzles.json</button>
+  <span id="status" role="status"></span>
+</header>
+<main id="cards"></main>
+<script type="module" src="workshop.js"></script>
+</html>

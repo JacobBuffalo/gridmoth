@@ -1,0 +1,31 @@
+# Household puzzles drawn by hand. See workshop/drawn.js for the format.
+
+== kettle | 20 | Kettle
+k #39424e fill
+g #8a96a3 fill
+r #d64545 fill
+h #f7b5ae
+t #c5ccd3
+o #f6a63c fill
+b #39506b fill
+--
+.......kkkkkk.......
+.....kkk....kkk.....
+....kk........kk....
+....kk...gg...kk....
+....kk..gggg..kk....
+....krrrrrrrrrrk....
+...rrrrrrrrrrrrrr...
+rr.rrhhrrrrrrrrrr...
+rrrrrhhrrrrrrrrrrr..
+.rrrrhrrrrrrrrrrrr..
+.rrrrhrrrrrrrrrrrrr.
+..rrrhrrrrrrrrrrrrr.
+...rrrrrrrrrrrrrrrr.
+...rrrrrrrrrrrrrrrr.
+...rrrrrrrrrrrrrrrr.
+...rrrrrrrrrrrrrrr..
+....rrrrrrrrrrrrrr..
+....tttttttttttttt..
+.....oo.oo.oo.oo....
+....bbbbbbbbbbbbbb..

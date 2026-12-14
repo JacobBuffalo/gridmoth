@@ -1,0 +1,7 @@
+.DS_Store
+__pycache__/
+# Downloaded again with workshop/get-art.sh
+workshop/art/*.svg
+# Working notes, kept on this Mac
+CLAUDE.md
+.claude/

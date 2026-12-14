@@ -1,0 +1,83 @@
+{
+ "picks": {
+  "household/bucket": {
+   "art": "1faa3",
+   "n": 15,
+   "name": "Bucket",
+   "version": 0
+  },
+  "vehicles/tractor": {
+   "art": "1f69c",
+   "n": 15,
+   "name": "Tractor",
+   "version": 0
+  },
+  "travel/circus-tent": {
+   "art": "1f3aa",
+   "n": 15,
+   "name": "Circus tent",
+   "version": 0
+  },
+  "nature/snail": {
+   "art": "1f40c",
+   "n": 15,
+   "name": "Snail",
+   "version": 0
+  },
+  "food/cupcake": {
+   "art": "1f9c1",
+   "n": 15,
+   "name": "Cupcake",
+   "version": 0
+  },
+  "play/video-game": {
+   "art": "1f3ae",
+   "n": 15,
+   "name": "Game controller",
+   "version": 0
+  },
+  "things/alarm-clock": {
+   "art": "23f0",
+   "n": 15,
+   "name": "Alarm clock",
+   "version": 0
+  },
+  "vehicles/steam-locomotive": {
+   "art": "1f682",
+   "n": 20,
+   "name": "Steam locomotive",
+   "version": 0
+  },
+  "travel/japanese-castle": {
+   "art": "1f3ef",
+   "n": 20,
+   "name": "Japanese castle",
+   "version": 0
+  },
+  "nature/giraffe-face": {
+   "art": "1f992",
+   "n": 20,
+   "name": "Giraffe",
+   "version": 0
+  },
+  "food/birthday": {
+   "art": "1f382",
+   "n": 20,
+   "name": "Birthday cake",
+   "version": 0
+  },
+  "play/jack-o-lantern": {
+   "art": "1f383",
+   "n": 20,
+   "name": "Jack-o'-lantern",
+   "version": 0
+  },
+  "things/crossed-swords": {
+   "art": "2694",
+   "n": 20,
+   "name": "Crossed swords",
+   "version": 0
+  }
+ },
+ "rejected": []
+}
