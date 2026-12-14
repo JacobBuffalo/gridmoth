@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Local server for GridMoth. Serves this folder to this Mac only, and lets the
-workshop page save the two files it owns.
+workshop page save the one file it owns.
 
     python3 workshop/server.py 8750
     http://localhost:8750/            the app
@@ -14,8 +14,8 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PORT = int(sys.argv[1]) if len(sys.argv) > 1 else 8750
-CAN_SAVE = {"data/puzzles.json", "workshop/decisions.json"}
-MAX_BYTES = 5_000_000
+CAN_SAVE = {"workshop/candidates.json"}
+MAX_BYTES = 20_000_000
 
 
 class Handler(SimpleHTTPRequestHandler):

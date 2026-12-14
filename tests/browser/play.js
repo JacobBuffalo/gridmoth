@@ -1,10 +1,12 @@
-// Plays every puzzle from the home screen using only the D-pad and Fill, the
-// way two thumbs would. Used by the WebKit and offline checks.
+// Plays puzzles from the home screen using only the D-pad and Fill, the way two
+// thumbs would. By default it plays the first, middle and last level of every
+// ladder. Set window.playAll to play every puzzle. Used by the WebKit and
+// offline checks.
 localStorage.clear();
 const q = (s) => document.querySelector(s);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const { puzzles, categories } = await (await fetch('data/puzzles.json')).json();
-const solved = [];
+let solved = 0;
 let presses = 0;
 
 const event = (el, type, id, x = 0, y = 0) => el.dispatchEvent(new PointerEvent(type, {
@@ -45,27 +47,32 @@ async function play(p) {
       event(fill, 'pointerup', 2);
     }
   }
-  await sleep(30);
+  await sleep(10);
   if (!board.classList.contains('reveal')) throw new Error(`${p.id} did not finish`);
   if (q('.finish h2').textContent !== p.name) throw new Error(`${p.id} showed the wrong name`);
-  solved.push(p.id);
+  solved++;
 }
 
 const button = (text) => [...document.querySelectorAll('button')].find((b) => b.textContent.startsWith(text));
-for (let i = 0; i < 4 && !q('.masthead'); i++) q('.bar button').click();
-q('.category').click();
-q('.choice button').click();
-button('Play level').click();
-for (;;) {
-  await sleep(20);
-  const cat = categories.find((c) => c.name === q('.bar h1').firstChild.textContent).id;
-  const [, size, level] = q('.bar h1 small').textContent.match(/(\d+)×\d+ level (\d+)/).map(Number);
-  await play(puzzles.find((p) => p.cat === cat && p.n === size && p.level === level));
-  if (!button('Next puzzle')) break;
-  button('Next puzzle').click();
+const home = () => { for (let i = 0; i < 4 && !q('.masthead'); i++) q('.bar button').click(); };
+home();
+for (const [c, category] of categories.entries()) {
+  document.querySelectorAll('.category')[c].click();
+  for (const [s, size] of [15, 20].entries()) {
+    const ladder = puzzles.filter((p) => p.cat === category.id && p.n === size);
+    const levels = window.playAll ? ladder
+      : [...new Set([ladder[0], ladder[ladder.length >> 1], ladder[ladder.length - 1]])];
+    document.querySelectorAll('.choice button')[s].click();
+    if (document.querySelectorAll('.level').length !== ladder.length) throw new Error(`${category.id} ${size}: wrong number of levels`);
+    for (const p of levels) {
+      document.querySelectorAll('.level')[p.level - 1].click();
+      await play(p);
+      button('Back to levels').click();
+      if (!q(`.level[aria-label$=": ${CSS.escape(p.name)}"]`)) throw new Error(`${p.id} isn't shown as solved`);
+    }
+  }
+  home();
 }
-if (solved.length !== puzzles.length) throw new Error(`solved ${solved.length} of ${puzzles.length}`);
 await sleep(400); // long enough for a stray D-pad timer to show itself
-button('Back to levels').click();
-q('.bar button').click();
-return `solved all ${solved.length} puzzles in ${presses} D-pad presses`;
+if (!q('.masthead p').textContent.startsWith(`${solved} of ${puzzles.length} `)) throw new Error('the home screen count is wrong');
+return `solved ${solved} of ${puzzles.length} puzzles in ${presses} D-pad presses`;

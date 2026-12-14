@@ -1,0 +1,66 @@
+# vehicles
+
+== tractor | 15 | Tractor | twemoji:1f69c
+a #77b255
+b #292f33
+c #bbddf5
+d #ccd6dd
+e #66757f
+f #5c913b
+g #3e721d
+h #ffcc4d
+i #ffe8b6
+j #f4900c
+--
+........AAAAA..
+........BBBBBB.
+.......BcccccB.
+....DD.BcccccB.
+....EE.BcccccB.
+....DDABFFFFFF.
+..AAAAAFFABBBA.
+GAAAAAAFBBBBBB.
+GhhhhhhFBBhhhBB
+GAAAAAFBBhIIhBB
+GAAAAAFBBhjjIhB
+GABBAAFBBhIjhBB
+.BhhBAAABBhhhBB
+.BhhB...BBBBBB.
+..BB.....BBBB..
+
+== steam-locomotive | 20 | Steam locomotive | twemoji:1f682
+a #414042
+b #a0041e
+c #6d6e71
+d #be1931
+e #55acee
+f #c1694f
+g #231f20
+h #ea596e
+i #808285
+j #dd2e44
+k #f4900c
+l #58595b
+m #939598
+--
+...AAAA.............
+...AAAA.....BBBBBBBB
+...CCCC......BBBBBBB
+...CCCC......DDDDDD.
+...CCCC......DeeeeD.
+...CCCC......DeeeeD.
+..AAAAfAAffAADeeeeD.
+..AAAAfAAffAADeeeeD.
+.GAAAAfAAffAADDDDDD.
+.GAAAAfAAffAADhhhhD.
+.GAAAAfAAffAADhhhhD.
+.GAAAAfAAffAADhhhhD.
+.GAAAAfAAffAADDDDDD.
+..AAIIIIIIIIIIIIIIII
+...jIIIIIIIIIIIIIIII
+..jjGkkkkkklllGlllG.
+.jjjlGlkkGkkkkkkkBl.
+jjjjBlBBlGlBkkkkkBl.
+..lllllll.llll.llll.
+mmmmmmmmmmmmmmmmmmmm
+

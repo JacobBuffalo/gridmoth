@@ -97,12 +97,11 @@ await sleep(200);
 must(filled() === marks, 'marks came back');
 must(!document.querySelector('.c.in'), 'loaded marks stay still');
 return `${marks} marks restored`;
-//# every-puzzle
+//# playthrough
 const source = await (await fetch('tests/browser/play.js')).text();
 return await new Function(`return (async () => {${source}})()`)();
 //# settings
 await sleep(300);
-must(q('.masthead p').textContent.startsWith('14 of 14') || /^(\d+) of \1 /.test(q('.masthead p').textContent), 'all solved');
 q('.masthead button').click();
 for (const theme of document.querySelectorAll('.theme')) {
   theme.click();

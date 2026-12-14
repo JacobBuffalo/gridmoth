@@ -1,0 +1,61 @@
+# food
+
+== cupcake | 15 | Cupcake | twemoji:1f9c1
+a #ffe8b6
+b #55acee
+c #ffcc4d
+d #f4900c
+e #dd2e44
+f #aa8dd8
+g #77b255
+h #c1694f
+i #bbddf5
+j #662113
+k #88c9f9
+--
+......AA.......
+....AAAAA......
+...AAbAAcAA....
+..cAAbcccAAc...
+.AAccccAAdAcA..
+AAeAAAAAAAcAfA.
+ceAAAAgAccAAAA.
+HccccccccAAAAH.
+HHccccAAAAAAHH.
+.HHHHHHHHHHHH..
+.IIIjjHHjjIII..
+..IkIIIIIIkI...
+..IkIkIIIIkI...
+..IkIkIIkIII...
+....IIIIII.....
+
+== birthday | 20 | Birthday cake | twemoji:1f382
+a #faaa35
+b #ea596e
+c #fff8e8
+d #dd2e44
+e #ccd6dd
+f #f4abba
+g #8899a6
+--
+.....A........A.....
+....AAA......AAA....
+....AAA..AA..AAA....
+.....ABBBAABBBA.....
+...BBcBBBAABBBcBB...
+..BBBcBBBccBBBcBBB..
+..BBBcBBBccBBBcBBB..
+..BBBcBBBccBBBcBBB..
+..BBBBBBBccBBBBBBB..
+..DBBBBBBBBBBBBBBD..
+.EDDDBBBBBBBBBBDDDE.
+.EffDDDDDDDDDDDDffE.
+EEfffDDfDDDDfDDfffEE
+EEffffffffffffffffEE
+EEDffffffffffffffDEE
+GEEDffffffffffffDEEG
+.GEEEDDDffffDDDEEEG.
+..GEEEEEEEEEEEEEEG..
+...GGGEEEEEEEEGGG...
+......GGGGGGGG......
+

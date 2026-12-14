@@ -12,8 +12,7 @@
   #status { margin-left: auto; color: #555; }
   main { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 10px; padding: 12px; }
   .card { background: #fff; border: 2px solid transparent; border-radius: 8px; padding: 8px; }
-  .card.picked { border-color: #2f7d4f; }
-  .card.rejected { opacity: .35; }
+  .card.used { border-color: #2f7d4f; }
   .pictures { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
   .pictures canvas { width: 100%; aspect-ratio: 1; background: #f1f1ec; border-radius: 3px; }
   .card p { margin: 6px 0; display: flex; gap: 8px; justify-content: space-between; }
@@ -26,11 +25,11 @@
   <select id="cat" aria-label="Category"></select>
   <select id="size" aria-label="Size"><option value="15">15×15</option><option value="20">20×20</option></select>
   <select id="show" aria-label="Show">
-    <option value="good">Passes checks</option>
-    <option value="picked">Picked</option>
+    <option value="good">Good and not used yet</option>
+    <option value="used">Already used</option>
     <option value="all">Everything</option>
   </select>
-  <button id="build">Build puzzles.json</button>
+  <button id="export">Save all conversions</button>
   <span id="status" role="status"></span>
 </header>
 <main id="cards"></main>

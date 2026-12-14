@@ -176,9 +176,14 @@ export function problems(candidate, n) {
   return out;
 }
 
-/** Up to `limit` black and white versions of a picture, best likeness first. */
-export function candidates(art, n, limit = 5) {
+/** Shrinks a picture and finds its black and white versions. */
+export function candidates(art, n, limit) {
   const squares = toSquares(art, n);
+  return { squares, options: versions(squares, art.palette, n, limit) };
+}
+
+/** Up to `limit` black and white versions of a color grid, best likeness first. */
+export function versions(squares, palette, n, limit = 5) {
   const used = [...new Set(squares)].filter((c) => c !== BACKGROUND).slice(0, 9);
   const count = new Map();
   const outline = new Map();
@@ -217,14 +222,14 @@ export function candidates(art, n, limit = 5) {
       const a = Math.floor(key / 1000);
       const b = key % 1000;
       if (on.has(a) !== on.has(b)) {
-        edges += v * (Math.min(1, distance(art.palette[a], art.palette[b]) * 2) - 0.15);
+        edges += v * (Math.min(1, distance(palette[a], palette[b]) * 2) - 0.15);
       }
     });
     let edge = 0;
     let tone = 0;
     used.forEach((c) => {
       if (on.has(c)) edge += outline.get(c) || 0;
-      const dark = 0.55 - luminance(art.palette[c]);
+      const dark = 0.55 - luminance(palette[c]);
       tone += count.get(c) * (on.has(c) ? dark : -dark);
     });
     options.push({
@@ -244,11 +249,11 @@ export function candidates(art, n, limit = 5) {
     out.push({
       ...fixed,
       ...rate(fixed.rows, n),
+      likeness: o.likeness,
       value: o.likeness - fixed.flipped.length * 0.06 + Math.min(average, 2.2) * 0.1,
     });
   }
-  out.sort((a, b) => b.value - a.value);
-  return { squares, options: out };
+  return out.sort((a, b) => b.value - a.value);
 }
 
 const hex = (c) => `#${c.map((v) => v.toString(16).padStart(2, '0')).join('')}`;

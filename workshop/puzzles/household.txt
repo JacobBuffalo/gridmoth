@@ -1,0 +1,2170 @@
+# Household
+
+== bathroom-scale | 15 | Bathroom scale | drawn
+a #7a8fb5
+b #f4f7f9
+c #d64545
+d #dfe6fb
+--
+.AAAAAAAAAAAAA.
+AAAAAAAAAAAAAAA
+AAAbbbbbbbbbAAA
+AAbbbbbbbbbbbAA
+AAbbbbbCbbbbbAA
+AAbbbbCCCbbbbAA
+AAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAA
+AAdAdAdAdAdAdAA
+AAdAdAdAdAdAdAA
+AAdAdAdAdAdAdAA
+AAdAdAdAdAdAdAA
+AAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAA
+.AAAAAAAAAAAAA.
+
+== dresser | 15 | Dresser | drawn
+a #a8683a
+b #5e3719
+c #f0c15a
+--
+AAAAAAAAAAAAAAA
+AbbbbbbAbbbbbbA
+AbAAAAbAbAAAAbA
+AbAccAbAbAccAbA
+AbAAAAbAbAAAAbA
+AbbbbbbAbbbbbbA
+AbAAAAbAbAAAAbA
+AbAccAbAbAccAbA
+AbAAAAbAbAAAAbA
+AbbbbbbAbbbbbbA
+AbAAAAbAbAAAAbA
+AbAccAbAbAccAbA
+AbAAAAbAbAAAAbA
+AAAAAAAAAAAAAAA
+AA...........AA
+
+== bookshelf | 15 | Bookshelf | drawn
+a #8a5a3b
+b #d64545
+c #f1e3cc
+d #3b88c3
+e #5c913b
+f #f0b429
+g #8e5bb5
+--
+AAAAAAAAAAAAAAA
+ABcDcEcccFcBcDA
+ABcDcEcFcFcBcDA
+ABcDcEcFcFcBcDA
+AAAAAAAAAAAAAAA
+AcccDDcBcEccccA
+AcFEDDcBcEcGGcA
+AcFEDDcBcEcGGcA
+AAAAAAAAAAAAAAA
+ABcEcDDccccFccA
+ABcEcDDcBBBFcDA
+ABcEcDDcBBBFcDA
+AAAAAAAAAAAAAAA
+AA...........AA
+AA...........AA
+
+== power-outlet | 15 | Power outlet | drawn
+a #8a96a3
+b #f7f4ea
+c #d9cfb4
+d #39424e
+--
+..AAAAAAAAAAA..
+..AbbbbbbbbbA..
+..AbCCCCCCCbA..
+..AbCdCCCdCbA..
+..AbCdCCCdCbA..
+..AbCCCdCCCbA..
+..AbCCCCCCCbA..
+..AbbbbAbbbbA..
+..AbCCCCCCCbA..
+..AbCdCCCdCbA..
+..AbCdCCCdCbA..
+..AbCCCdCCCbA..
+..AbCCCCCCCbA..
+..AbbbbbbbbbA..
+..AAAAAAAAAAA..
+
+== laundry-basket | 15 | Laundry basket | drawn
+a #d64545
+b #f0b429
+c #3b88c3
+d #4f9d69
+e #c9985e
+f #f4e4cb
+--
+.....AA........
+...AAAAA.BBB...
+..AAAAAABBBBB..
+.CCCAAAABBBDDDD
+EEEEEEEEEEEEEEE
+EEEEEEEEEEEEEEE
+.EfEfEfEfEfEfE.
+.EEEEEEEEEEEEE.
+.EfEfEfEfEfEfE.
+.EEEEEEEEEEEEE.
+..EfEfEfEfEfE..
+..EEEEEEEEEEE..
+..EfEfEfEfEfE..
+..EEEEEEEEEEE..
+...EEEEEEEEE...
+
+== armchair | 15 | Armchair | drawn
+a #2a9d8f
+b #14665c
+c #7fd1c5
+d #6b3e26
+--
+...AAAAAAAAA...
+..AAAAAAAAAAA..
+..AAbAAAAAbAA..
+..AAAAAbAAAAA..
+..AAbAAAAAbAA..
+AAAbAAAAAAAbAAA
+AAAbbbbbbbbbAAA
+AAAbCCCCCCCbAAA
+AAAbCCCCCCCbAAA
+AAAbbbbbbbbbAAA
+AAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAA
+.AAAAAAAAAAAAA.
+..DD.......DD..
+..DD.......DD..
+
+== light-switch | 15 | Light switch | drawn
+a #8a96a3
+b #f7f4ea
+c #f0932b
+--
+..AAAAAAAAAAA..
+..AbbbbbbbbbA..
+..AbbbbAbbbbA..
+..AbbbbbbbbbA..
+..AbbAAAAAbbA..
+..AbbACCCAbbA..
+..AbbACCCAbbA..
+..AbbACCCAbbA..
+..AbbAbbbAbbA..
+..AbbAbbbAbbA..
+..AbbAAAAAbbA..
+..AbbbbbbbbbA..
+..AbbbbAbbbbA..
+..AbbbbbbbbbA..
+..AAAAAAAAAAA..
+
+== fridge | 15 | Fridge | drawn
+a #9fb0be
+b #4d5a66
+c #2d6fa3
+d #f4f7f9
+e #39424e
+--
+.AAAAAAAAAAAAA.
+.AAAAAAbAAAAAA.
+.AcccAAbAAAAAA.
+.AcccAdbdAAAAA.
+.AcccAdbdAAAAA.
+.AAAAAdbdAAAAA.
+.AAAAAdbdAAAAA.
+.AAAAAAbAAAAAA.
+.AAAAAAbAAAAAA.
+.bbbbbbbbbbbbb.
+.AAAdddddddAAA.
+.AAAAAAAAAAAAA.
+.AAAAAAAAAAAAA.
+.AAAAAAAAAAAAA.
+..EE.......EE..
+
+== bunk-bed | 15 | Bunk bed | drawn
+a #a8683a
+b #f0b429
+c #3b88c3
+d #d64545
+--
+A.............A
+A.............A
+ABBB..........A
+ACCCCCCCCCCCCCA
+ACCCCCCCCCCCCCA
+AAAAAAAAAAAAAAA
+A.........A...A
+A.........AAAAA
+ABBB......A...A
+ADDDDDDDDDAAAAA
+ADDDDDDDDDA...A
+AAAAAAAAAAAAAAA
+A.........A...A
+A.........AAAAA
+A.........A...A
+
+== microwave | 15 | Microwave | drawn
+a #d64545
+b #39424e
+c #f2d27a
+d #7fd1b9
+e #c9d3db
+f #8a5a3b
+--
+.........AAA...
+.........AAAAA.
+.........AAA.A.
+.........AAAAA.
+BBBBBBBBBBBBBBB
+BcccccccccBdddB
+BcccccccccBBBBB
+BcccccccccBeBeB
+BcccccccccBBBBB
+BcccccccccBeBeB
+BcccccccccBBBBB
+BcccccccccBeeeB
+BBBBBBBBBBBBBBB
+.BB.........BB.
+FFFFFFFFFFFFFFF
+
+== rubber-duck | 15 | Rubber duck | drawn
+a #ffcc33
+b #2f3640
+c #f0801f
+d #e09a1b
+e #55acee
+--
+......AAAA.....
+.....AAAAAA....
+.....AAAbAA....
+.....AAAAAACCC.
+.....AAAAAACC..
+AA....AAAA.....
+AAA..AAAAAAA...
+AAAAAAAAAAAAA..
+AAAAdAAAAAAAAA.
+.AAAdAAAAAdAAA.
+.AAAAdddddAAAA.
+..AAAAAAAAAAA..
+...AAAAAAAAA...
+EEEEEEEEEEEEEEE
+EE.EEE.EEE.EEE.
+
+== plunger | 15 | Plunger | drawn
+a #b9773f
+b #c8372d
+c #f0a29b
+--
+......AAA......
+......AAA......
+......AAA......
+......AAA......
+......AAA......
+......AAA......
+......AAA......
+.....BBBBB.....
+....BBBBBBB....
+...BBcBBBcBB...
+..BBcBBBBBcBB..
+..BcBBBBBBBcB..
+..BBBBBBBBBBB..
+.BBBBBBBBBBBBB.
+.BBBBBBBBBBBBB.
+
+== curtains | 15 | Curtains | drawn
+a #8a5a3b
+b #b5446e
+c #bfe3f2
+d #f0b7cb
+e #ffd166
+--
+AAAAAAAAAAAAAAA
+BBBBBBBBBBBBBBB
+BBBBBBBBBBBBBBB
+BBBBBccAccBBBBB
+BBdBBccAccBBdBB
+BBdBBccAccBBdBB
+BBdBcccAcccBdBB
+BBdBAAAAAAABdBB
+eeeecccAccceeee
+BdBccccAccccBdB
+BdBBcccAcccBBdB
+BBdBcccAcccBdBB
+BBdBcccAcccBdBB
+BBdBAAAAAAABdBB
+BBdBB.....BBdBB
+
+== coffee-maker | 15 | Coffee maker | drawn
+a #39424e
+b #ff6b5e
+c #6b3e26
+d #7fb2d9
+e #e3f2fb
+--
+.AAAAAAAAAAA...
+.AAAAAAAAAAA...
+.AAbAAAAAAAA...
+.AAAAAAAAAAA...
+.AAAA...C......
+.AAAA.DDDDDD...
+.AAAA.DeeeeDDD.
+.AAAA.DCCCCD.D.
+.AAAA.DCCCCD.D.
+.AAAA.DCCCCDDD.
+.AAAA.DCCCCD...
+.AAAA.DDDDDD...
+.AAAAAAAAAAAAA.
+.AAAAAAAAAAAAA.
+.AA.........AA.
+
+== fireplace | 15 | Fireplace | drawn
+a #6b3e26
+b #b5533c
+c #f1d9c4
+d #2f2a2a
+e #f0801f
+f #ffd166
+g #8a96a3
+--
+AAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAA
+.BBBcBBBBBcBBB.
+.BcBBBcBcBBBcB.
+.BBBBdddddBBBB.
+.BcBdddddddBcB.
+.BBBdddddddBBB.
+.BcBdddEdddBcB.
+.BBBddEEEddBBB.
+.BcBddEfEddBcB.
+.BBBdEfffEdBBB.
+.BcBdEEfEEdBcB.
+.BBBAAAAAAABBB.
+.BcBdddddddBcB.
+GGGGGGGGGGGGGGG
+
+== birdhouse | 15 | Birdhouse | drawn
+a #d64545
+b #e0a860
+c #5e3719
+d #8a5a3b
+--
+.......A.......
+......AAA......
+.....AAAAA.....
+....AAAAAAA....
+...AAAAAAAAA...
+..AAAAAAAAAAA..
+.AABBBBBBBBBAA.
+.A.BBBcccBBB.A.
+...BBcccccBB...
+...BBcccccBB...
+...BBBcccBBB...
+...BBBBBBBBB...
+...BBBBBBBBB...
+.......D.......
+.......D.......
+
+== sponge | 15 | Sponge | twemoji:1f9fd
+a #ffcc4d
+b #ffac33
+c #f4900c
+--
+..AAAA.........
+.AbAbAA........
+AAAAAAAA.......
+AbAAAAbAbAA....
+AAAAAAAAAAbAA..
+CAAAAbAAAAAAAA.
+CCAAAAbAbAAAAAA
+CCCCAAAAAAAAAAA
+.CCCCbAAAAAAAbA
+..CCCCAAAAAAAAC
+....CCCAAAbAAAC
+.....CCCCAAAACC
+......CCCCCCCC.
+.......CCCCCCC.
+........CCCCC..
+
+== stool | 15 | Stool | drawn
+a #d64545
+b #b9773f
+--
+...AAAAAAAAA...
+..AAAAAAAAAAA..
+..AAAAAAAAAAA..
+...BBBBBBBBB...
+...BB.....BB...
+...BB.....BB...
+...BB.....BB...
+..BBBBBBBBBBB..
+..BB.......BB..
+..BB.......BB..
+..BB.......BB..
+.BBBBBBBBBBBBB.
+.BB.........BB.
+.BB.........BB.
+BBB.........BBB
+
+== blender | 15 | Blender | drawn
+a #39424e
+b #7fb2d9
+c #e3f2fb
+d #e0567a
+e #8fa0af
+f #ffd166
+--
+......AAA......
+....AAAAAAA....
+....BcccccB....
+....BcccccB....
+....BDDDDDB....
+....BDDDDDB....
+.....BDDDB.....
+.....BDDDB.....
+.....AAAAA.....
+....EEEEEEE....
+...EEEEEEEEE...
+...EEfEfEfEE...
+...EEEEEEEEE...
+...EEEEEEEEE...
+..AAAAAAAAAAA..
+
+== bucket | 15 | Bucket | twemoji:1faa3
+a #004a77
+b #55acee
+c #99aab5
+d #3b88c3
+e #88c9f9
+f #292f33
+--
+...AAAAAAAAA...
+.AAAAAAAAAAAAA.
+.bbAAAAAAAAAbb.
+CddddbbbdbddddC
+CEdddddddddddEC
+CEEEEEEEEEEEEEC
+.CEEEEEEEEEEEC.
+.CEEEEEEEEEEEC.
+..CEEEEEEEEEC..
+..ECEEEEEEECE..
+..EEfffffffEE..
+...EEEEfEEEE...
+...EEEEEEEEE...
+...EEEEEEEEE...
+....EEEEEEE....
+
+== comb | 15 | Comb | drawn
+a #8e5bb5
+b #e2cdf2
+--
+.AAAAAAAAAAAAA.
+AaaaaaaaaaaaaaA
+AabbbbbbbbbbbaA
+AaAaaAaAaAaaAaA
+AA.AA.AaA.AA.AA
+AA.AA.AaA.AA.AA
+AA.AA.AaA.AA.AA
+AA.AA.AaA.AA.AA
+AA.AA.AaA.AA.AA
+AA.AA.AaA.AA.AA
+AA.AA.AaA.AA.AA
+AA.AA.AaA.AA.AA
+.A.AA.AaA.AA.A.
+.A.A...A...A.A.
+.A...........A.
+
+== bathroom-sink | 15 | Bathroom sink | drawn
+a #5c6b78
+b #9db8cc
+c #eaf5fb
+--
+......AAA......
+.......A.......
+...AA..A..AA...
+....A..A..A....
+BBBBBBBBBBBBBBB
+BcccccccccccccB
+BBBBBBBBBBBBBBB
+.BBbbbbbbbbbBB.
+..BBBbbbbbBBB..
+....BBbbbBB....
+.....BBbBB.....
+.....BcBcB.....
+.....BcBcB.....
+.....BBbBB.....
+...BBBBBBBBB...
+
+== toaster | 15 | Toaster | drawn
+a #8f563b
+b #e8be84
+c #d64545
+d #fbe3df
+e #39424e
+--
+..AAAAAAAAAAA..
+.AbbbbbbbbbbbA.
+.AbbbbbbbbbbbA.
+..AbbbbbbbbbA..
+..AbbbbbbbbbA..
+.CCCCCCCCCCCCC.
+CCCCCCCCCCCCCCC
+CCdddCCCCCCCCCC
+CCdCCCCCCCCddCC
+CCdCCCCCCCCddCC
+CCCCCCCCCCCCCCC
+CCCCCCCCCCCCCCC
+CCCCCCCCCCCCCCC
+.CCCCCCCCCCCCC.
+..EE.......EE..
+
+== washing-machine | 15 | Washing machine | drawn
+a #9fb0be
+b #f4f7f9
+c #d64545
+d #3b88c3
+e #cfe8fa
+--
+.AAAAAAAAAAAAA.
+AbbbbbAaaaCAbAA
+AAAAAAAAAAaaAaA
+AaaAAbbbbbAAaaA
+AaAbbDDDDDbbAaA
+AAbbDDDdddDbbAA
+AAbDDeeDdDDDbAA
+AAbDDDDdDeeDbAA
+AAbDeDdDDDDDbAA
+AAbbDdDeeDDbbAA
+AaAbbDDDDDbbAaA
+AaaAAbbbbbAAaaA
+AaaaaAAAAAaaaaA
+AaaAAAAAAAAAaaA
+.AA.........AA.
+
+== cheese-grater | 15 | Cheese grater | drawn
+a #d64545
+b #8fa0af
+c #39424e
+--
+....AAAAAAA....
+....A.....A....
+...BbBBBBBbB...
+...BCbCbCbCB...
+...BbbbbbbbB...
+..BbCbCbCbCbB..
+..BbbbbbbbbbB..
+..BCbCbCbCbCB..
+..BbbbbbbbbbB..
+.BbCbCbCbCbCbB.
+.BbbbbbbbbbbbB.
+.BCbCbCbCbCbCB.
+.BbbbbbbbbbbbB.
+.BbCbCbCbCbCbB.
+.BBBBBBBBBBBBB.
+
+== tissue-box | 15 | Tissue box | drawn
+a #bcd3e6
+b #ffffff
+c #6f86c9
+d #2b3a67
+e #dfe6fb
+--
+.......A.......
+....A.AAA......
+....AAAaA......
+...AAbaaAAA....
+...AAbaabAA....
+....AaabaA.....
+.CCCCccCcCCCCC.
+CCccDDDDDDDccCC
+CcccccccccccccC
+CeccceccceccceC
+CcccccccccccccC
+CcceccceccceccC
+CcccccccccccccC
+CeccceccceccceC
+CCCCCCCCCCCCCCC
+
+== toothbrush-cup | 15 | Toothbrush cup | drawn
+a #3b88c3
+b #d64545
+c #ffffff
+d #ffd9d4
+e #2a9d8f
+f #bfe8e2
+--
+..AA......BBB..
+.CAA......BdB..
+.CAA......BdB..
+.CAA......BdB..
+..AA......BBB..
+..AaA.....BbB..
+...AA....BBB...
+..EeeEEEEeeeEE.
+..EEEeeeeeeeeE.
+..EffEeeeeeeeE.
+..EffEeeeeeeeE.
+..EffEeeeeeeeE.
+..EEEeeeeeeeeE.
+..EeeeeeeeeeeE.
+...EEEEEEEEEE..
+
+== salt-shaker | 15 | Salt shaker | drawn
+a #5c6b78
+b #eef2f5
+c #7fb2d9
+d #d9ecf8
+e #2b3a67
+--
+......AAA......
+.....AAAAA.....
+....AAbAbAA....
+....AbAbAbA....
+....AAAAAAA....
+....CdddddC....
+...CdddddddC...
+...CddEEEddC...
+...CddEddddC...
+...CbbEEEbbC...
+...CbbbbEbbC...
+...CbbEEEbbC...
+..CbbbbbbbbbC..
+..CbbbbbbbbbC..
+..CCCCCCCCCCC..
+
+== table-lamp | 15 | Table lamp | drawn
+a #f0932b
+b #ffd98a
+c #3b6ea5
+d #bcd7f0
+e #39424e
+--
+....AAAAAAA....
+....AaaaaaA....
+...AbAaaaAbA...
+...AbAaaaAbA...
+..AbAaaaaaAbA..
+..AbAaaaaaAbA..
+.AAAAaAaAaAAAA.
+.A.A.A.A.A.A.A.
+.......C.......
+......CcC......
+.....CcccC.....
+....CdCcCdC....
+.....CcccC.....
+......CcC......
+....EEEEEEE....
+
+== iron | 15 | Iron | drawn
+a #39424e
+b #3b88c3
+c #cfe8fa
+d #d64545
+e #8a96a3
+f #a9b6c2
+g #c98bb9
+h #f3d9ec
+--
+....AAAAAAA....
+...AA.....AA...
+...AA......AA..
+...AaBBBBBBbaA.
+..BbBBbbbbbbbB.
+.BbBccBbbbDbbB.
+BBBBBBBBBBBBBB.
+BccccccccccccB.
+EeEEeEEEeEEeEEE
+.F..F...F..F...
+..F..F...F..F..
+.F..F...F..F...
+GgGGgGGGgGGgGGG
+GghgghgghgghggH
+GGGGGGGGGGGGGGG
+
+== hair-dryer | 15 | Hair dryer | drawn
+a #d6589f
+b #f9cfe4
+c #39424e
+d #7a2a58
+--
+...AAAAAA......
+.AAAAaaaAAA....
+AAAbbAaaaaAAACC
+AAbAAaaaaaaaaCC
+AAbAaDDDaaaaaCC
+AaAaaDDDaaaaACC
+AAaaaaaaaaaAA..
+.AAAaaaaAAAA...
+...AaaAAA......
+...AaaA........
+...AaDA........
+...AaDA........
+...AaaA........
+...AAaA........
+....CCCCCCCCCCC
+
+== lotion-bottle | 15 | Lotion bottle | twemoji:1f9f4
+a #ccd6dd
+b #99aab5
+c #66757f
+d #ffac33
+e #ffcc4d
+f #ffe8b6
+--
+...AAAAAA......
+..ABBBBBB......
+......CC.......
+....BBBBBB.....
+....BbbbbB.....
+...DEeeeeDD....
+..DDddddddDD...
+..DddddddddD...
+..DdddffdddD...
+.DDddffffddDD..
+.DdddffffdddD..
+.DddddffddddD..
+.DddddddddddD..
+.DDddddddddDD..
+..DDDDDDDDDD...
+
+== frying-pan | 15 | Frying pan | drawn
+a #2f3640
+b #7b8794
+c #ffffff
+d #f5a623
+--
+...AAAAA.......
+.AABBBBBAA.....
+.ABBBBBBBA.....
+ABBcccccBBA....
+ABccDDDccBA....
+ABccDDDccBA....
+ABBcDDDccBA....
+ABBcccccBBA....
+.ABBBccBBA.....
+.AABBBBBAAA....
+...AAAAA.AAA...
+..........AAA..
+...........AAA.
+............AAA
+.............AA
+
+== faucet | 15 | Faucet | drawn
+a #39424e
+b #8fa0af
+c #e6edf2
+d #3b9be0
+--
+....AAAAAA.....
+......AA.......
+B....BBBB......
+BB.BBBbbBBBB...
+BBBBBBBBBbbBB..
+BbBccccccBbbBB.
+BBBBBBBBBBbbbB.
+BB.......BBbbB.
+B.........BbbB.
+..........BbbB.
+.........BBBBBB
+...........D...
+..........DDD..
+..........DDD..
+...........D...
+
+== oven-mitt | 15 | Oven mitt | drawn
+a #d64545
+b #ffe3df
+c #3b6ea5
+--
+....AAAAAA.....
+...AAaaaaAA....
+...AabaabaA....
+...AaaaaaaA.AA.
+...AbaabaaAAAAA
+...AaaaaaaaaaaA
+...AabaabaaaaAA
+...AaaaaaaaaAA.
+...AbaabaaaAA..
+...AaaaaaaAA...
+...AabaabaA....
+...AaaaaaaA....
+..CCccccccCC...
+..CccccccccC...
+..CCCCCCCCCC...
+
+== piggy-bank | 15 | Piggy bank | drawn
+a #f0b429
+b #f08fb0
+c #39424e
+d #d9628c
+--
+......AAA......
+......AaA......
+..BB..AaA......
+..BBBBBBBBBB...
+.BBbbbbbbbbBBB.
+BBCbbbbbbbbbbBB
+BbbbbbbbbbbbbB.
+DdbbbbbbbbbbbB.
+DdbbbbbbbbbbbB.
+BBbbbbbbbbbbBB.
+.BBbbbbbbbbbB..
+..BbBBBBBBBbB..
+..BbB.....BbB..
+..BbB.....BbB..
+..DDD.....DDD..
+
+== coat-hanger | 15 | Coat hanger | drawn
+a #8a96a3
+b #c08a50
+c #3b6ea5
+--
+......AAA......
+.....A...A.....
+........AA.....
+........A......
+.......A.......
+......BBB......
+.....BBBBB.....
+....BB...BB....
+...BB.....BB...
+..BB.......BB..
+.BB.........BB.
+BBBBBBBBBBBBBBB
+...CCCCCCCCC...
+...CCCCCCCCC...
+...CCCC.CCCC...
+
+== spray-bottle | 15 | Spray bottle | drawn
+a #d64545
+b #55acee
+c #7a5bb5
+d #f4e9cd
+--
+.....AAAAAAA...
+B.B..AaaaaaaA..
+....AaaAaaAAA..
+.B.B.AA.AA.....
+B.B..A..AA.....
+..B.A...AA.....
+.......CCCC....
+......CccccC...
+.....CCCCCCCC..
+.....CddddddC..
+.....CddCCddC..
+.....CddCCddC..
+.....CddddddC..
+.....CCCCCCCC..
+.....CCCCCCCC..
+
+== watering-can | 15 | Watering can | drawn
+a #39424e
+b #4f9d69
+c #c4ead0
+d #55acee
+--
+......AAAAA....
+.....AA...AA...
+.....A.....A...
+BB...BBBBBBA...
+BBB..BbbbbbBAA.
+.BBB.BbBBbbB.AA
+..BBBBBccBbB..A
+D..BBbBccBbB..A
+..D.BbbBBbbB..A
+D...BbbbbbbB.AA
+..D.BbbbbbbBAA.
+D...BbbbbbbB...
+....BbbbbbbB...
+....BbbbbbbB...
+...BBBBBBBBBB..
+
+== desk-fan | 15 | Desk fan | drawn
+a #39424e
+b #e6edf2
+c #3b88c3
+d #d64545
+--
+.....AAAAA.....
+...AAbbbbbAA...
+..AbCCbbbCCbA..
+.AbCccCbCccCbA.
+.AbbCCCbCCCbbA.
+.AbbbbDDDbbbbA.
+.AbbCCCbCCCbbA.
+.AbCccCbCccCbA.
+..AbCCbbbCCbA..
+...AAbbbbbAA...
+.....AAAAA.....
+.......A.......
+.......A.......
+......AaA......
+...AAAAAAAAA...
+
+== vase-of-flowers | 15 | Vase of flowers | drawn
+a #e0567a
+b #ffd166
+c #4f8f3a
+d #3b88c3
+e #cfe8fa
+--
+......AAA......
+.....AAbAA.....
+.AA...AAA...AA.
+AAbA...C...AbAA
+.AA.C..C.CC.AA.
+..C..C.C.C..C..
+...CC.CCC..C...
+....CCCCCCC....
+.....DDDDD.....
+....DDDDDDD....
+...DDeDDDeDD...
+...DeDDDDDeD...
+...DDDDDDDDD...
+....DDDDDDD....
+.....DDDDD.....
+
+== coffee-mug | 15 | Coffee mug | drawn
+a #a9b6c2
+b #2a9d8f
+c #6b3e26
+d #f4e9cd
+e #e0b15a
+--
+....A..A.......
+...A..A........
+....A..A.......
+.BBBBBBBBBB....
+.BccccccccBBB..
+.BbbbbbbbbB.BB.
+.BbbddbbbbB..B.
+.BbbddbbbbB..B.
+.BbbbbbbbbB..B.
+.BbbbbbbbbB.BB.
+.BbbbbbbbbBBB..
+.BBbbbbbbBB....
+..BBbbbbBB.....
+...BbbbbB......
+EEEEEEEEEEEE...
+
+== saucepan | 15 | Saucepan | drawn
+a #39424e
+b #8fa0af
+c #e6edf2
+d #f0932b
+e #ffd166
+--
+......AA.......
+......AA.......
+...BBBbbBBB....
+.BBbbbbbbbbBB..
+AAAAAAAAAAAAA..
+.BBccBbbbbbbAAA
+.BBcBbbbbbbbAAA
+.BBcBbbbbbbB...
+.BbBbbbbbbbbB..
+.BbbbbbbbbbbB..
+..BBBBBBBBBB...
+..D.D.D.D.D.D..
+..D.D.D.D.D.D..
+AAAAAAAAAAAAAAA
+AAEAAAAEAAAAEAA
+
+== door | 20 | Door | twemoji:1f6aa
+a #bf6952
+b #854836
+c #ac5640
+d #ffac33
+e #8a96a3
+--
+...AAAAAAAAAAAAAA...
+...AAbbbbbbbbbbAA...
+...AAbAAAAAAAACAA...
+...AAbAAAAAAAACAA...
+...AAbAAAAAAAACAA...
+...AAbAAAAAAAACAA...
+...AAbCCCCCCCCCAA...
+...AAAAAAAAAAAAAA...
+...AAdAAAAAAAAAAA...
+...AAdAAAAAAAAAAA...
+...AAAAAAAAAAAAAA...
+...AAbbbbbbbbbbAA...
+...AAbCCCCCCCCCAA...
+...AAAAAAAAAAAAAA...
+...AAAAAAAAAAAAAA...
+...AAbbbbbbbbbbAA...
+...AAbCCCCCCCCCAA...
+...AAAAAAAAAAAAAA...
+...AAAAAAAAAAAAAA...
+EEEEEEEEEEEEEEEEEEEE
+
+== window | 20 | Window | twemoji:1fa9f
+a #d79e84
+b #bf6952
+c #ffffff
+d #8ccaf7
+--
+AAAAAAAAAAAAAAAAAAAB
+AccccccccBBcccccccdB
+AccccccccBBccccccddB
+AccccccccBBcccccdddB
+AccccccccBBccccddddB
+AccccccccBBcccdddddB
+AccccccccBBccddddddB
+AccccccccBBcdddddddB
+AccccccccBBddddddddB
+ABBBBBBBBBBBBBBBBBBB
+ABBBBBBBBBBBBBBBBBBB
+AcccccccdBBddddddddB
+AccccccddBBddddddddB
+AcccccdddBBddddddddB
+AccccddddBBddddddddB
+AcccdddddBBddddddddB
+AccddddddBBddddddddB
+AcdddddddBBddddddddB
+AddddddddBBddddddddB
+BBBBBBBBBBBBBBBBBBBB
+
+== chair | 20 | Chair | twemoji:1fa91
+a #c1694f
+b #a4523a
+c #d99e82
+--
+.....AA..........AA.
+.....AABAAAAAAAAAAA.
+.....AABAAAAAAAAAAA.
+.....AABAAAAAAAAAAA.
+.....AABAAAAAAAAAAA.
+.....AABAAAAAAAAAAA.
+.....AA..A.A..A.AAA.
+.....AA..A.A..A.AAA.
+.....AA..A.A..A.AAA.
+.....AA..A.A..A.AAA.
+.....AA..A.A..A.AAA.
+....ccccccccccccccc.
+.cccccccccccccccccc.
+AAAAAAAAAAAAAAAAAcB.
+.ABBABBA.....BBABBB.
+.AAA.BB......AAABBB.
+.AAA.BB......AAABBB.
+.AAA.BB......AAABBB.
+.AAA.BB......AAA.BB.
+..AA.........AA.....
+
+== clothesline | 20 | Clothesline | drawn
+a #8a5a3b
+b #d64545
+c #3b88c3
+d #f0b429
+e #ffffff
+f #5c913b
+--
+.A................A.
+.AAAAAAAAAAAAAAAAAA.
+.A..A...A....A....A.
+.A.BB.BB.C.CDDDDD.A.
+.ABBBBBBBCCCDDDDD.A.
+.ABBeeeBBCCCDDDDD.A.
+.A.BeeeB.CCCDeDeD.A.
+.A.BBBBB.C.CDDDDD.A.
+.A.BeeeB.C.CDDDDD.A.
+.A.BBBBB.C.CDDDDD.A.
+.A.BBBBB.C.CDDDDD.A.
+.A.......CC.......A.
+.A................A.
+.A................A.
+.A.....FF.........A.
+.A.F..FFF..F......A.
+.AFFFFFFFFFFFF.FF.A.
+FFFFFFFFFFFFFFFFFFFF
+FFDFFFFFFFDFFFFFDFFF
+FFFFFFFFFFFFFFFFFFFF
+
+== mirror | 20 | Mirror | twemoji:1fa9e
+a #ffac33
+b #c1694f
+c #662113
+d #d99e82
+e #ffd983
+f #bbddf5
+g #f5f8fa
+--
+.........AA.........
+......AAAAAAA.......
+....ABAAAAAAAABA....
+..ACCCCCCCCCCCCCCA..
+..AdddddddddddddeA..
+..AdFFFFFFFFFFggeA..
+..AdFFFFFFFFFgggeA..
+..AdFFFFFFFFggggeA..
+..AdFFFFFFFgggggeA..
+..AdFFFFFFFggggFeA..
+..AdFFFFFFggggFFeA..
+..AdFFFFFggggFFFeA..
+..AdFFFFFggggFFFeA..
+..AdFFFFggggFFFFeA..
+..AdFFFggggFFFFFeA..
+..AdFFgggggFFFFFeA..
+..AdeeeeeeeeeeeeeA..
+..ABBBBBBBBBBBBBBA..
+....ABAABAAAAABA....
+.........AA.........
+
+== toilet | 20 | Toilet | twemoji:1f6bd
+a #99aab5
+b #e1e8ed
+c #ccd6dd
+d #aab8c2
+--
+...........A........
+...........AAbbbbbbb
+...........AACCCCCCC
+...........AAbbbbbbb
+...........AAbbbbbbb
+...........AAbbbbbbb
+...........AAbbbbbbb
+...........AAbbbbbbb
+..........CCbbbbbbbb
+.AAAAAAAAACCbbbbbbbb
+bbbbbbbbbbbbbbbbbbbb
+DDDDDDDDDDDDDDDDDD..
+bbbbbbbbbbbbDDDDD...
+bbbbbbbbbbbbDDDDD...
+.bbbbbbbbbbDDDDDD...
+...bbbbbbDDDDDDDD...
+....DDDDDDDDDDDDD...
+....DDDDDDDDDDDDD...
+....DDDDDDDDDDDDD...
+....DDDDDDDDDDDDD...
+
+== cutting-board | 20 | Cutting board | drawn
+a #d9a566
+b #a8683a
+c #5c913b
+d #c5d0d9
+e #f0801f
+f #39424e
+--
+.......AAAAAA.......
+......AAAAAAAA......
+......AAA..AAA......
+......AAA..AAA......
+......AAAAAAAA......
+.AAAAAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAAAAAAA
+AAbbbbbbbbbbbbbbbbAA
+AbAAAAAAAAAAAAAAAAbA
+AbAACCbAAAAAAADbAAbA
+AbACCEbbAAAAADDbAAbA
+AbbCEEEbbAAAADDbAAbA
+AbAbbEEEbbbAADDbAAbA
+AbAAbbEEEEbAADDbAAbA
+AbAAAbbEEEbbADDbAAbA
+AbAAAAAbbEEbAFFbAAbA
+AbAAAAAAAbbAAFFbAAbA
+AbAAAAAAAAAAAFFbAAbA
+AAbbbbbbbbbbbbbbbbAA
+.AAAAAAAAAAAAAAAAAA.
+
+== lock | 20 | Padlock | twemoji:1f512
+a #aab8c2
+b #ffac33
+--
+.......AAAAAA.......
+......AAAAAAAA......
+.....AAAA..AAAA.....
+....AAA......AAA....
+....AA........AA....
+....AA........AA....
+....AA........AA....
+...AAA........AAA...
+..BBBBBBBBBBBBBBBB..
+.BBBBBBBBBBBBBBBBBB.
+.BBBBBBBBBBBBBBBBBB.
+.BBBBBBBBBBBBBBBBBB.
+.BBBBBBBBBBBBBBBBBB.
+.BBBBBBBBBBBBBBBBBB.
+.BBBBBBBBBBBBBBBBBB.
+.BBBBBBBBBBBBBBBBBB.
+.BBBBBBBBBBBBBBBBBB.
+.BBBBBBBBBBBBBBBBBB.
+.BBBBBBBBBBBBBBBBBB.
+..BBBBBBBBBBBBBBBB..
+
+== bed | 20 | Bed | twemoji:1f6cf
+a #8a5a3b
+b #bfe3f2
+c #5c913b
+d #c1694f
+e #55acee
+f #a98a6b
+--
+............AAAAAA..
+............AbbbbA..
+............AbbccA..
+............AAAAAA..
+D...................
+D...................
+D...................
+D...................
+DCCC................
+DCCCCC.............D
+D.CCCC.............D
+DEEEEEEEEEEEEEEEEEED
+DEEEEEEEEEEEEEEEEEED
+DEEEEEEEEEEEEEEEEEED
+DEEEEEEEEEEEEEEEEEED
+DDDDDDDDDDDDDDDDDDDD
+DDDDDDDDDDDDDDDDDDDD
+D..................D
+D..................D
+FFFFFFFFFFFFFFFFFFFF
+
+== izakaya-lantern | 20 | Paper lantern | twemoji:1f3ee
+a #292f33
+b #be1931
+c #dd2e44
+d #f6a5ad
+--
+....AAAAAAAAAAAA....
+....AAAAAAAAAAAA....
+...BBBBBBBBBBBBBB...
+..CddddddCCddddddC..
+.BBBBBBBBBBBBBBBBBB.
+.BBBBBBBBBBBBBBBBBB.
+CddddddddCCddddddddC
+BBBBBBBBBBBBBBBBBBBB
+CCCCCCCCCCCCCCCCCCCC
+BddddddddBBddddddddB
+CCCCCCCCCCCCCCCCCCCC
+BBBBBBBBBBBBBBBBBBBB
+CddddddddCCddddddddC
+BBBBBBBBBBBBBBBBBBBB
+.CCCCCCCCCCCCCCCCCC.
+.CdddddddCCdddddddC.
+..BBBBBBBBBBBBBBBB..
+...CCCCCCCCCCCCCC...
+....AAAAAAAAAAAA....
+....AAAAAAAAAAAA....
+
+== amphora | 20 | Greek vase | twemoji:1f3fa
+a #272b2b
+b #c1694f
+c #8a5a3b
+--
+.......AAAAAA.......
+...BBBBBBBBBBBBBB...
+...BBBBBBBBBBBBBB...
+...B..BBBBBBBB..B...
+...B.BBBBBBBBBB.B...
+...BBBBBBBBBBBBBB...
+...AAAAAAAAAAAAAA...
+..AABAABBAABABAABA..
+..AAAAABAAAAAAAABA..
+..AAAAABAAABAAAABA..
+..AAAAAAAAAAAAAAAA..
+...BBBBBBBBBBBBBB...
+....BBBBBBBBBBBB....
+....BBBBBBBBBBBB....
+.....BBBBBBBBBB.....
+......BBBBBBBB......
+.......BBBBBB.......
+......AAAAAAA.......
+......AAAAAAAA......
+CCCCCCCCCCCCCCCCCCCC
+
+== kettle | 20 | Kettle | drawn
+a #39424e
+b #8a96a3
+c #d64545
+d #f7b5ae
+e #c5ccd3
+f #f6a63c
+g #39506b
+--
+.......AAAAAA.......
+.....AAA....AAA.....
+....AA........AA....
+....AA...BB...AA....
+....AA..BBBB..AA....
+....ACCCCCCCCCCA....
+...CCCCCCCCCCCCCC...
+CC.CCddCCCCCCCCCC...
+CCCCCddCCCCCCCCCCC..
+.CCCCdCCCCCCCCCCCC..
+.CCCCdCCCCCCCCCCCCC.
+..CCCdCCCCCCCCCCCCC.
+...CCCCCCCCCCCCCCCC.
+...CCCCCCCCCCCCCCCC.
+...CCCCCCCCCCCCCCCC.
+...CCCCCCCCCCCCCCC..
+....CCCCCCCCCCCCCC..
+....eeeeeeeeeeeeee..
+.....FF.FF.FF.FF....
+....GGGGGGGGGGGGGG..
+
+== colander | 20 | Colander | drawn
+a #f2cf7a
+b #d19a3a
+c #6f86b0
+d #e6ecf7
+--
+......AAA...AA......
+...AAAAAAA.AAAA.....
+..AABAABAAAABAAAAA..
+.AAAAAAAAABAAAABAAA.
+CCCCCCCCCCCCCCCCCCCC
+CCCCCCCCCCCCCCCCCCCC
+C.CCCCCCCCCCCCCCCC.C
+C.CCCdCCCdCCCdCCCC.C
+CCCCCCCCCCCCCCCCCCCC
+..CCCdCCCdCCCdCCCC..
+..CCCCCCCCCCCCCCCC..
+..CdCCCdCCCdCCCdCC..
+...CCCCCCCCCCCCCC...
+...CCCdCCCdCCCdCC...
+....CCCCCCCCCCCC....
+.....CCdCCdCCdC.....
+......CCCCCCCC......
+.......CCCCCC.......
+......CCCCCCCC......
+.....CCC....CCC.....
+
+== couch-and-lamp | 20 | Couch and lamp | twemoji:1f6cb
+a #fcab40
+b #ccd6dd
+c #5d9040
+d #78b159
+e #3f7123
+--
+..............AAAAA.
+..............AAAAA.
+.............AAAAAA.
+.............AAAAAAA
+.............AAAAAAA
+.............AAAAAAA
+...............BB...
+.......CCCCC....B...
+....CCCCCCCCCCC.B...
+...CCCCCCCCCCCCCB...
+..CCCCCCCCCCCCCCB...
+.ddCCCCCCCCCCCCCd...
+dddCCCCCCCCCCCCddd..
+ddddCCCCCCCCCCCddd..
+.dddCdddCCddddCddd..
+.dddddddddddddddd...
+.ddddddddddddddddBB.
+.dddEEEEEEEEEEEddBB.
+.dddEEEEEEEEEEEdd...
+.dd............dd...
+
+== stove | 20 | Stove | drawn
+a #39424e
+b #d64545
+c #f5d5d0
+d #c5ccd3
+e #f6a63c
+--
+......AAAAAAAA......
+....BBBBBBBBBBBB....
+..BBBBccBBBBBBBBBB..
+..B.BBccBBBBBBBB.B..
+..BBBBccBBBBBBBBBB..
+....BBBBBBBBBBBB....
+....BBBBBBBBBBBB....
+AAAAAAAAAAAAAAAAAAAA
+dAAdAAddddddddAAdAAd
+dAAdAAddddddddAAdAAd
+dddddddddddddddddddd
+dAAAAAAAAAAAAAAAAAAd
+dAccccccccccccccccAd
+dAAAAAAAAAAAAAAAAAAd
+dAAeeeeeeeeeeeeeAAAd
+dAAeeeeeeeeeeeeeAAAd
+dAAeeeeeeeeeeeeeAAAd
+dAAeeeeeeeeeeeeeAAAd
+dAAAAAAAAAAAAAAAAAAd
+AAA..............AAA
+
+== cuckoo-clock | 20 | Cuckoo clock | drawn
+a #8a4a2a
+b #39424e
+c #c9813f
+d #fff6e0
+e #f0c22f
+f #5c913b
+--
+.........AA.........
+........AAAA........
+.......AAAAAA.......
+......AAAAAAAA......
+.....AAAAAAAAAA.....
+....AAABBBBBBAAA....
+...AAACBddddBCAAA...
+..AAACCBEEEEBCCAAA..
+.AAACCCBBEEBBCCCAAA.
+.AACCCCCCCCCCCCCCAA.
+...CCCddddddddCCC...
+...CCddddBBddddCC...
+...CCddddBBddddCC...
+...CCddddBBddddCC...
+...CCddddddddddCC...
+...CCCddddddddCCC...
+..FFCCCCCCCCCCCCFF..
+...B.....BB.....B...
+...B.....BB.....B...
+..EEE...EEEE...EEE..
+
+== jar | 20 | Jar | twemoji:1fad9
+a #f9ca55
+b #f19020
+c #c4c9c8
+d #aeb3b2
+e #ffffff
+--
+.....AAAAAAAAAA.....
+...AAbAAAAAAAAbAA...
+...AAAAAAAAAAAAAA...
+...bbbbbbAAbbbbbb...
+...CbbbbbbbbbbbbC...
+...CCCCCCCCCCCdCC...
+..CCCCCCCCCCCCCCCC..
+..CCeCCCCCCCCCCCCC..
+..CCeCCCCCCCCCCCCC..
+..CCeCCCCCCCCCCCCC..
+..CCeCCCCCCCCCCCCC..
+..CCeCCCCCCCCCCCCC..
+..CCeCCCCCCCCCCCCC..
+..CCeCCCCCCCCCCCCC..
+..CCeCCCCCCCCCCCCC..
+..CCeCCCCCCCCCCCCC..
+..CCedddddddddddCC..
+..CdeddddddddddddC..
+..CCddddddddddddCC..
+.....CCCCCCCCCC.....
+
+== knife-fork-plate | 20 | Place setting | twemoji:1f37d
+a #99aab5
+b #e1e8ed
+c #ccd6dd
+--
+a.a.aa.BBBBBB....aa.
+a.a.aaBBBBBBBBB.aaa.
+a.aBaaBBBBBBBBBBaaa.
+a.aBaaBBccccBBBaaaa.
+aBaBaaccBBBBccBaaaa.
+aaaaaaBBBBBBBBcaaaa.
+aaaaaBBBBBBBBBBaaaa.
+BaaaaBBBBBBBBBBaaaaB
+BBaaBBBBBBBBBBBaaaaB
+BBaaBBBBBBBBBBBBaaaB
+BBaaBBBBBBBBBBBBcaaB
+BBaaBBBBBBBBBBBBcaaB
+BBaacBBBBBBBBBBcBaaB
+.BaacBBBBBBBBBBcBaa.
+.BaaBcBBBBBBBBcBBaa.
+..aaBBccBBBBccBBBaa.
+..aaBBBBccccBBBBBaa.
+..aaBBBBBBBBBBBBBaa.
+..aa.BBBBBBBBBB..aa.
+..aa...BBBBBB....aa.
+
+== ironing-board | 20 | Ironing board | drawn
+a #39424e
+b #3b88c3
+c #cfe8fa
+d #8a96a3
+e #c98bb9
+f #f6dff0
+--
+............AAAAA...
+...........AA...AA..
+...........ABBBBAA..
+..........BBBBBBBB..
+.........BBccBBBBB..
+........BBBBBBBBBB..
+........DDDDDDDDDD..
+.EEEEEEEEEEEEEEEEEEE
+EEEEEEEEEEEEEEEEEEEE
+EfEEfEEfEEfEEfEEfEEE
+.EEEEEEEEEEEEEEEEEEE
+...DD..........DD...
+...DD..........DD...
+....DD........DD....
+....DDDDDDDDDDDD....
+....DD........DD....
+...DD..........DD...
+...DD..........DD...
+..DD............DD..
+.DDDD..........DDDD.
+
+== bathtub | 20 | Bathtub | twemoji:1f6c1
+a #ccd6dd
+b #99aab5
+c #c9d3db
+--
+.............AA..AA.
+.............BB...A.
+............AAAA..A.
+..................A.
+..................A.
+..................A.
+..................A.
+.................BA.
+.................BA.
+BBBBBBBBB.........A.
+.AAAAAABBBBBBBBBBBBB
+.AAAAAAAAAAAAAAAAAAA
+.AAAAAAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAAAAAA.
+..AAAAAAAAAAAAAAAAA.
+...AAAAAAAAAAAAAAAA.
+....AAAAAAAAAAAAAA..
+.....AAAAAAAAAAAAA..
+......BB.......B....
+CCCCCCCCCCCCCCCCCCCC
+
+== stand-mixer | 20 | Stand mixer | drawn
+a #d64545
+b #ffd9d4
+c #39424e
+d #9fb0be
+e #eaf1f6
+--
+...AAAAAAAAAAAAA....
+..AAAAAAAAAAAAAAA...
+.AAbbbbAAAAAAAAAAA..
+.AAAAAAAAAAAAAAAAAA.
+.CCCCAAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAAAAAA.
+..AAAAAAAAAAAAAAAAA.
+....CC.......AAAAAA.
+....CC........AAAAA.
+.DDDDDDDDDD...AAAAA.
+..D.CC...D....AACAA.
+..DeeeeeeD....AAAAA.
+..DeeeeeeD....AAAAA.
+..DDDDDDDDD...AAAAA.
+...DeeDDDD....AAAAA.
+...DDeeDDD...AAAAAA.
+....DDDDDD..AAAAAAA.
+.....DDDD..AAAAAAAA.
+.AAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAA
+
+== rocking-chair | 20 | Rocking chair | drawn
+a #a8683a
+b #d64545
+c #ffd9d4
+--
+...AA...............
+..AAAA..............
+..AAAAA.............
+...AA.AA............
+...AA..AA...........
+...AAA.AA...........
+....AA..AA..........
+....AAAAAA..........
+....AA..AA..AAAAAA..
+....AAA.AAAAAAAAAA..
+.....AA.AAA.....AA..
+.....BBBBBBBBBBBBBB.
+.....BBcBBcBBcBBcBB.
+.....AAAAAAAAAAAAAA.
+.....AA........AA...
+.....AAAAAAAAAAAA...
+....AA..........AA..
+A...AA..........AA.A
+AAAAAA..........AAAA
+..AAAAAAAAAAAAAAAA..
+
+== dish-rack | 20 | Dish rack | drawn
+a #7fb2d9
+b #d64545
+c #ffffff
+d #f0b429
+e #8a96a3
+f #cfe3ee
+--
+...AAA.AAA.AAA......
+..AAAAAAAAAAAAA..B..
+.AAccAAccAAccAAA.B..
+.AcccAcccAcccAcA.B..
+.AcccAcccAcccAcADB..
+.AcccAcccAcccAcADB..
+.AcccAcccAcccAcADDD.
+.AAccAAccAAccAAADDD.
+EEEEEEEEEEEEEEEEEEEE
+E..E..E..E..E..E..EE
+E..E..E..E..E..E..EE
+EEEEEEEEEEEEEEEEEEEE
+E..E..E..E..E..E..EE
+EEEEEEEEEEEEEEEEEEEE
+..EE............EE..
+ffffffffffffffffffff
+.AAAAAAAAAAAAAAAAAA.
+..A....A....A....A..
+.A...A...A....A.....
+....................
+
+== tv | 20 | Television | twemoji:1f4fa
+a #31373d
+b #55acee
+c #66757f
+--
+......A......A......
+......AA....AA......
+.......AA..AA.......
+........AAAA........
+.AAAAAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAAAAAAA
+AAAAbbbbbbbbbbbbAAAA
+AAAbbbbbbbbbbbbbbAAA
+AAAbbbbbbbbbbbbbbAAA
+AAbbbbbbbbbbbbbbbAAA
+AAbbbbbbbbbbbbbbbbAA
+AAbbbbbbbbbbbbbbbbAA
+AAbbbbbbbbbbbbbbbbAA
+AAbbbbbbbbbbbbbbbbAA
+AAAbbbbbbbbbbbbbbAAA
+AAAbbbbbbbbbbbbbbAAA
+AAAAbbbbbbbbbbbbAAAA
+AccAAAAbbbbbbAAAAccA
+AccAAAAAAAAAAAAAAccA
+.AAAAAAAAAAAAAAAAAA.
+
+== bulb | 20 | Light bulb | twemoji:1f4a1
+a #f5d142
+b #ffd983
+c #ffcc4d
+d #99aab5
+e #ccd6dd
+--
+A.A....BBBBBB....A.A
+.A...BBBBBBBBB....A.
+A.A.BBBBBBBBBBB..A.A
+...BBBBBBBBBBBBB....
+..BBBBBBBBBBBBBBB...
+..BBBBBBBBBBBBBBB...
+..BBBBccBBBccBBBB...
+..BBBBBccBccBBBBB...
+..BBBBBBcccBBBBBB...
+A.ABBBBBBcBBBBBB.A.A
+.A..BBBBBcBBBBB...A.
+A.A..BBBBcBBBB...A.A
+.....BBBBcBBBB......
+.....BBBBcBBBB......
+.....DDeeeeeee......
+.....eeeeDDDDD......
+.....DDDDDeeee......
+.....eeeeeeDDD......
+......DDDDDDD.......
+........eee.........
+
+== chandelier | 20 | Chandelier | drawn
+a #e0a830
+b #ffe08a
+c #fff6d6
+d #9fd4f0
+--
+.........AA.........
+.........AA.........
+.........AA.........
+........AAAA........
+.B......AAAA......B.
+.B......AAAA......B.
+BBB.B...AAAA...B.BBB
+.B.BBB..AAAA..BBB.B.
+.c..B...AAAA...B..c.
+.c..c..AAAAAA..c..c.
+.c..c..AcAAcA..c..c.
+AAA.c..AAAAAA..c.AAA
+.AA.AAA.AAAA.AAA.AA.
+..AA.AA.AAAA.AA.AA..
+...AAAAAAAAAAAAAA...
+....AAAAAAAAAAAA....
+..D...D.AAAA.D...D..
+..D...D..AA..D...D..
+......D..DD..D......
+.........DD.........
+
+== mixing-bowl | 20 | Mixing bowl | drawn
+a #8a5a3b
+b #9fb0be
+c #fdf3e0
+d #3b9bbf
+e #cfeaf5
+--
+...............AAA..
+..............AAAA..
+..............AAA...
+.............AAA....
+............BB......
+..........BBBBB.....
+.........BB.B.BB....
+........BB.B.B.B....
+.......BBB.B.B.B....
+cccccccBBcBcBccccccc
+DDDDDDDDDDDDDDDDDDDD
+DDDDDDDDDDDDDDDDDDDD
+.DDeeDDDDDDDDDDDDDD.
+.DDeeDDDDDDDDDDDDDD.
+.DDDeeDDDDDDDDDDDDD.
+..DDDeDDDDDDDDDDDD..
+..DDDDDDDDDDDDDDDD..
+...DDDDDDDDDDDDDD...
+.....DDDDDDDDDD.....
+......DDDDDDDD......
+
+== roll-of-paper | 20 | Toilet paper | twemoji:1f9fb
+a #ccd6dd
+b #e1e8ed
+c #f5f8fa
+d #66757f
+e #99aab5
+--
+..AAABBBBBBBBBB.....
+.AAAAABccccccccc....
+.AAAAAABccccccccc...
+AAAAAAABccccccccc...
+AAddAAAAcccccccccc..
+AAdddAAAcccccccccc..
+AAEEdAAABccccccccc..
+AAEEEAAAcccccccccc..
+AAEEEAAAcccccccccc..
+AAAAAAAEcccccccccc..
+.AAAAAAEcccccccccc..
+.AAAAAAEcccccccccc..
+..AAAAEEcccccccccc..
+.......EBcaccAcAcA..
+........cccccccccc..
+........Bccccccccc..
+........Bccccccccc..
+........Bcccccccccc.
+.........bccccccccc.
+..........BBBBBBBBBB
+
+== hanging-lamp | 20 | Hanging lamp | drawn
+a #39424e
+b #3f8f7a
+c #bfe8dc
+d #ffd98a
+e #d64545
+f #a8683a
+--
+.........A..........
+.........A..........
+.........A..........
+........AAA.........
+.......BBBBB........
+......BBBBBBB.......
+.....BBcBBBBBBB.....
+....BBcBBBBBBBBBB...
+...BBcBBBBBBBBBBB...
+..BBBBBBBBBBBBBBBB..
+..AAAAAAAAAAAAAAAA..
+.......DDDDDD.......
+..D.D...DDDD...D..D.
+..D...............D.
+.....E..............
+....EEE....AAAA.....
+....EEE....AAAAAA...
+FFFFFFFFFFFFFFFFFFFF
+FFFFFFFFFFFFFFFFFFFF
+..FF............FF..
+
+== soap | 20 | Bar of soap | twemoji:1f9fc
+a #ccd6dd
+b #f5f8fa
+c #f4abba
+d #ffccd6
+e #ea596e
+--
+...AB.....CCCCC.....
+AB.ABBB.ABBddddCC...
+AA..ABBBdAAdddddCC..
+.BBBABBBdddddddddC..
+.BBBBAAddddddddddCC.
+.AABBBdddddddddddCC.
+...AAAdddddddddddCC.
+.BBdddddddddddddCCE.
+.ABdddddddddddddCCE.
+.CddddddddddddDCCEBB
+.CddddddddddddCCCEBB
+.CdddddddddddCCCEEA.
+.CddddddddddCCCEE...
+.CCdddddddCCCCEEBABB
+.ECCdddddCCCCEEBBABB
+.ECCCCCCCCCCEEBBBAA.
+.EEECCCCCCEEEBBBA...
+..EEEEEEEEEE.ABB....
+...EEEEEEEE...A.....
+....EEEEE...........
+
+== candle | 20 | Candle | twemoji:1f56f
+a #fcab40
+b #fdcb58
+c #e1e8ed
+d #67757f
+e #ccd6dd
+f #8a5a3b
+--
+..........AAA.......
+.........AAAA.......
+........AAAAAA......
+.......AAAAAAA......
+......AAAbbbAAA.....
+......AAAbbbAAA.....
+......AAAbbbAAA.....
+......AAAbbbAAA.....
+........AAbAA.......
+.....CC..dd.........
+....ECCECdd.........
+....ECCCCCCCCCCC....
+....ECCECCCCCCCC....
+....ECCECCCCCCCC....
+....ECCECCCCCCCC....
+....ECCECCCCCCCC....
+.....CCECCCCCCCC....
+.....CCCCCCCCCCC....
+.....CCCCCCCCCCC....
+FFFFFFFFFFFFFFFFFFFF
+
+== grandfather-clock | 20 | Grandfather clock | drawn
+a #8a4a2a
+b #fff6e0
+c #39424e
+d #5e2f17
+e #e0a830
+--
+.........AA.........
+........AAAA........
+....AA.AAaaAA.AA....
+....AAAAaaaaAAAA....
+...AAaAAAAAAAAaAA...
+....AAbbbbbbbbAA....
+....AbbbbCCbbbbA....
+....AbbbbCCbbbbA....
+....AbbbbCCbbbbA....
+....AbbbbbbbbbbA....
+....AAbbbbbbbbAA....
+...AAaAAAAAAAAaAA...
+....AddddDDddddA....
+....AdddDeeDdddA....
+....AdddDeeDdddA....
+....AddDeeeeDddA....
+....AddDeeeeDddA....
+....AdddDDDDdddA....
+...AAaaaaaaaaaaAA...
+..AAAAAAAAAAAAAAAA..
+
+== sewing-machine | 20 | Sewing machine | drawn
+a #d64545
+b #2f3640
+c #e0a830
+d #9fb0be
+e #3b88c3
+f #a8683a
+--
+.....A..............
+....AAA.........BB..
+....AAA........BBBB.
+..BBBBBBBBBBBBBBBcB.
+.BBbbBBBBBBBBBbBccB.
+.BbbBcccccccccBbBcB.
+.BbbbBBBBBBBBBbbbBB.
+.BbbBBBBBBBBBBbbbB..
+.BBBB........BbbbB..
+..BB.........BbBbB..
+..DD.........BBcBB..
+..DD.........BBcBB..
+..DD.........BbBbB..
+...D.........BbbbB..
+EEEDEEEEEE...BbbbB..
+EEEEEEEEEBBBBBbbbBB.
+.BBBBBBBBBBBBBBBBBBB
+FFfffffffffffffffffF
+FFFFFFFFFFFFFFFFFFFF
+.FF..............FF.
+
+== basket | 20 | Basket | twemoji:1f9fa
+a #c1694f
+b #d99e82
+c #662113
+d #8a4633
+--
+....................
+AAA..............AAA
+AAA..............AAA
+A..A..BBBBBBBB..A.AA
+A.BBBCCCCCCCCCCBBB.A
+ABCCCcDDDccDDDcCCCBA
+BCcccDDccccccDDcccCB
+.CCccccccccccccccCC.
+.BbCDCcDDDDDDcDDCbB.
+.BBbbbCCCCCCCCbbbBB.
+..BbbbbbbbbbbbbbbB..
+..AabbbbbbbbbbbbaA..
+..AaaaaaaaaaaaaaaA..
+..ABbaaaaaaaaaabBA..
+...AaaabbbbbbaaaA...
+...AAaaaaaaaaaaAA...
+....ABbbbaabbbBA....
+.....AABbaabBAA.....
+.......AAAAAA.......
+....................
+
+== fish-tank | 20 | Fish tank | drawn
+a #39424e
+b #bfe6fa
+c #f0c22f
+d #f0801f
+e #ffffff
+f #4f9d69
+g #e0c48a
+--
+AAAAAAAAAAAAAAAAAAAA
+AbbbbbbbbbbbbbbbbbbA
+AbbbbbbbbbbbbbbbbbbA
+AbbbbbbbbbbbbbCCbCbA
+AbbDDbbbbbbbbCCCCCbA
+AbDDDDDbDbbbbbCCbCbA
+ADDeDDDDDbbbbbbbbbbA
+ADDDDDDDbDbbbbbbbbbA
+AbDDDDbbbbbbbbbbbFbA
+AbbbbbbbbbbbbbbFFFbA
+AbbbbbbbbbbbbbbFbbbA
+AbFbbbbbDDDbbbbFFbbA
+AbFFbbbDDDDDDbDbFFbA
+AbbFbbDDeDDDDDDbFbbA
+AbFFbbDDDDDDDDbbFFbA
+AbFbbbbDDDDDbDbbbFbA
+AbFFbbbbbbbbbbbbFFbA
+AGGGGGGGGGGGGGGGGGGA
+AGGGGeGGGGGGeGGGeGGA
+AAAAAAAAAAAAAAAAAAAA
+
+== crib | 20 | Crib | drawn
+a #f0b429
+b #e58ab0
+c #7fb2d9
+d #c9985e
+e #fdf3e0
+f #5e3719
+--
+........AAAA........
+....AAAAAaaAAAAA....
+....A....AA....A....
+....A....AA....A....
+...BbB...CC...BbB...
+....B...CccC...B....
+........CCCC........
+D..................D
+DD................DD
+DdDDDDDDDDDDDDDDDDdD
+DeeedeeedeeedeeedeeD
+DeeedeeedeeedeeedeeD
+DeeedeeedeeedeeedeeD
+DcccdcccdcccdcccdccD
+DcccdcccdcccdcccdccD
+DdDDDDDDDDDDDDDDDDdD
+DD................DD
+DD................DD
+FFF..............FFF
+.F................F.
+
+== shopping-trolley | 20 | Shopping cart | twemoji:1f6d2
+a #66757f
+b #ccd6dd
+c #292f33
+d #e1e8ed
+--
+AAAA................
+...A................
+...AA...............
+...AA...............
+....AAAAAAAAAAAAAAAA
+....AAbAAbbAAbbAAbAA
+....AAbAAbbAAbbAAbAA
+....AAAAAAAAAAAAAAAA
+....AAbbAbbAbbbAbbA.
+....AAAAAAAAAAAAAAA.
+.....AbbAAbAAbAAbAA.
+.....AAbAAbAAbAAbAA.
+....AAAAAAAAAAAAAAA.
+...AA...............
+...AA...............
+....AACCCAAAAAACCCAA
+.....CCdCC....CCdCC.
+.....CdddC....CdddC.
+.....CCdCC....CddCC.
+......CCC......CCC..
+
+== diya-lamp | 20 | Oil lamp | twemoji:1fa94
+a #f4900c
+b #ffcc4d
+c #7f031e
+d #ffac33
+e #000000
+f #be1931
+--
+.................A..
+................AAA.
+................AAA.
+...............AAAAA
+...............AAAAA
+...............AABAA
+...............ABBBA
+...............ABBBA
+...............ABBBA
+...CCCCCCCCCC...ABA.
+.CCdddddddddCCCC.E..
+CCddBBBBBddddddCEE..
+CddBBBBBBBddddEEECF.
+CddBBBBBBBddddddFF..
+FFddddddddddddFFFF..
+FFFFdddddddFFFFFF...
+.FFFFFFFFFFFFFF.....
+..FFFFFFFFFFFF......
+...FFFFFFFFF........
+.....FFFFF..........
+
+== vacuum-cleaner | 20 | Vacuum cleaner | drawn
+a #39424e
+b #d64545
+c #ffd9d4
+d #5c6b78
+e #8fa0af
+--
+............AAAAA...
+...........AA...AA..
+...........A.....A..
+..........AA.....AA.
+..........A.......A.
+.........AA.......A.
+.........A.......AA.
+........AA......AA..
+........A....BBBBB..
+.......AA...BBBBBBB.
+.......A...BBccBBBBB
+......AA...BccBBBBBB
+......A....BBBBBBBBB
+.....AA....BBBBBBBBB
+.....A.....BAABBBAAB
+....AA.....AAAABAAAA
+....A......AddAAAddA
+..EEEE.....AddA.AddA
+.EEEEEE....AAAA.AAAA
+EEEEEEEE....AA...AA.
+
+== doghouse | 20 | Doghouse | drawn
+a #d64545
+b #c9813f
+c #fff1d6
+d #3b88c3
+e #4a2f20
+f #5c913b
+--
+.........AA.........
+........AAAA........
+.......AAaaAA.......
+......AAaaaaAA......
+.....AAaaaaaaAA.....
+....AAaaaaaaaaAA....
+...AAaaaaaaaaaaAA...
+..AAaaaaaaaaaaaaAA..
+.AAaaAAAAAAAAAAaaAA.
+AAABBccccccccccBBAAA
+AA.BBcDDcDDcDDcBB.AA
+...BBccccccccccBB...
+...BbBBBEEEEBBBbB...
+...BbbbEeeeeEbbbB...
+...BbbEeeeeeeEbbB...
+...BbbEeeeeeeEbbB...
+...BbbEeeeeeeEbbB...
+...BbbEeeeeeeEbbB...
+FF.BbbEEEEEEEEbbB.FF
+FFFFFFFFFFFFFFFFFFFF
+
+== fire-extinguisher | 20 | Fire extinguisher | twemoji:1f9ef
+a #66757f
+b #ccd6dd
+c #292f33
+d #77b255
+e #dd2e44
+f #ea596e
+g #f5f8fa
+h #8a96a3
+--
+.........AAAAA......
+.........BbAAAA.....
+.......CBDEB..AAA...
+......C.BEEB........
+.....CC..BbEE.......
+.....C..EFFEEEE.....
+.....C.EEgggggE.....
+.....CCeEgggggE.....
+......CeEgggggE.....
+......CeeFFEEEE.....
+......CeeffeeeE.....
+......CeeffeeeE.....
+.....CCeeffeeeE.....
+....CcCeeffeeeE.....
+....CcCeeffeeeE.....
+...CccCeeffeeeE.....
+...CcC.EeffeeeE.....
+..CCcC.EeffeeeE.....
+....CC.EeffeeeE.....
+HHHHHHHHHHHHHHHHHHHH
+
+== laundry-detergent | 20 | Laundry detergent | drawn
+a #f0801f
+b #2d6fb5
+c #ffffff
+d #ffd166
+--
+............AAAAA...
+............AaaaA...
+............AaaaA...
+..BBBBB....BBBBBBB..
+.BbbBBBBBBBbbbbbbB..
+.BbB...BbbbbbbbbbbB.
+.BB.....BbbbbbbbbbB.
+.BB.....BbbbbbbbbbB.
+.BB.....BbbbbbbbbbB.
+.BbB...BbbbbbbbbbbB.
+.BbBBBBBBBBBBBBBBbB.
+.BBccccccccccccccBB.
+.BBcccccDccDcccccBB.
+.BBccccDDDDDDccccBB.
+.BBcccDDccccDDcccBB.
+.BBccccDDDDDDccccBB.
+.BBcccccDccDcccccBB.
+.BBccccccccccccccBB.
+.BbBBBBBBBBBBBBBBbB.
+.BBBBBBBBBBBBBBBBBB.
+
+== bubbles | 20 | Bubbles | twemoji:1fae7
+a #a8e0f9
+b #50a5e6
+c #ffffff
+d #f2f9ff
+--
+...AAAAB............
+..aAccABBB..........
+.AAcccABBBB.........
+.BccAAABBBB.........
+BccAABBBBBB.........
+BccBBBBBBBBB........
+BccBBBBBBdBB..AAAA..
+BBBBBBBBBdBB.AAccAB.
+BBBBBBBBddB.BAcccABB
+.BBBBBBddBB.BccAABBB
+..BBBdddBB..BBcBBBdB
+...BBBBBB...BBBBBddB
+.............BBBddB.
+........AAAA..BBBB..
+.......AAccAB.......
+.......BcccBB.......
+.......BccBdB.......
+.......BBBBdB.......
+.......BBBdBB.......
+........BBBB........

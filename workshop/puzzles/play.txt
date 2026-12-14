@@ -1,0 +1,54 @@
+# play
+
+== video-game | 15 | Game controller | twemoji:1f3ae
+a #14171a
+b #ffcc4d
+c #8899a6
+d #50a5e6
+e #dd2e44
+f #77b255
+g #31373d
+h #67757f
+--
+...............
+..AAAAAAAAAAA..
+.AAAAAAAAAbAAA.
+.AAccAAAAAbAAA.
+.AccccAAAdAeeA.
+.AAccAAAAAfAAA.
+.AAAAAAAAAfAAA.
+GAAAAhAAAhAAAAG
+GGAAhhhAhhhAAGG
+GGGAhhAAAhhAGGG
+GGGGAAA.AAAGGGG
+GGG.........GGG
+GG...........GG
+...............
+...............
+
+== jack-o-lantern | 20 | Jack-o'-lantern | twemoji:1f383
+a #3f7123
+b #f4900c
+c #642116
+--
+.........AA.........
+.........AA.........
+........AAAA........
+...BBBBBBAABBBBBB...
+..BBBBBBBBBBBBBBBB..
+.BBBBBBBBBBBBBBBBBB.
+.BBBBcccBBBBcccBBBB.
+BBBBBcccBBBBcccBBBBB
+BBBBccccBBBBccccBBBB
+BBBBBcccBBBBcccBBBBB
+BBBBBccBBccBBccBBBBB
+BBBBBBBBBccBBBBBBBBB
+BBBBBBBBBccBBBBBBBBB
+BBBBBBBBBBBBBBBBBBBB
+.BBBccccBccBccccBBB.
+.BBBccccccccccccBBB.
+.BBBBBBccBBccBBBBBB.
+..BBBBBBBBBBBBBBBB..
+...BBBBBBBBBBBBBB...
+.....BBBBBBBBBB.....
+

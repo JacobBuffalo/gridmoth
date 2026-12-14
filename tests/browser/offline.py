@@ -149,6 +149,8 @@ def main():
         time.sleep(2)
         check("opens offline", page.run("return document.querySelectorAll('.category').length") == 7)
         check("plays offline", True, page.run(open(f"{HERE}/play.js").read()))
+        count = "return document.querySelector('.masthead p').textContent"
+        solved = page.run(count)
 
         with open(f"{site}/css/app.css", "a") as f:
             f.write("\n/* a new version */\n")
@@ -160,8 +162,7 @@ def main():
         page.run("document.querySelector('.update').click()")
         time.sleep(2)
         check("updates", page.run("return (await (await fetch('css/app.css')).text()).includes('a new version')"))
-        progress = page.run("return document.querySelector('.masthead p').textContent")
-        check("keeps progress through the update", re.match(r"(\d+) of \1 ", progress), progress)
+        check("keeps progress through the update", page.run(count) == solved, solved)
     finally:
         for process in running:
             process.terminate()

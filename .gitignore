@@ -2,6 +2,8 @@
 __pycache__/
 # Downloaded again with workshop/get-art.sh
 workshop/art/*.svg
+# Saved by the workshop page
+workshop/candidates.json
 # Working notes, kept on this Mac
 CLAUDE.md
 .claude/

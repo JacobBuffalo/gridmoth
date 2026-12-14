@@ -18,11 +18,10 @@ to the Home Screen, and it works offline. No frameworks and nothing to install.
 ## Make puzzles
 
 1. Get the source pictures once: `./workshop/get-art.sh`
-2. In the workshop, pick good pictures at 15×15 or 20×20. Picks are saved in
-   `workshop/decisions.json`.
-3. Draw anything that's missing in `workshop/drawn/<category>.txt`. The format
-   is described in `workshop/drawn.js`.
-4. Press Build puzzles.json, then run `./tests/run.sh`.
+2. Every puzzle is a text picture in `workshop/puzzles/<category>.txt`. The format
+   is described in `workshop/format.js`. Draw new ones there, or copy converted
+   pictures from the workshop page and paste them in.
+3. Run `./workshop/build.sh`. It builds `data/puzzles.json` and checks every puzzle.
 
 Building ranks each category and size from easy to hard by simulating how a
 person would solve it.

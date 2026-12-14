@@ -1,0 +1,56 @@
+# things
+
+== alarm-clock | 15 | Alarm clock | twemoji:23f0
+a #ffcc4d
+b #dd2e44
+c #58595b
+d #e6e7e8
+e #414042
+f #ffac33
+--
+.......A.......
+.AAA..BBB..AAA.
+AAA.BBBBBBB.AAA
+AAcBBdddddBBBAA
+..BBdddEdddBB..
+.BBddddEddddBB.
+.BBddddEddddBB.
+.BBddddEEEddBB.
+.BBdddddddddBB.
+.BBdddddddddBB.
+.BBdddddddddBB.
+..BBdddddddBB..
+...BBdddddBBB..
+...BBBBBBBBB...
+...FF.BBBB.F...
+
+== crossed-swords | 20 | Crossed swords | twemoji:2694
+a #ccd6dd
+b #9aaab4
+c #ffac33
+d #ffcc4d
+e #bf6952
+f #d99e82
+g #8a4633
+--
+.AAA............AAA.
+.BAAA..........AAAB.
+.BBAAA........AAABB.
+.BBBAAA......AAABBB.
+..BBBAAA....AAABBB..
+...BBBAAA..AAABBB...
+....BBBAAAAAABBB....
+.....BBBAAAABBB.....
+......BBAAABBB......
+.......AAABBB.......
+......AAABBBAA......
+...C.AAABBBBAAA.C...
+...DCAABBBBBBAACD...
+....CCBBB..BBBCC....
+....ECCB....BCCE....
+...FEFCC....CCFEF...
+.CFEE..DC..CD..EEFC.
+GGCE............ECGG
+GGGC............CGGG
+GGG..............GGG
+

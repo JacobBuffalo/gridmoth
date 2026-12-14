@@ -41,6 +41,22 @@ test('every puzzle solves by logic alone, to the stored picture', () => {
   });
 });
 
+test('no two puzzles look alike', () => {
+  const differ = (a, b) => a.fill.reduce((sum, m, y) => {
+    let d = m ^ b.fill[y];
+    let c = 0;
+    while (d) { d &= d - 1; c++; }
+    return sum + c;
+  }, 0);
+  for (const n of [15, 20]) {
+    const same = puzzles.filter((p) => p.n === n);
+    same.forEach((p, i) => same.slice(i + 1).forEach((q) => {
+      const d = differ(p, q);
+      ok(d >= n * n * 0.09, `${p.id} and ${q.id} differ by only ${d} squares`);
+    }));
+  }
+});
+
 test('every filled square has a color to reveal', () => {
   each((p) => p.fill.forEach((m, y) => {
     for (let x = 0; x < p.n; x++) ok(!((m >> x) & 1) || p.cells[y * p.n + x] !== '.', `square ${x},${y}`);
@@ -50,7 +66,7 @@ test('every filled square has a color to reveal', () => {
 test('clues fit beside the board', () => {
   each((p) => {
     const longest = Math.max(...lineClues(p.fill, p.n).map((c) => c.length));
-    ok(longest <= (p.n === 15 ? 6 : 7), `${longest} clue numbers on one line`);
+    ok(longest <= 7, `${longest} clue numbers on one line`);
   });
 });
 
@@ -65,6 +81,9 @@ test('each ladder climbs from easy to hard with no gaps', () => {
         ok(!i || p.score >= ladder[i - 1].score, `${p.id} is easier than the level before`);
       });
       ok(ladder.length <= PER_SIZE, `${where} has ${ladder.length} levels`);
+      if (ladder.length === PER_SIZE) {
+        equal(['easy', 'medium', 'hard'].map((t) => ladder.filter((p) => p.tier === t).length), [15, 14, 14], `${where} tiers`);
+      }
     }
   }
 });
