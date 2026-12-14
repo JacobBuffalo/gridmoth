@@ -1,6 +1,6 @@
 // Keeps GridMoth working with no connection, by answering from a saved copy.
 // workshop/release.py fills in the next two lines. Run it before publishing.
-const VERSION = 'ceaf5c35ab';
+const VERSION = '654cc42fcc';
 const FILES = ["./", "css/app.css", "data/puzzles.json", "icons/icon-180.png", "icons/icon-192.png", "icons/icon-512.png", "js/art.js", "js/board.js", "js/controls.js", "js/engine.js", "js/game.js", "js/screens.js", "js/store.js", "manifest.webmanifest"];
 
 const CACHE = `gridmoth-${VERSION}`;

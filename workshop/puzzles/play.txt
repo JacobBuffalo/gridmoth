@@ -1,4 +1,520 @@
-# play
+# Sports, games and music
+
+== musical-keyboard | 15 | Keyboard | twemoji:1f3b9
+a #31373d
+b #e1e8ed
+--
+AAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAA
+AbAAAbAAAbAAAbA
+AbAAAbAAAbAAbbA
+AbAAAbAAAbAAbbA
+AbAAAbAAAbAAbbA
+AbAAAbAAAbAAbbA
+AbAAAbAAAbAAbbA
+AbAAAbAAAbAAbbA
+AbAAAbAAAbAAbbA
+AbbAbbbAbbbAbbA
+AbbAbbbAbbbAbbA
+AbbAbbbAbbbAbbA
+AbbAbbbAbbbAbbA
+AAAAAAAAAAAAAAA
+
+== basketball | 15 | Basketball | twemoji:1f3c0
+a #f4900c
+b #231f20
+--
+.....AAbAA.....
+...AAAAbAAAA...
+..bAAAAbAAAAb..
+.AAbAAAbAAAbAA.
+.AAbAAAbAAAbAA.
+AAAAAAAbAAAAAAA
+AAAAbAAbAAbAAAA
+bbbbbbbbbbbbbbb
+AAAAbAAbAAbAAAA
+AAAAAAAbAAAAAAA
+.AAbAAAbAAAbAA.
+.AAbAAAbAAAbAA.
+..bAAAAbAAAAb..
+...AAAAbAAAA...
+.....AAbAA.....
+
+== dominoes | 15 | Dominoes | drawn
+a #2f3640
+b #ffffff
+--
+.AAAAA...AAAAA.
+AAAAAAA.AAAAAAA
+AbAAAbA.AbAAAAA
+AAAAAAA.AAAAAAA
+AAAbAAA.AAAbAAA
+AAAAAAA.AAAAAAA
+AbAAAbA.AAAAAbA
+AbbbbbA.AbbbbbA
+AAAAAAA.AbAAAbA
+AbAAAAA.AAAAAAA
+AAAAAAA.AbAAAbA
+AAAAAbA.AAAAAAA
+AAAAAAA.AbAAAbA
+AAAAAAA.AAAAAAA
+.AAAAA...AAAAA.
+
+== ice-skate | 15 | Ice skate | twemoji:26f8
+a #e6e7e8
+b #dd2e44
+c #99aab5
+--
+.AAAAA.........
+.AAAAAA........
+.AAAAA.........
+.AAAAAA........
+.AAAAAA........
+.AAAAAA........
+AAAAAAbb.......
+AAAAAAAAbA.....
+AAAAAAAAAbAAA..
+AAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAA
+..CC....CC...CC
+.CCCC..CCCC.CCC
+CCCCCCCCCCCCCC.
+
+== bell | 15 | Bell | twemoji:1f514
+a #ffac33
+--
+......AA.......
+.....AAAA......
+....AAAAAA.....
+...AAAAAAAA....
+..AAAAAAAAAA...
+..AAAAAAAAAA...
+..AAAAAAAAAA...
+..AAAAAAAAAA...
+..AAAAAAAAAA...
+.AAAAAAAAAAAA..
+AAAAAAAAAAAAAA.
+AAAAAAAAAAAAAA.
+...............
+.....AAAA......
+......AA.......
+
+== black-joker | 15 | Joker card | twemoji:1f0cf
+a #e6e7e8
+b #dd2e44
+c #ffac33
+d #55acee
+e #edbb9f
+f #662113
+g #553788
+h #9266cc
+--
+..AAAAAAAAAAA..
+.AAAAAAbAAAAAA.
+.AAAAAcccAAAAA.
+.AAbbbcccdddAA.
+.AAAbbcccddAAA.
+.AAAAbcEcdAAAA.
+.AAAAEEEEEAAAA.
+.AAAAEEEEEAAAA.
+.AAAAEEfEEAAAA.
+.AAAAgEEEgAAAA.
+.AAAAghhhgAAAA.
+.AgAgghhhggAgA.
+.AAggghhhgggAA.
+.AAAAAAhAAAAAA.
+..AAAAAAAAAAA..
+
+== gift | 15 | Gift | twemoji:1f381
+a #da2f47
+b #fdd888
+c #fcab40
+--
+...AA.....AA...
+..AAAAAAAAAAA..
+..AAAAAAAAAAA..
+BBBBBBAAABBBBBB
+BBBBBBAAABBBBBB
+BBBBBBAAABBBBBB
+.cccccAAAccccc.
+.BBBBBAAABBBBB.
+.BBBBBAAABBBBB.
+.BBBBBAAABBBBB.
+.BBBBBAAABBBBB.
+.BBBBBAAABBBBB.
+.BBBBBAAABBBBB.
+.BBBBBAAABBBBB.
+..BBBBAAABBBB..
+
+== xylophone | 15 | Xylophone | drawn
+a #d64545
+b #f0932b
+c #f5c82e
+d #5c913b
+e #39424e
+f #3b88c3
+--
+AA.............
+AA.BB..........
+AA.BB.CCC......
+AA.BB.CCC.DD...
+AAEBBECCCEDDEFF
+AA.BB.CCC.DD.FF
+AA.BB.CCC.DD.FF
+AA.BB.CCC.DD.FF
+AA.BB.CCC.DD.FF
+AA.BB.CCC.DD.FF
+AAEBBECCCEDDEFF
+AA.BB.CCC.DD...
+AA.BB.CCC......
+AA.BB..........
+AA.............
+
+== goal-net | 15 | Goal | twemoji:1f945
+a #be2032
+b #8c989f
+c #ccd6dd
+--
+.AAAAAAAAAAAA..
+.AABccc.cccBAA.
+AccBcccccccBccA
+AccBc.c.c.cBccA
+AccBcccccccBccA
+AccBccc.cccBccA
+AccBcccccccBccA
+AccBccc.cccBccA
+AccBcccccccBccA
+AccBccc.cccBccA
+AccBcccccccBccA
+AccBccc.cccBccA
+AcBBBBBBBBBBBcA
+AB...........BA
+A.............A
+
+== joystick | 15 | Joystick | twemoji:1f579
+a #da2f47
+b #99aab5
+c #31373d
+d #66757f
+--
+......AAA......
+.....AAAAA.....
+.....AAAAA.....
+......AAA......
+......BBB......
+.......B.......
+.......B.......
+......CBC......
+.....CCCCC.....
+.AA.CCCCCCC....
+CCCCCCCCCCCCCCC
+CdddddddddddddC
+CCCCCCCCCCCCCCC
+CCCCCCCCCCCCCCC
+.CCCCCCCCCCCCC.
+
+== game-die | 15 | Dice | twemoji:1f3b2
+a #ea596e
+b #ffffff
+c #a0041e
+d #dd2e44
+e #e1e8ed
+--
+......AA.......
+....AAAAAA.....
+...AAAAAAAA....
+.AAAAAAAAAAAA..
+AAAAAAbbbAAAAA.
+CAAAAAAbAAAAAD.
+CCAAAAAAAAAADD.
+CeCCAAAAAADDbD.
+CeeCCAAAADDDbD.
+CCCCCCAADDbbDD.
+CCCCCCADDDbDDD.
+..CCeeADDbDD...
+...CeCADbbD....
+.....CADD......
+......AA.......
+
+== running-shirt-with-sash | 15 | Running shirt | twemoji:1f3bd
+a #55acee
+b #226699
+c #ffd983
+--
+.AA.........AA.
+AAABB.....BBAAA
+AAAABBBBBBBAAAA
+.AAAABBBBBAAAc.
+.AAAAAABAAAAcc.
+..AAAAAAAAccc..
+..AAAAAAccccc..
+..AAAAAccccAA..
+..AAAccccAAAA..
+.AAcccccAAAAA..
+.cccccAAAAAAAA.
+.cccAAAAAAAAAA.
+.ccAAAAAAAAAAA.
+.AAAAAAAAAAAAA.
+..AAAAAAAAAAA..
+
+== jigsaw | 15 | Puzzle piece | twemoji:1f9e9
+a #78b159
+--
+......aA.......
+.....AAAA..AA..
+....AAAAAAAAAA.
+.....AAAAAAAAA.
+..A...AAAAAAA..
+.AAA..AAAAAAA..
+aAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAA
+.AAAAAAAAAAAAAA
+..AAAAAAA..AAA.
+..AAAAAAA...A..
+.AAAAAAAAA.....
+.AAAAAAAAAA....
+..AA..AAAA.....
+.......AA......
+
+== golf | 15 | Golf | twemoji:26f3
+a #dd2e44
+b #ffac33
+c #77b255
+d #5c913b
+e #292f33
+--
+....AAA........
+....AAAAAA.....
+....AAAAAA.....
+....AAA........
+....B..........
+....B..........
+....B..........
+....B..........
+....B..........
+...CBCCCdddC...
+.CCCBCddCCCCCC.
+.CCCBddCCCCCCC.
+CCCeBeeeCCCCCCC
+CCCeeeeCCCCCCCC
+.CCCCCCCCCCCCC.
+
+== volleyball | 15 | Volleyball | twemoji:1f3d0
+a #99aab5
+b #e6e7e8
+--
+.....aaBBB.....
+...BaaBBBaaa...
+..BaBBBaBBBBB..
+.BBaBBaBBBBBaa.
+.aaBBaBBBBaBBa.
+BaaBBaBBBaaBBaB
+BBaaaBBBaBBaBBa
+BBBBBaaaaBBaBBa
+aaBBBBBBaBBaBBa
+BBaBBBBBaBBaBBa
+.BBaaaaaaBBaBa.
+.aBBBBBBaBBaBa.
+..aaBBBBaBBaB..
+...aaaaaaBBa...
+.....BBBaB.....
+
+== whistle | 15 | Whistle | drawn
+a #39424e
+b #d64545
+c #5e1f1f
+d #ffd9d4
+--
+......AA.......
+.....A..A......
+......AA.......
+..BBBBBBBBBBBBB
+.BBBBBBBBBBBBBB
+BBBBBBBBccBBBBB
+BBBddBBBBBBBBBB
+BBddBBBBBBBBBBB
+BBdBBBBBBB.....
+BBBBBBBBBB.....
+BBBBBccBBB.....
+BBBBBccBBB.....
+.BBBBBBBB......
+..BBBBBB.......
+...BBBB........
+
+== spinning-top | 15 | Spinning top | drawn
+a #8a5a3b
+b #d64545
+c #ffd166
+d #3b88c3
+--
+.......A.......
+.......A.......
+......AAA......
+....BBBBBBB....
+..BBBBBBBBBBB..
+.BBBBBBBBBBBBB.
+BccBccBcBccBccB
+BBBBBBBBBBBBBBB
+.DDDDDDDDDDDDD.
+..DDDDDDDDDDD..
+...DDDDDDDDD...
+....DDDDDDD....
+.....DDDDD.....
+......DDD......
+.......A.......
+
+== ticket | 15 | Ticket | twemoji:1f3ab
+a #ccd6dd
+b #99aab5
+--
+........AAA....
+.......AAAAA...
+......AAbbAAA..
+......AAAbbbAA.
+....AA.AAbAAAAA
+...AAA.AAAAAAAA
+..AAAAAA.AAAAAA
+.AAAbAAAAAAAAA.
+AAAbAbAAA..AA..
+AAbAbAAAAAA....
+AAAbAAAAAAA....
+.AAAAbAAAA.....
+..AAAAAAA......
+...AAAAA.......
+....AAA........
+
+== bowling | 15 | Bowling | twemoji:1f3b3
+a #ccd6dd
+b #be1931
+c #31373d
+d #000000
+--
+.......AA......
+.......AAA..A..
+.......AAA.AAA.
+.......bb..AAA.
+.......AA..AbA.
+..CCCCCCbb..b..
+.CCCCCCCCA.bbb.
+CCCCddCCCCAAAA.
+CCddCdCCCCAAAAA
+CCdCCCCCCCAAAAA
+CCCCCCCCCCAAAAA
+CCCCddCCCCAAAAA
+.CCCdCCCCC.AAA.
+..CCCCCCC..AAA.
+...CCCCC.......
+
+== thread | 15 | Spool of thread | twemoji:1f9f5
+a #c1694f
+b #553788
+c #744eaa
+d #9266cc
+--
+AAAAAAAAAAAA...
+.AAAAAAAAAA....
+.BCddddCCC.....
+.BBBBBBBBB.....
+.BCddddBCC.....
+.BCddddBCC.....
+.BBBBBBBBB.....
+.BCddddCCC.....
+.BBBBBBBBB.....
+.BCddddBCC.....
+.BCddddBCC.....
+.BBBBBBBBB.....
+.BCddddCCCBB...
+.AAAAAAAAAABBB.
+AAAAAAAAAAAA..B
+
+== crystal-ball | 15 | Crystal ball | twemoji:1f52e
+a #aa8dd8
+b #744eaa
+c #854836
+d #bf6952
+--
+....AAAAAAA....
+...AAAbAAAAA...
+..AAAAbAAAAAA..
+.AAAAAAAAbbAAA.
+AAAAAAAAbbbbAAA
+AAAAAAAAbbbbAAA
+AAAAAbAAAbbAAAA
+AAAAbbbAAAAAAAA
+AAAAAbbAAAAAAAA
+.AAAAAAAAAAAAA.
+..AAAAAAAAAAA..
+..cAAAAAAAAAc..
+..DcccAAAcccD..
+..DDDDcccDDDD..
+..DDDDDDDDDDD..
+
+== art | 15 | Paint palette | twemoji:1f3a8
+a #d99e82
+b #226699
+c #5c913b
+d #dd2e44
+e #ffcc4d
+--
+.....AAAAA.....
+...AAAAAbAAA...
+..AAcAAbbbAAA..
+.AAccAAbbAAAAA.
+.AAccAAAAAAddA.
+AAAAAAAAAAAddAA
+AAAAAAAAAAAddAA
+AAAAAAAAAAAAAAA
+AAA..AAAAAAAAAA
+AA..AAAAAAeeeAA
+....AA..AAeeeA.
+...AAA...AAeAA.
+...AAAA.AAAAA..
+...AAAAAAAAA...
+.....AAAAA.....
+
+== baseball | 15 | Baseball | twemoji:26be
+a #e1e8ed
+b #b3bec4
+c #dd2e44
+--
+.....AAAAA.....
+...AAAAAAAAA...
+..BcAAAAAAAcB..
+.AccAAAAAAABcA.
+.AABcAAAAAccAA.
+AAAcAAAAAABBAAA
+AAAABAAAAABAAAA
+AAAccAAAAAccAAA
+AAAABAAAAABAAAA
+AAAccAAAAAccAAA
+.AABAAAAAAcBAA.
+.AcBAAAAAAAccA.
+..BAAAAAAAAAB..
+...AAAAAAAAA...
+.....AAAAA.....
+
+== flying-disc | 15 | Flying disc | twemoji:1f94f
+a #e1e8ed
+b #ffac33
+c #ffd983
+d #f4900c
+--
+........AAAAAAA
+......AAAAAAAA.
+....AAA.AA.AA..
+...AAA.AAA.AA..
+..AAA......AA..
+....BcBBBcB....
+..BBBBBBBBBBB..
+.BBBBBBBBBBBBB.
+BBBBBBBBBBBBBBB
+BBBDBBBBBBBDBBB
+DBBDDDBBBDDDBBD
+DDBBBBDDDBBBBDD
+.DDBBBBBBBBBDD.
+..DDDDDBDDDDD..
+....DDDDDDD....
 
 == video-game | 15 | Game controller | twemoji:1f3ae
 a #14171a
@@ -26,6 +542,1065 @@ GG...........GG
 ...............
 ...............
 
+== yarn | 15 | Ball of yarn | twemoji:1f9f6
+a #662113
+b #226699
+c #55acee
+--
+...........AA..
+...........A...
+...BBcBBBBA..AA
+..BcBccBcBc.AA.
+.BBccBcBcBcBA..
+.cBBcBcBcBBcB..
+BcBBcBcBBBcBB..
+BcBBBBBBccBcc..
+BcccccccBBcBB..
+BBBBBBBcccBcB..
+BccccccBBccBB..
+.BcBBccccBBBB..
+.BBBBBBBcBBB...
+..BBcBBcBcBBBBB
+....BBBBBBBBBBB
+
+== football | 15 | Football | twemoji:1f3c8
+a #662113
+b #e1e8ed
+--
+.......AAbbAA..
+.....AAAAAbbAA.
+....AAAAAAABbAA
+...AAAAAAAAAbbA
+..AAAAAAAbbAAbb
+.AAAAAAAAbbAAAb
+.AAAAAAAbAAAAAA
+AAAAAAAbAAAAAAA
+AAAAAAbAAAAAAA.
+bAAAbbAAAAAAAA.
+bbAAbbAAAAAAA..
+AbbAAAAAAAAA...
+AAbbAAAAAAA....
+.AAbbAAAAA.....
+..AAbbAA.......
+
+== maracas | 15 | Maracas | twemoji:1fa87
+a #d24248
+b #fcd646
+c #ec9435
+d #82ae63
+e #ba6e54
+f #d4a086
+--
+.AAA...........
+AAAAB.......A..
+AABBB......AAAA
+BBBBBB....BBAAA
+BBBBCC....BBBBB
+.CCCC....DBBBBB
+..CAA....DDDDB.
+...EE.....ADDD.
+....F.....AA...
+....F.....E....
+....FF...FF....
+....FFF..FF....
+....FFF.FF.....
+.....F..FF.....
+........FF.....
+
+== trumpet | 15 | Trumpet | twemoji:1f3ba
+a #fcab40
+b #ccd6dd
+--
+...........A...
+...........AA..
+...........AAA.
+..........AAAAa
+......B..AAA...
+.......AAAAA...
+....BB.AAA.AA..
+.....AAAAAAAA..
+...B.AAA.AAA...
+....AAAAAAAA...
+...AAAA.AAA....
+..AAAAAAAA.....
+.BAAA.AAA......
+BBB.AAAA.......
+.B.............
+
+== trophy | 15 | Trophy | twemoji:1f3c6
+a #ffcc4d
+b #ffac33
+c #c1694f
+--
+...AAAAAAAAA...
+BBBAaaaaaaaABBB
+BB.AaaaaaaaA.BB
+BB.AaaaaaaaA.BB
+BB.AAaaaaaaA.BB
+.B..AaaaaaAA.BB
+.B..AaaaaaA..B.
+.BBBBAaaaABBBB.
+.....AAaAA.....
+......AaA......
+......BbB......
+......BbB......
+....CCCcCCC....
+....CcccccC....
+...CCCCCCCCC...
+
+== fishing-pole-and-fish | 15 | Fishing | twemoji:1f3a3
+a #662113
+b #ccd6dd
+c #55acee
+d #000000
+e #3b88c3
+f #226699
+g #99aab5
+h #66757f
+--
+....AAAAAAA....
+...B.......AAA.
+...B.........A.
+...B.........A.
+...B..........A
+.CdCCC........A
+.CCCdCCE......A
+CCCCCCCE......A
+CCfCfCCE......A
+ECfffCE....GGGA
+ECCCCCE...GhhGA
+..CCCC.....GGGA
+.EECEE.......AA
+.EEEEEE......A.
+.............A.
+
+== frame-with-picture | 15 | Framed picture | twemoji:1f5bc
+a #bf6952
+b #d79e84
+c #8ccaf7
+d #ffffff
+e #292f33
+f #e75a70
+g #bb1a34
+h #67757f
+i #5dadec
+--
+AAAAAAAAAAAAAAA
+AaAAAAAAAAAAAaB
+AAccCCcccccccBB
+AAcCddCcccEccBB
+AACddddCcEfEcBB
+AACddddCEfffEbB
+AAcCCCCccFGFcBB
+AAccccccHHHfHbB
+AAiiiiiiHhhHHbB
+AAiiiiHHhhhEEbB
+AAiiiiHhhEEeEbB
+AAIIIHHHEEEEEbB
+AbbbbbbbbbbbbbB
+BBBBBBBBBBBBBBB
+...............
+
+== mirror-ball | 15 | Disco ball | twemoji:1faa9
+a #ccb3ff
+b #49a8ff
+c #f0ffff
+d #ade3ff
+e #b0f7ff
+f #a8c1ff
+g #f1c6ff
+--
+.............A.
+.....BBBBB..AAA
+BB.BBBBBBBB..A.
+..BBcBdccEEB...
+..EccBdBcBEBB..
+.BBEBddEEBcBB..
+.dBEEddEEEccfB.
+.BBEBddBEBccBB.
+.ccccEEddBAAgB.
+.BcccEEdddAAgB.
+.BBBBBEBdBABB..
+..BBEAAffggBB..
+...BBBAffBBB.E.
+....BBBBBB..EEE
+.............E.
+
+== dart | 15 | Dartboard | twemoji:1f3af
+a #dd2e44
+b #55acee
+c #ffffff
+d #3a87c2
+e #ffac33
+--
+.....AAAAA.BB..
+...AAAAAAABBB..
+..AAAcccccBBDBB
+.AAAccAAAcBDBBB
+.AAccAAAAADBBB.
+AAccAAccDDDccAA
+AAcAAccADDAAcAA
+AAcAAcAeDcAAcAA
+AAcAAccAccAAcAA
+AAccAAcccAAccAA
+.AAccAAAAAccAA.
+.AAAccAAAccAAA.
+..AAAcccccAAA..
+...AAAAAAAAA...
+.....AAAAA.....
+
+== soccer | 15 | Soccer ball | twemoji:26bd
+a #31373d
+b #ccd6dd
+c #f5f8fa
+--
+.....AAAAA.....
+...BBAAAAABc...
+..accccBcccBA..
+.AAccccAccccAA.
+.AAcccAAAcccAA.
+AABBAAAAAAABBAA
+AAccAAAAAAAccAA
+AcccAAAAAAccccA
+BccccAAAAAccccc
+cBcccAAAAAcccBc
+.AccBcccccBccA.
+.AAABcccccBAAA.
+..AAAcccccAAA..
+...AAABBBAAA...
+.....AcccA.....
+
+== notes | 15 | Music notes | twemoji:1f3b6
+a #5dadec
+--
+...aaa.........
+...AAA.........
+...AA.......AAA
+...A........AAA
+...A....AA..A..
+...A...AAA..A..
+...A...AAA..A..
+..AA...A....A..
+AAAA...A....A..
+AAAA...A..AAA..
+.AA....A.AAAA..
+......AA.AAAA..
+....AAAA.......
+....AAAA.......
+....AAA........
+
+== teddy-bear | 15 | Teddy bear | twemoji:1f9f8
+a #c1694f
+b #662113
+c #d99e82
+d #292f33
+e #a0041e
+f #934035
+g #a98a6b
+--
+..ABBAAAAABBA..
+...AaaaaaaaA...
+...AaaaaaaA....
+....AacDcaA....
+....AacccaA....
+....AEacaEA....
+...AaaEEEaAA...
+..AaFaEEEaFaA..
+..AaFaEaEaFaA..
+..AaFaaaaaFaA..
+..AaaFaAaFaA...
+..AccaA.AaccA..
+..AccC..AcccA..
+...AaA...AaA...
+GGGGGGGGGGGGGGG
+
+== ribbon | 15 | Gift bow | twemoji:1f380
+a #dd2e44
+b #ea596e
+c #a0041e
+--
+AAAA.......AAAA
+AaaAAABBBAAAaaA
+AaaaabbbbaaaaaA
+AaaaabbbbaaaaaA
+AaaaabbbbaaaaaA
+AacccCbbbCcccaA
+ACCCcaaaaaCCCCC
+CC.AaaaaaaA..CC
+...AaaaaaaAA...
+..AAaaAAAaaA...
+..AaaaA.AaaAA..
+.AAaaAA.AaaaAA.
+AAAAAA..AAAAAA.
+A...AA...AA..A.
+....A....A.....
+
+== studio-microphone | 15 | Studio microphone | twemoji:1f399
+a #292f33
+b #99aab5
+c #66757f
+--
+.....ABBA......
+....BbbbbB.....
+...BAbAbbAB....
+...BbbbbbbB....
+...AbAbbAbA....
+...BAbbbbbB....
+.CAccccccccAC..
+.C.CccccccC.C..
+.C.CccccccC.C..
+..C.CccccC.C...
+..CC.CCCC.CC...
+...CCC..CCC....
+.....CCCC......
+...CCccccCC....
+..CCCCCCCCCC...
+
+== ski | 15 | Ski boot | twemoji:1f3bf
+a #bbddf5
+b #55acee
+c #3b88c3
+d #226699
+e #e1e8ed
+f #be1931
+--
+...........A...
+..........AA...
+......BBC..A...
+.....BBcCC.....
+.....BBccC..A..
+......BdcCC....
+......BBdcC...E
+.......BbcBDEEE
+......BDbbdDFFE
+.....BBdbFFeeeE
+....EDdFFeeeeeE
+..EEFFFeeeeeeeE
+EFFFeeeeeeeeeeE
+EeeeeeeeeeeeeeE
+EEEEEEEEEEEEEEE
+
+== headphones | 15 | Headphones | twemoji:1f3a7
+a #66757f
+b #55acee
+c #31373d
+--
+.....AAAAA.....
+...AAA...Aaa...
+..AA.......aA..
+..A.........A..
+.AA...BB....AA.
+.AA..BBB....AA.
+.A...BBB.BBBAA.
+CC...B...B..CCC
+CC...B...B..CCC
+CC...B...B..CCC
+CC...B...B..CCC
+CC...B.BBB...CC
+..BBBB.BBB.....
+..BBBB.........
+...BBB.........
+
+== christmas-tree | 15 | Christmas tree | twemoji:1f384
+a #ffac33
+b #5c913b
+c #ffcc4d
+d #3e721d
+e #dd2e44
+f #a6d388
+g #662113
+--
+.......A.......
+......AaA......
+......AAB......
+.....BBBbB.....
+.....BcBbB.....
+....BBcDbEB....
+....BBBbEeE....
+....FfDdDEB....
+...DDfBbbDDD...
+..BbbBbDBBffB..
+..EEDdDccDDD...
+..EEDdbBBdddD..
+.BBBBBbbbBBBBB.
+......GGG......
+......GGG......
+
+== pinata | 15 | Piñata | twemoji:1fa85
+a #aa8dd8
+b #ffcc4d
+c #f4900c
+d #77b255
+e #ea596e
+f #9266cc
+g #3e721d
+h #55acee
+i #3b88c3
+j #e954d2
+--
+.....a.........
+....BA.........
+....BBB......C.
+.....BBB...DdBE
+.....BBFFFDD.BE
+.EEEGGFFFFD....
+EhEEhhhhFFF....
+EI.BhhhhIjj....
+..BIChhIjjjj...
+...ECCIIAjjjj..
+...CC..AAA...D.
+..C.....A....DD
+..Ij....AE...BG
+..Ij....FE.....
+........FF.....
+
+== puzzle-cube | 20 | Puzzle cube | drawn
+a #2f3640
+b #d64545
+c #ffd633
+d #3b6fd4
+e #ffffff
+f #3f9d4f
+g #ff9a3c
+--
+AAAAAAAAAAAAAAAAAAAA
+ABBBBBAccccccADDDDDA
+ABBBBBAccccccADDDDDA
+ABBBBBAccccccADDDDDA
+ABBBBBAccccccADDDDDA
+ABBBBBAccccccADDDDDA
+AAAAAAAAAAAAAAAAAAAA
+AeeeeeAFFFFFFAgggggA
+AeeeeeAFFFFFFAgggggA
+AeeeeeAFFFFFFAgggggA
+AeeeeeAFFFFFFAgggggA
+AeeeeeAFFFFFFAgggggA
+AeeeeeAFFFFFFAgggggA
+AAAAAAAAAAAAAAAAAAAA
+ADDDDDAeeeeeeABBBBBA
+ADDDDDAeeeeeeABBBBBA
+ADDDDDAeeeeeeABBBBBA
+ADDDDDAeeeeeeABBBBBA
+ADDDDDAeeeeeeABBBBBA
+AAAAAAAAAAAAAAAAAAAA
+
+== arcade-cabinet | 20 | Arcade cabinet | drawn
+a #6a4fb3
+b #ffe08a
+c #2f3640
+d #1f2a44
+e #7dde7a
+f #ff8fa3
+g #3d2c73
+--
+...AAAAAAAAAAAAAA...
+...AbbCbCbbCbCbbA...
+...AAAAAAAAAAAAAA...
+..AAAAAAAAAAAAAAAA..
+..AACCCCCCCCCCCCAA..
+..AACddddddddddCAA..
+..AACddEddddEddCAA..
+..AACdEEEEEEEEdCAA..
+..AACdEdEEEEdEdCAA..
+..AACdEEEEEEEEdCAA..
+..AACddEddddEddCAA..
+..AACddddddddddCAA..
+..AACCCCCCCCCCCCAA..
+.AAAAAAAAAAAAAAAAAA.
+.AAAAfAfAAAAfAfAAAA.
+.AAAAAAAAAAAAAAAAAA.
+..AAAAAAAAAAAAAAAA..
+..AAAAggggggggAAAA..
+..AAAAgCggggCgAAAA..
+..AAAAAAAAAAAAAAAA..
+
+== slot-machine | 20 | Slot machine | twemoji:1f3b0
+a #31373d
+b #ccd6dd
+c #9266cc
+d #e1e8ed
+e #be1931
+f #f4900c
+--
+....................
+.AAAAAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAA
+AbCCCbAbCCCCbAbCCCbA
+AbbCbbAbbCCbbAbbCbbA
+AdddddAddddddAdddddA
+AdEEEdAdEEEEdAdEEEdA
+AddEEdAdddEddAdddEdA
+AddEddAdddEddAddEddA
+AddEddAddEdddAddEddA
+AdEdddAddEdddAddEddA
+AdddddAddddddAdddddA
+AbbbbbAbbbbbbAbbbbbA
+AbFFFbAbbFFbbAbFFFbA
+AAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAA
+.AAAAAAAAAAAAAAAAAA.
+....................
+....................
+
+== curling-stone | 20 | Curling stone | twemoji:1f94c
+a #be1931
+b #66757f
+c #99aab5
+d #a9d4ee
+--
+....................
+......AAAAAAAAA.....
+.....AAAAAAAAAA.....
+.....AAAAAAAAA......
+.....AA.............
+.....AA.............
+.....AA.............
+...AAAAAAAAAAAAAA...
+..BBBBBBBBBBBBBBBB..
+.BBBBBBBBBBBBBBBBBB.
+BBBBBBBBBBBBBBBBBBBB
+BBBBBBBBBBBBBBBBBBBB
+cccccccccccccccccccc
+cccccccccccccccccccc
+cccccccccccccccccccc
+BBBBBBBBBBBBBBBBBBBB
+BBBBBBBBBBBBBBBBBBBB
+.BBBBBBBBBBBBBBBBBB.
+..BBBBBBBBBBBBBBBB..
+DDDDDDDDDDDDDDDDDDDD
+
+== radio | 20 | Radio | twemoji:1f4fb
+a #292f33
+b #99aab5
+c #66757f
+--
+.......aa...........
+.......a............
+......a.............
+.....a..............
+....a...............
+.BBBBBBBBBBBBBBBBBB.
+BBBBBBBBBBBBBBBBBBBB
+BBBBBBBBBBBBBBaaaBBB
+BBaaBaaBaBBBBaCCaaBB
+BBBBBBBBBBBBaCCCCaBB
+BBBBBaBBaBBBaCCCCaBB
+BBaaBaaBaBBBBaCCCaBB
+BBBBBBBBBBBBBaaaaBBB
+BBBaBaBBaBBBBBBBBBBB
+BBaaBaBBaBBBBBBaBBBB
+BBBBBBBBBBBBBBaCaBBB
+BBaaBaaBaBBBBaCCaBBB
+BBBaBaBBaBBBBBaaaBBB
+BBBBBBBBBBBBBBBBBBBB
+.BBBBBBBBBBBBBBBBBB.
+
+== chess-knight | 20 | Chess knight | drawn
+a #4a4f5c
+b #f4f4f1
+--
+........AA..........
+.......AAAA.A.......
+......AAAAAAAA......
+.....AAAAAAAAAA.....
+....AAbAAAAAAAAA....
+...AAAAAAAAAAAAAA...
+..AAAAAAAAAAbAAAA...
+.AAAAAAAAAAAbAAAAA..
+.AAbAAAAAAAbAAAAAA..
+.AAAAAA.AAAbAAAAAA..
+..AAAA.AAAAbAAAAAA..
+......AAAAAbAAAAAA..
+.....AAAAAAAAAAAAA..
+....AAAAAAAAAAAAA...
+....AAAAAAAAAAAAA...
+...AAAAAAAAAAAAAAA..
+...AAAAAAAAAAAAAAA..
+..AAbbbbbbbbbbbbbAA.
+.AAAAAAAAAAAAAAAAAAA
+.AAAAAAAAAAAAAAAAAAA
+
+== chess-pawn | 20 | Chess pawn | twemoji:265f
+a #31373d
+b #66757f
+c #a98a6b
+--
+......AbbbbbbA......
+......AbAAAAbA......
+......AAAAAAAA......
+......AAAAAAAA......
+......AAAAAAAA......
+.......AAAAAA.......
+......AbbbbbbA......
+.......AAAAAA.......
+.......AAAAAA.......
+.......AAAAAA.......
+......AAAAAAAA......
+......AAAAAAAA......
+.....AAAAAAAAAA.....
+....AAAAAAAAAAAA....
+...AAAAAAAAAAAAA....
+...AAAAAAAAAAAAAA...
+...AAAAAAAAAAAAAA...
+...AAbbbbbbbbbbAA...
+...AAAAAAAAAAAAAA...
+CCCCCCCCCCCCCCCCCCCC
+
+== handheld-game | 20 | Handheld game | drawn
+a #8fb8a8
+b #2f3640
+c #d6e8b8
+d #d64545
+e #3d4a5c
+--
+...AAAAAAAAAAAAAA...
+..AAAAAAAAAAAAAAAA..
+..AABBBBBBBBBBBBAA..
+..AABccccccccccBAA..
+..AABccccccBcccBAA..
+..AABccBccBBBccBAA..
+..AABcBBBccBcccBAA..
+..AABccBcccBcccBAA..
+..AABBBBBBBBBBBBAA..
+..AAAAAAAAAAAAAAAA..
+..AAAAAAAAAAAAAddA..
+..AAAeeAAAAAAAAddA..
+..AAeeeeAAAAAddAAA..
+..AAeeeeAAAAAddAAA..
+..AAAeeAAAAAAAAAAA..
+..AAAAAAAAAAAAAAAA..
+..AAAAAeeAeeAAAAAA..
+..AAAAAAAAAAAeAeAA..
+..AAAAAAAAAAAeAeAA..
+...AAAAAAAAAAAAAA...
+
+== accordion | 20 | Accordion | twemoji:1fa97
+a #be1931
+b #ffe8b6
+c #d99e82
+d #f5f8fa
+e #a0041e
+f #292f33
+--
+.....AAbbCCbbCCbb...
+AAAdAEEAbCCbbCCbbAAA
+AddffAEAbCCbbCCbbAAA
+AAffdAAAbbCbbCCbbAdA
+AddffAEAbbCbbCCbbAAA
+AAAffAEAbbCbbCCbbAdA
+AddddAAAbbCbbCCbAAA.
+AAAAAAAAbbCbbCCbAAd.
+.ddffAEEbbCbbCCbAAA.
+.AAffAEEbbCbbCCbAdA.
+.dddffAAbbCbbCCbAAA.
+.AAfffAAAbCbbCbbAdA.
+.AddffEEAbCbbCbbAAA.
+.AAfffAEAbCbbCbbAdA.
+.AddddAAAbCbbCbAAA..
+.AdAAAAEAbCbbCbAAA..
+.AdddfAEAbCCbCbAAA..
+.AddffAAAbCCbCbAAA..
+..AAAAA.........A...
+....................
+
+== spades | 20 | Spade | twemoji:2660
+a #31373d
+--
+.........A..........
+.......AAAAA........
+......AAAAAAA.......
+.....AAAAAAAAA......
+....AAAAAAAAAAA.....
+...AAAAAAAAAAAAA....
+..AAAAAAAAAAAAAAA...
+.AAAAAAAAAAAAAAAAA..
+.AAAAAAAAAAAAAAAAA..
+AAAAAAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAAAAA..
+..AAAAAAAAAAAAAAA...
+........AAA.........
+.......AAAAA........
+......AAAAAAA.......
+..AAAAAAAAAAAAAAA...
+..AAAAAAAAAAAAAAA...
+
+== piano | 20 | Piano | drawn
+a #5e3426
+b #fffaf0
+c #2f3640
+d #e0a830
+e #b5446e
+--
+.AAAAAAAAAAAAAAAAAA.
+.AAAAAAbbbbbbAAAAAA.
+.AAAAAAbCbCCbAAAAAA.
+.AAAAAAbCCbCbAAAAAA.
+.AAAAAAbbbbbbAAAAAA.
+.AAAAAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAAAAAAA
+AbbCbbbCbbbCbbbCbbbA
+AbbCbbbCbbbCbbbCbbbA
+AbbbbbbbbbbbbbbbbbbA
+AAAAAAAAAAAAAAAAAAAA
+.AA..............AA.
+.AA..............AA.
+.AA.....AAAA.....AA.
+.AA......D.D.....AA.
+.AAA....AAAA....AAA.
+...EEEEEEEEEEEEEE...
+...EEEEEEEEEEEEEE...
+....A..........A....
+....A..........A....
+
+== tennis | 20 | Tennis ball | twemoji:1f3be
+a #77b255
+b #ffffff
+c #a6d388
+--
+.......AAAAAA.......
+.....AAAAAAAAAA.....
+...AAAAAAAAAAAAAA...
+..bbAAAAAAAAAAAAbb..
+..CbbAAAAAAAAAAbbC..
+.CCCbAAAAAAAAAAbCCC.
+.CCCCbAAAAAAAAbCCCC.
+CCCCCbAAAAAAAAbCCCCC
+CCCCCbAAAAAAAAbCCCCC
+CCCCCbAAAAAAAAbCCCCC
+CCCCCbAAAAAAAAbCCCCC
+CCCCCbAAAAAAAAbCCCCC
+CCCCCbAAAAAAAAbCCCCC
+.CCCCbAAAAAAAAbCCCC.
+.CCCbAAAAAAAAAAbCCC.
+..CbbAAAAAAAAAAbCC..
+..bbAAAAAAAAAAAAbb..
+...AAAAAAAAAAAAAA...
+.....AAAAAAAAAA.....
+.......AAAAAA.......
+
+== jukebox | 20 | Jukebox | drawn
+a #f0b429
+b #c0392b
+c #cfe8fa
+d #2f3640
+e #ffe08a
+f #6b1f1a
+--
+......AAAAAAAA......
+....AABBBBBBBBAA....
+...ABBBBBBBBBBBBA...
+..ABBccccccccccBBA..
+..ABccccccccccccBA..
+.ABBccccccccccccBBA.
+.ABBcDDDDDDDDDDcBBA.
+.ABBccccccccccccBBA.
+.ABBBBBBBBBBBBBBBBA.
+.ABeeBeeBBBBeeBeeBA.
+.ABBBBBBBBBBBBBBBBA.
+.ABfBfBfBBBBfBfBfBA.
+.ABfBfBfBBBBfBfBfBA.
+.ABfBfBfBBBBfBfBfBA.
+.ABfBfBfBBBBfBfBfBA.
+.ABfBfBfBBBBfBfBfBA.
+.ABBBBBBBBBBBBBBBBA.
+.AAAAAAAAAAAAAAAAAA.
+..DDDDDDDDDDDDDDDD..
+..DD............DD..
+
+== sparkler | 20 | Sparkler | twemoji:1f387
+a #226699
+b #55acee
+c #f5f8fa
+d #ffcc4d
+--
+.AAAAAAAABBAAAAAAAA.
+AAAccAAAABBAAAAAAAAA
+AAcccAAAABBAAAAAAAAA
+AAcccAAAABBAAAAAAAAA
+AAAAddAAABBAAccAAAAA
+AAAAAdAAABBAAdAAAAAA
+AAAAAAdAABBAddAAAAAA
+AccAAAddABBAdAAAAAAA
+AcdddAAdABBddddAAAAA
+AAAAdddAdBBdddAAAAAA
+AAAAAAdddccddAAAdccA
+AAAAAAAdccccddddAccA
+AAAddddddccdddAAAAAA
+AAAAAAAddddddddddAAA
+AAAAAAdAdddAddAAAAAA
+AAAAddAAdAddAddAAAAA
+AAcddAAAdAAdAAAcccAA
+AcccAAAAAAAcAAAcccAA
+AAcAAAAAAAAccAAcccAA
+.AAAAAAAAAAAAAAAAAA.
+
+== nesting-dolls | 20 | Nesting doll | twemoji:1fa86
+a #dd2e44
+b #f5f8fa
+c #f4900c
+d #ffd983
+e #662113
+f #292f33
+g #e1e8ed
+h #ccd6dd
+i #77b255
+j #be1931
+k #ea596e
+l #a98a6b
+--
+......AbbCbbA.......
+......CCCdCCC.......
+.....ACdEdEdCA......
+......ddddddd.......
+......AdddddA.......
+......AFFFFFA.......
+......AFFFFFA.......
+.....AbFghhFbA......
+.....AFFhCgFFA......
+....AAFFgChFFAA.....
+....AbFFhggFFbA.....
+...EAAFFiiiFFAAE....
+..jkAAbFFFFFbAAkj...
+..jjbFFFiiiFFFbjj...
+...jjbFFFFFFFbjj....
+...jjbFFFFFFFjjj....
+...jjjjbbbbbjjjj....
+...jjjjjjjjjjjjj....
+....jjjjjjjjjjj.....
+LLLLLLLLLLLLLLLLLLLL
+
+== sled | 20 | Sled | twemoji:1f6f7
+a #d99e82
+b #bf6952
+c #c1694f
+d #e1e8ed
+e #9d0522
+f #e75a70
+--
+....................
+.............AA.....
+...........ABAAAA...
+..........BBABABAA..
+........ABABBABABAcD
+......ABAABABABBAcDD
+......AABABBABAcceDD
+......ccAAABAccDeDeD
+......eeccAAcDDDeeeD
+e....eeDDDcceDDeeeDD
+eF.eeDDDDDDeDeeeDDDD
+.eFFDDDDDDDDeeDDDDDD
+DDDDFDDDDDeeeDDDDDDD
+DDDDDeeDDeeDDDDDDDDD
+DDDDDDeeeDDDDDDDDDDD
+DDDDDDDDDDDDDDDDDDDD
+DDDDDDDDDDDDDDDDDDDD
+.DDDDDDDDDDDDDDDDDD.
+....................
+....................
+
+== musical-score | 20 | Sheet music | twemoji:1f3bc
+a #31373d
+b #8899a6
+--
+............A.......
+BBBBBBBBBBBAAABBBBBB
+BBBB.......AAAB.....
+BBB........A.A......
+BBB........A.A......
+BBBBBBBBBBBAAABBBBBB
+BBBB......BAAA......
+BBB.......AAA.......
+BBB......AAAA.......
+BBBBBBBBBAABAABBBBBB
+BBBB....AAAAAAA.....
+BBB.....AAAAAAAA....
+BBB......AAAA.AA....
+BBBBBBBBBABAAAABBBBB
+BBBB......AAAAA.....
+BBB.........AA......
+BBB........A.A......
+BBBBBBBBBBAAAABBBBBB
+..........AAAA......
+...........AAA......
+
+== basketball-hoop | 20 | Basketball hoop | drawn
+a #4a5560
+b #f4f7f9
+c #d64545
+d #f0801f
+e #b9c4cc
+--
+AAAAAAAAAAAAAAAAAAAA
+AbbbbbbbbbbbbbbbbbbA
+AbbbbbbbbbbbbbbbbbbA
+AbbbbCCCCCCCCCCbbbbA
+AbbbbCbbbbbbbbCbbbbA
+AbbbbCbbbbbbbbCbbbbA
+AbbbbCbbbbbbbbCbbbbA
+AbbbbCCCCCCCCCCbbbbA
+AbbbbbbbbbbbbbbbbbbA
+AAAAAAAAAAAAAAAAAAAA
+....DDDDDDDDDDDD....
+....E.E.E..E.E.E....
+....EEEEEEEEEEEE....
+.....E.E.EE.E.E.....
+.....EEEEEEEEEE.....
+......E.E..E.E......
+......EEEEEEEE......
+........DDDD........
+.......DDDDDD.......
+........DDDD........
+
+== gun | 20 | Water pistol | twemoji:1f52b
+a #3e721d
+b #77b255
+c #e95f28
+d #a6d388
+e #f5f8fa
+f #ffcc4d
+g #5c913b
+h #ffac33
+--
+....AA.BBBBBB.......
+..BBBBBBBBBBBBBBBB..
+.BBBBBBBBBBBBBBBBBB.
+CBddddddddBBBBBeFeBA
+CBBBBBBBBdddBBeFFeBA
+CBBBBBBBBBBBdBeFFeB.
+..BGGGGGGGGBBdBeeBB.
+...GGGGGGGGBBddBBBB.
+.....BB.H..BBBdBBB..
+......B..HHHBBdBBB..
+......B.....BBBdBB..
+......BB....BBBBBB..
+.......BBBBBBBBBBB..
+.............BBBBBB.
+.............BBBBBB.
+.............BBBBBB.
+..............BBBBB.
+.............BBBBBBB
+.............BBBBBB.
+....................
+
+== first-place-medal | 20 | Gold medal | twemoji:1f947
+a #55acee
+b #3b88c3
+c #ffac33
+d #9e5200
+--
+AAAAAAA......BBBBBBB
+.AAAAAA......BBBBBB.
+..AAAAAA....BBBBBB..
+...AAAAAA..BBBBBB...
+....AAAAAABBBBBB....
+....AAAAAAABBBB.....
+.....AAAAAAABBB.....
+......AACCCCBB......
+.......CCCCCC.......
+......CCCCCCCC......
+.....CCCCCdCCCC.....
+.....CCCdddCCCC.....
+....CCCCCddCCCCC....
+....CCCCCddCCCCC....
+....CCCCCddCCCCC....
+....CCCCCddCCCCC....
+.....CCCCddCCCC.....
+.....CCCCCCCCCC.....
+......CCCCCCCC......
+........CCCC........
+
+== jack-in-the-box | 20 | Jack-in-the-box | drawn
+a #7a5bb5
+b #f0801f
+c #ffe0c2
+d #2f3640
+e #d64545
+f #4f9d69
+g #8a96a3
+h #3b88c3
+i #ffe08a
+--
+.......AAAAAA.......
+......AAAAAAAA......
+....BBAAAAAAAABB....
+....BBcDccccDcBB....
+....BBcDccccDcBB....
+....BBccEEEEccBB....
+.....BccccccccB.....
+.....cEEEEEEEEc.....
+......cccccccc......
+....FFFFFFFFFFFF....
+......GGGGGGGG......
+.......GGGGGG.......
+......GGGGGGGG......
+HHHHHHHHHHHHHHHHHHHH
+HHHHHHHHHHHHHHHHHHHH
+HHHiHHHiHHHHiHHHiHHH
+HHiiiHiiiHHiiiHiiiHH
+HHHiHHHiHHHHiHHHiHHH
+HHHHHHHHHHHHHHHHHHHH
+HHHHHHHHHHHHHHHHHHHH
+
+== record-player | 20 | Record player | drawn
+a #8a5a3b
+b #e8d5b5
+c #2f3640
+d #8a96a3
+e #d64545
+f #f0b429
+--
+AAAAAAAAAAAAAAAAAAAA
+AbbbbbbbbbbbbbbbbbbA
+AbbbbbCCCCCbbbbbbDDA
+AbbbCCCCCCCCCbbbbDDA
+AbbCCCCCCCCCCCbbbDbA
+AbCCCCCCCCCCCCCbbDbA
+AbCCCCCeeeCCCCCbbDbA
+AbCCCCeeeeeCCCCbbDbA
+AbCCCCeeCeeCCCCbbDbA
+AbCCCCeeeeeCCCCbbDbA
+AbCCCCCeeeCCCCCbDbbA
+AbCCCCCCCCCCCCCbDbbA
+AbbbCCCCCCCCCCCDbbbA
+AbbbCCCCCCCCCCDbbbbA
+AbbbbbCCCCCbbDbbFFbA
+AbbbbbbbbbbbbbbbFFbA
+AbbbbbbbbbbbbbbbbbbA
+AAAAAAAAAAAAAAAAAAAA
+.AA..............AA.
+.AA..............AA.
+
+== performing-arts | 20 | Theater masks | twemoji:1f3ad
+a #a6d388
+b #5c913b
+c #cbb7ea
+d #9266cc
+--
+.AAAAAAAAAA.........
+AAAAAAAAAAAA........
+AAAAAAAAAAAA........
+AAbbbAAbbbAA........
+AAAAAAAAAAAA........
+AAAAAAAAAAAA........
+.AAAAAAAAAAA........
+.AAbbAAAbCCC...CCCC.
+.AAAbbbbCCCCCCCCCCCC
+..AAAbbbCCCCCCCCCCCC
+..AAAAAACCdddCCdddCC
+...AAAAACdCCdCddCddC
+.....AA.CCCCCCCCCCCC
+........CCCCCCCCCCC.
+.........CCCCddCCCC.
+.........CCCddddCCC.
+.........CCdCCCCdC..
+..........CCCCCCCC..
+...........CCCCCC...
+............CCCC....
+
 == jack-o-lantern | 20 | Jack-o'-lantern | twemoji:1f383
 a #3f7123
 b #f4900c
@@ -52,3 +1627,526 @@ BBBBBBBBBBBBBBBBBBBB
 ...BBBBBBBBBBBBBB...
 .....BBBBBBBBBB.....
 
+== 8ball | 20 | Eight ball | twemoji:1f3b1
+a #31373d
+b #e1e8ed
+--
+.......AAAAAA.......
+.....AAAAAAAAAA.....
+...AAAAAAAAAAAAAA...
+..AAAAAAAAAAAAAAAA..
+..AAAAAAAAAAAAAAAA..
+.AAAAAAAbbbbAAAAAAA.
+.AAAAAbbbAAbbbAAAAA.
+AAAAAAbbAAAAbbAAAAAA
+AAAAAbbbAbbAbbbAAAAA
+AAAAAbbbAAAAbbbAAAAA
+AAAAAbbbAbbAbbbAAAAA
+AAAAAbbbAbbAbbbAAAAA
+AAAAAAbbAAAAbbAAAAAA
+.AAAAAbbbbbbbbAAAAA.
+.AAAAAAAbbbbAAAAAAA.
+..AAAAAAAAAAAAAAAA..
+..AAAAAAAAAAAAAAAA..
+...AAAAAAAAAAAAAA...
+.....AAAAAAAAAA.....
+.......AAAAAA.......
+
+== balloon | 20 | Balloon | twemoji:1f388
+a #bb1a34
+b #b9cbdb
+c #fcab40
+--
+.......AAAAA........
+......AAAAAAAA......
+.....AAAAAAAAAA.....
+....AAAAAAAAAAA..BB.
+....AAAAAAAAAAABBBBB
+....AAAAAAAAAAA.....
+....AAAAAAAAAAA.....
+.....AAAAAAAAAA.....
+.....AAAAAAAAA......
+......AAAAAAA.......
+.......AAAAA........
+........ccc.........
+.........AA.........
+........AAA.........
+.........cc.........
+..BB......c.........
+.BBBBBB....ccc......
+BBBBBBB......cc.....
+..............cc....
+...............c....
+
+== boxing-glove | 20 | Boxing glove | twemoji:1f94a
+a #be1931
+b #a0041e
+c #ccd6dd
+d #99aab5
+e #e1e8ed
+--
+.....AAAAAAAAAAA....
+....AAAAAAAAAAAAAA..
+....AAAAAAAAAAAAAA..
+....AAAAAAAAAAAAAAA.
+..BBAAAAAAAAAAAAAAA.
+.BBBAAAAAAAAAAAAAAA.
+.AABAAAAAAAAAAAAAAA.
+.AABAAAAAAAAAAAAAAA.
+.AABAAAAAAAAAAAAAAA.
+.AAABAAAAAAAAAAAAAA.
+..AAAAAAAAAAAAAAAAA.
+...AAAAAAAAAAAAAAA..
+...AAAAAAAAAAAAAAA..
+....AAAAAAAAAAAAAA..
+.....AACCCCCCCADDA..
+......CCCeeeeCCCDD..
+......CCeeeeeeCCDD..
+......CCeeeeeeCCDD..
+......CCeeeeeeCCDD..
+......CCCCCCCCCDDD..
+
+== mega | 20 | Megaphone | twemoji:1f4e3
+a #55acee
+b #226699
+c #3b88c3
+--
+....................
+....................
+...............ABB..
+............AAAABBB.
+.........AAAAAABBBB.
+......AAAAAAAAABBBBB
+...AAAAAAAAAAAABBBBB
+.AAAAAAAAAAAAAABBBBB
+AAAAAAAAAAAAAABBBBBB
+AAAAAAAAAAAAAABBBBBB
+AAAAAAAAAAAAAABBBBBB
+AAAAAAAAAAAAAAABBBBB
+..AAAAAAAAAAAAABBBBB
+....CAAAAAAAAAABBBBB
+....CC..AAAAAAABBBB.
+.....C....CAAAABBBB.
+.....CC..C....AABBB.
+......CCC...........
+....................
+....................
+
+== saxophone | 20 | Saxophone | twemoji:1f3b7
+a #fcab40
+b #9aaab4
+c #ccd6dd
+d #fdcb58
+--
+...............AABB.
+.............cAAABBB
+.............ccAABBB
+.............ccA....
+...........ccAAA....
+.DDDDDDD...ccAA.....
+DDDDDDDD..cAAAA.....
+DDDDDDDD.cccAA......
+.DDDDDDD..cAAA......
+..DDDDA..AAAA.......
+..AAAAA..AAA........
+.AAAAAAAAAAA........
+.AAAA..AAAA.........
+.AAAA..AAAA.........
+.AAAA.AAAA..........
+.AAAAAAAAA..........
+.AAAAAAAA...........
+.AAAAAAAA...........
+.AAAAAAA............
+..AAAAA.............
+
+== harp | 20 | Harp | twemoji:1fa89
+a #efae56
+b #e59438
+c #cdd5db
+--
+.AAAAAAA............
+.AAAAAAAAAA.........
+..BBB.CBBAAA........
+...BB.C..CAAA.......
+...AA.C.C..AAA......
+...AA.C.C..CAAAAAA..
+...AA...C.C..BAAAAA.
+...AA...C.C.CC..AAA.
+...AA..C..C.C...AA..
+....AA.C..C.C.CAAA..
+....AA.C.C..C.AAA...
+....AA.C.C.CCAAA....
+....AA...C.CAAA.....
+....AA...C.AAA......
+....AA..C.AAA.......
+.....AA.CAAA........
+.....AA.AAA.........
+....AAAAAAAA........
+...BAAAAAAAB........
+...AAAAAAAAAA.......
+
+== table-tennis-paddle-and-ball | 20 | Table tennis | twemoji:1f3d3
+a #dd2e44
+b #ccd6dd
+c #d99e82
+d #ffcc4d
+--
+....AAAAAA..........
+..AAAAAAAAAA.....BB.
+.AAAAAAAAAAAA...BBBB
+.AAAAAAAAAAAAA..BBBB
+AAAAAAAAAAAAAAA..BB.
+AAAAAAAAAAAAAAA.....
+AAAAAAAAAAAAAAA.....
+AAAAAAAAAAAAAAA.....
+AAAAAAAAAAAAAAA.....
+AAAAAAAAAAAAAAA.....
+.AAAAAAAAAAAAAC.....
+.AAAAAAAAAAAAC......
+..AAAAAAAAAAdC......
+...AAAAAAAACCdC.....
+....AAAAAAC.CCdC....
+..............CDC...
+...............CdCC.
+...............CDdCC
+................Cdd.
+.................c..
+
+== diving-mask | 20 | Diving mask | twemoji:1f93f
+a #f4900c
+b #ffcc4d
+c #4e9322
+d #292f33
+e #88c9f9
+f #bbddf5
+g #3c96ce
+--
+..................AA
+..................AA
+..................AA
+..................BB
+..CCCCCCCCCCCC....BB
+.CCDeeFFFeeeeDC...AA
+CCeeeeFFFeeeeeDC..AA
+CDeeeFFFeeeeeeeD..BB
+CeeeFFFegeeeeeeDC.BB
+CeeFFFegggeeeeeDC.AA
+CDFFFegDCDeeeeeC..AA
+.CFeeeDCDCDeeeDC..AA
+.CCDDDCDDDCDDDC...AA
+...CCCDDDDCCCC....AA
+.......DD.........AA
+.........DDDD.....AA
+........DDDD.....AAA
+.........DAAA...AAA.
+...........AAAAAAA..
+............AAAAA...
+
+== toy-robot | 20 | Toy robot | drawn
+a #d64545
+b #4a5560
+c #9fb0be
+d #ffe08a
+e #3b88c3
+f #fff6d6
+--
+.........AA.........
+.........BB.........
+....CCCCCccCCCCC....
+....CcCCccccCCcC....
+...BcCddCccCddCcB...
+...BcCddCccCddCcB...
+....CcCCCccCCCcC....
+....CCdBdBBdBdCC....
+....CCCcCccCcCCC....
+.......BBBBBB.......
+.EE.EEEeeeeeeEEE.EE.
+EeE.EeEEEEEEEEeE.EeE
+EE..EEffffffffEE..EE
+EE..EEfAffffAfEE..EE
+EE..EEffffffffEE..EE
+BBB.EeEEEEEEEEeE.BBB
+B.B..EEEEEEEEEE..B.B
+.....CC......CC.....
+.....CC......CC.....
+...BBBBB....BBBBB...
+
+== long-drum | 20 | Hand drum | twemoji:1fa98
+a #d99e82
+b #ffe8b6
+c #662113
+d #c1694f
+e #b52e04
+--
+..........Abb.......
+.........CCAbbb.....
+.........CCAbbbb....
+........CdCCAbbbb...
+........dCdCAbbbbb..
+.......CCDdCCAbbbbb.
+.......dddCdCCAbbbb.
+......CCdCddCCCAAbbb
+......ddCDdCddCCCAAb
+.....CCdddCddCddCCCA
+.....CdCdCddCDdCdCC.
+....EECdCddCddCdC...
+..EEEECCdCddCdC.....
+EEEEEEECCdCdC.......
+EEEEEEEEECC.........
+EEEEEEEEE...........
+.EEEEEEE............
+.EEEEEEE............
+..EEEEE.............
+....EEE.............
+
+== rocking-horse | 20 | Rocking horse | drawn
+a #c9985e
+b #8a4a2a
+c #2f3640
+d #d64545
+e #ffd9d4
+f #3b88c3
+--
+...AAA..............
+..AAaABB............
+.AACaaBB............
+AAaaaaBBB...........
+AAAAAaaBB..........B
+.A..AaaBBBDDDD.....B
+....AaaaaDDDDAAAA.BB
+....AaaaaDeeDaaaAABB
+....AaaaaDDDDaaaaA.B
+....AaaaaaaaaaaaaA..
+....AaAAAAAAAAaaaA..
+...AAAA......AAaaA..
+...AAA........AAaA..
+..AAA..........AAAA.
+..AAA...........AaA.
+.AAA............AAA.
+F.FFF..........FFF.F
+FFF.FF........FF.FFF
+.FFFFFFFFFFFFFFFFFF.
+...FFFFFFFFFFFFFF...
+
+== kite | 20 | Kite | twemoji:1fa81
+a #55acee
+b #226699
+c #9266cc
+d #3b88c3
+--
+...AA...............
+...AbAAA............
+..aABAAAAAA.........
+..AAbbAAAAAAA...CC..
+..AAAbAAAAbbAA..CCD.
+..AAAbbAbbbAA...CCD.
+.AAAAAbbbAAAA...DDCC
+.AAAbbbbAAAAA...D.CC
+.AbbbAAbAAAAACCCD...
+AbbAAAAbbAAAA.CCCCC.
+AAAAAAAAbAAAA..DDC..
+..AAAAAAbbAAA...D...
+...AAAAAAbAAA..CDCC.
+.....AAAAbbAA.CCCCC.
+......AAAAbAA.CC.D..
+........AAbbA....D..
+..........AAA..CCD..
+...........AD..CCCC.
+............DD..DDCC
+.............DDDD.C.
+
+== drum-with-drumsticks | 20 | Drum | twemoji:1f941
+a #aa695b
+b #fcab40
+c #fdd888
+d #f5f8fa
+e #f18f26
+f #9d0522
+g #da2f47
+--
+..............AA....
+....BBCCCCCCCAAa....
+..BCCdddddddAAdCCBA.
+.BdddddddddAAdddAAA.
+BddddddddAAAdddAAAdB
+BdddddddAAdddAAAdddB
+BdddddAAAdddAAdddddB
+EBddddAAdAAAddddddBE
+FEBdddddAAAddddddBEF
+FGEEBBddAAddddBBEEGF
+GGFFEEEEBBBBEEEEFFGG
+GGFFFFFEEEEEEFFFFFGG
+GGFFFGGFFFFFGFFFFFGG
+GGFFFGGFFFFFGFFFFFGG
+GGFFFGGFFFFFGFFFFFGG
+EFFFFGGFFFFFGFFFFFFE
+EFFFFGGFFFFFGFFFFFEE
+.EEFFFGFFFFFGFFFFEE.
+...EEEFFFFFFFFEEE...
+......EEEEEEEE......
+
+== martial-arts-uniform | 20 | Karate uniform | twemoji:1f94b
+a #ccd6dd
+b #e1e8ed
+c #99aab5
+d #66757f
+e #292f33
+--
+......AAAAAAA.......
+...BBBCDDDDDDCBB....
+.BBBbbbCDDDDCbbBBB..
+BBbbbbbCDDDDCbbbbBB.
+BbbbbbbbCDDCbbbbbbBB
+BbbbbbbbCDDCbbbbbbbB
+BbbbbbbbbCCbbbbbbbbB
+BbbCbbbbbCbbbbbbCbbB
+BbbCbbbbbCbbbbbbCbbB
+BbbCbbbbCbbbbbbbCbbB
+BbbCbbbbCbbbbbbbCbbB
+BbbCbbbCbbbbbbbbCbbB
+BbbCEbbCbbbbbbbECbbB
+BbbCEEEEEEEEEEEECbbB
+BBBCBEEeeeeeEEbBCBBB
+....BCbEeEEEbbbB....
+....CbbEEbbEEbbB....
+....CbbEEbbEEbbB....
+....BbbEbbbbEbbB....
+....BBBBBBBBBBBB....
+
+== yo-yo | 20 | Yo-yo | twemoji:1fa80
+a #99aab5
+b #dd2e44
+c #a0041e
+d #be1931
+e #ea596e
+--
+................AAA.
+................A..A
+................A..A
+................A..A
+.....BBBBBCD....AAA.
+...BBBBBBBBBAD...A..
+..BBBeeeeBBBBAAAAA..
+.BBBeeeeeeBBBCCDA...
+.BBeeeeeeeeBBBCDD...
+BBeeeeeeeeeeBBCCD...
+BBeeeeeeeeeeBBBCD...
+BBeeeeeeeeeeBBBCD...
+BBeeeeeeeeeeBBBCD...
+BBeeeeeeeeeeBBBCD...
+BBeeeeeeeeeeBBCCD...
+.BBeeeeeeeeBBBCDD...
+.BBBeeeeeeBBBCCD....
+..BBBeeeeBBBBCD.....
+...BBBBBBBBBCD......
+.....BBBBBCD........
+
+== tada | 20 | Party popper | twemoji:1f389
+a #77b255
+b #aa8dd8
+c #ffcc4d
+d #a0041e
+e #5c913b
+f #dd2e44
+g #ea596e
+h #9266cc
+--
+..AA......bb........
+.AAA......bb...CC...
+.A.AA....bbb...C....
+...AA..D.bb.........
+...AA.DDDDbb..E..CC.
+...A..FDDbbb..E.....
+...A.FFDbbDD....C...
+...A.FFGDDDDD...C...
+....FFGGDDDDDD.bbbbb
+HH..FGGGGDDDDbbb....
+HH.FFGGGFFDDbbDD.EE.
+...FGGGGFFFDDDDD....
+...CCGGFFFFFFDDD.A..
+..FGCGFFFFFFFFFD.AA.
+..GGGFFFFFFFFF...AA.
+.FGGFFFFFFFF....AA..
+.GGGFFFFF........AAA
+GGGFFFF.....EE....AA
+GGFFF............AA.
+.FF..............AA.
+
+== microphone | 20 | Karaoke | twemoji:1f3a4
+a #55acee
+b #8899a6
+c #31373d
+--
+..........A.........
+..........A.........
+..........a....bb...
+..AA......A..Cbbbbb.
+..AAAA....A.cCCbbbbb
+..AAAAA.AAA.bCCCbbbb
+..A...A.AAA.bbCCCbbb
+.AA...A....CbbbCCCbb
+AAA...A...CCCbbbCCC.
+.AA.AAA..CCCCCbbbCC.
+....AAA..CCCCCC.....
+........CCCCCCC.....
+.......CCCCCCC......
+......CCCCCCC.......
+.....CCCCCCC........
+.....CCCCCC.........
+.....CCCC...........
+....CC.C............
+...CC...............
+...C................
+
+== rugby-football | 20 | Rugby ball | twemoji:1f3c9
+a #3b88c3
+b #e1e8ed
+c #ccd6dd
+--
+...........AAbbbb...
+........AAbbbbbbbbb.
+......AAAbbbbbbbbbb.
+.....AAbbbbbbbbbbbAA
+....AAbbbbbbbbbbbbAA
+...AAbbbbbbbbbbbbbAC
+...AbbbbbbbbbbbbbAAC
+..AAbbbbbbbbbbbbbACC
+.AAbbbbbbbbbbbbbAACC
+.AAbbbbbbbbbbbbAACC.
+.AbbbbbbbbbbbbAACCC.
+AAbbbbbbbbbbbAACCC..
+AAbbbbbbbbbAAACCCC..
+AAbbbbbbbbAAACCCC...
+AAbbbbbAAAAACCCC....
+AAbbbAAAAAACCCC.....
+AAAAAAAAACCCCC......
+.AAAAAACCCCCC.......
+.AAAAACCCCC.........
+...AAAAAC...........
+
+== violin | 20 | Violin | twemoji:1f3bb
+a #642116
+b #f18f26
+c #ccd6dd
+d #292f33
+--
+................A...
+...............A.BB.
+................BBB.
+...............cBB.A
+..............ccc.a.
+.........BB..DCD....
+.......BBBBBDcD.....
+.......BBBBDcD......
+......BBBBDcDB......
+......BBBDcDBBB.....
+......BBBcDBBBB.....
+..BBBBBBcBBBBB......
+.BBBBBBcBBBBB.......
+BBBBBAcBBBBB........
+BBBBBcABB...........
+BBBDcBBBB...........
+BBDDDBBBB...........
+.DDDBBBBB...........
+.DDBBBBB............
+...BBBB.............
