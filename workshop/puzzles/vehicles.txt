@@ -1,4 +1,606 @@
-# vehicles
+# Vehicles
+
+== school-bus | 15 | School bus | drawn
+a #f5b82e
+b #d64545
+c #fff6d6
+d #bfe3f2
+e #8a6a1a
+f #39424e
+--
+...AAAAAAAAA...
+..AAAAAAAAAAA..
+..AbAcccccAbA..
+..AAAAAAAAAAA..
+..AddddAddddA..
+..AddddAddddA..
+..AddddAddddA..
+..AAAAAAAAAAA..
+.AAAAAAAAAAAAA.
+.AccAeeeeeAccA.
+.AccAAAAAAAccA.
+.AAAAeeeeeAAAA.
+FFFFFFFFFFFFFFF
+.FFF.......FFF.
+.FFF.......FFF.
+
+== golf-cart | 15 | Golf cart | drawn
+a #3f9d8f
+b #39424e
+c #fff6d6
+d #6da544
+--
+.AAAAAAAAAAAA..
+..B........B...
+..B........B...
+..B.........B..
+..B..BB.....B..
+..B..BB...BBB..
+..B..BBBBB..BB.
+AAAAAAAAAAAAAAA
+AAAAAAAAAAAAAcA
+AAAAAAAAAAAAAAA
+AA...AAAAA...AA
+A.BBB.AAA.BBB.A
+..BcB.....BcB..
+..BBB.....BBB..
+DDDDDDDDDDDDDDD
+
+== bullettrain-side | 15 | High-speed train | twemoji:1f684
+a #a7a9ac
+b #58595b
+c #bcbec0
+d #e6e7e8
+e #3b88c3
+f #ffe8b6
+g #226699
+h #231f20
+i #939598
+--
+...............
+..........AAAAA
+.....BBBAAACCCC
+....BBBCCCCCCCC
+...BBCCCCCCdddd
+..BBCCCCCddEEEE
+.CfCCCCddEEEEEE
+CCfCCCdEEEEEEEE
+ddddddEEEEEEEEE
+EEEEEEEEEEEEEEE
+.GGGGGGGGGGGGGG
+..EEEEEEEEEEEEE
+..EEEEHHHHHHHHH
+IIIIIIHHHHHHHHH
+...............
+
+== rotating-light | 15 | Siren | twemoji:1f6a8
+a #dd2e44
+b #be1931
+c #ec9dad
+d #ccd6dd
+e #99aab5
+--
+..AAAAAAAAAAA..
+..AAAAAAAAAAA..
+..AAAABcBBAAA..
+..AAAcBcBcBAA..
+..AABcccccBAA..
+.AAcccccccccAA.
+.AAABcccccBAAA.
+.AAABcccccBAAA.
+.AAAcBBcBBcAAA.
+.AAAAABcBAAAAA.
+.AAAAAAAAAAAAA.
+.AAAAAAAAAAAAA.
+ddddddddddddddd
+EEEEEEEEEEEEEEE
+EEEEEEEEEEEEEEE
+
+== mountain-railway | 15 | Mountain railway | twemoji:1f69e
+a #d1d3d4
+b #77b255
+c #ffe8b6
+d #66757f
+e #55acee
+f #ffac33
+g #5c913b
+h #58595b
+i #292f33
+j #939598
+--
+..........AA...
+.........AAAA..
+........AAAAAA.
+.AA....AAAAAAAA
+.AAA..AAAAAAAAA
+AAAAAAAAAAAAAAA
+AAbbbbbbbbbbbbb
+ACCCCCCCCdCdCCC
+AeeeCeeeCeedeeC
+AeeeCeCeCCeCCeC
+ACCCCCCCCCCCCCC
+Affffffffffffff
+AAGGGGGGGGGGGGG
+AAAhIhAIIAAAAAA
+jjjjjjjjjjjjjjj
+
+== airplane-departure | 15 | Takeoff | twemoji:1f6eb
+a #5dadec
+b #ccd6dd
+c #67757f
+d #9aaab4
+e #5d9040
+f #f5f8fa
+--
+.....AA...BBCC.
+.A...BBBBBBdBBB
+.AABBBddBBBBBB.
+.BBBBBBAABBCC..
+.ABBBBAAA......
+.A....AAC......
+......A........
+...............
+...............
+EEEEEEEEEEEEEEE
+BBBBBBBBBBBBBBB
+BfffBBfffBBfffB
+BBBBBBBBBBBBBBB
+EEEEEEEEEEEEEEE
+EEEEEEEEEEEEEEE
+
+== taxi | 15 | Taxi | twemoji:1f695
+a #b9cbdb
+b #ccd6dd
+c #ffcc4d
+d #55acee
+e #f4900c
+f #292f33
+g #8a96a3
+--
+............AA.
+..........AAAAA
+...............
+.......bb......
+......CCCCCCC..
+.....CdddCddC..
+.....CdddCddC..
+..CCCCCCCCCCCC.
+.CCCCCCCCCCCCCC
+.eeeeeeeeeeeeee
+.CCFFCCCCCFFCCC
+CCCFbFCCCCFbFCC
+.CFbbFCCCFbbFC.
+...FF.....FF...
+GGGGGGGGGGGGGGG
+
+== ferry | 15 | Ferry | twemoji:26f4
+a #ccd6dd
+b #226699
+c #66757f
+d #55acee
+e #dd2e44
+--
+...............
+....AB.........
+...AAA.........
+...cAc...D.....
+...AAAAAAAAAA..
+...AccAccAcc...
+.AAAAAAAAAAAAAA
+.AAAcAcAAcAcAA.
+..eeeeeeeeeeee.
+..DeeeeeeeeeeeD
+DDDDDDDDDDDDDDD
+DDDDDDDDDDDDDDD
+DDDDDDDDDDDDDDD
+DDDDDDDDDDDDDDD
+DDDDDDDDDDDDDDD
+
+== dump-truck | 15 | Dump truck | drawn
+a #8a5a3b
+b #f5b82e
+c #b8860b
+d #f0801f
+e #bfe3f2
+f #39424e
+g #a9b2bb
+--
+...AAAAA.......
+.AAAAAAAAA.....
+BBBBBBBBBB.....
+BBcBBcBBcB.DDD.
+BBcBBcBBcB.DeeD
+.BBcBBcBBB.DeeD
+.BBBBBBBBB.DDDD
+..BBBBBBB..DDDD
+FFFFFFFFFFFDDDD
+FFFFFFFFFFFDDDe
+FFFFFFFFFFFFFFF
+.FFF.FFF...FFF.
+.FeF.FeF...FeF.
+.FFF.FFF...FFF.
+GGGGGGGGGGGGGGG
+
+== forklift | 15 | Forklift | drawn
+a #39424e
+b #c9985e
+c #f4e4cb
+d #f0932b
+--
+...A..AAAAAAA..
+...A..A.....A..
+BBBA..A.....A..
+BcBA..A..AA.A..
+BBBA..A.AAA.A..
+AAAA..ADDDDDA..
+...A.DDDDDDDDD.
+...ADDDDDDDDDDD
+...ADDDDDDDDDDD
+...ADccDDDDccDD
+...ADDDDDDDDDDD
+...ADAADDDDAADD
+....AAAA..AAAA.
+....AccA..AccA.
+.....AA....AA..
+
+== oncoming-automobile | 15 | Oncoming car | twemoji:1f698
+a #3b88c3
+b #bbddf5
+c #226699
+d #ffcc4d
+e #55acee
+f #292f33
+--
+...AAAAAAAAA...
+...AAbbbbbAA...
+..AbbbbbbbbbA..
+..AbbbbbbbbbA..
+..AbbbbbbbbbA..
+AAAAAAAAAAAAAAA
+.ACCAAAAAAACCA.
+.AAdCAAAAACdAA.
+.AdddAAAAAdddA.
+.AdddAAAAAdddA.
+.AddAAAAAAAddA.
+.AeeeeeeeeeeeA.
+.AAAACCCCCAAAA.
+.FFAAAACAAAAFF.
+.FFF.......FFF.
+
+== flying-saucer | 15 | Flying saucer | twemoji:1f6f8
+a #ccd6dd
+b #5dadec
+c #8ccaf7
+d #9aaab4
+e #67757f
+f #ffd983
+--
+...AAbCCC......
+.DAAbbbbCCb....
+DDAAAbbbbbbbA..
+DDAAAAbbbbbAAA.
+eDDAAAAAAAAAAAC
+.eDDDAAAAAAAAAD
+.eeDDDDDDDADDCD
+..FeeeDDDDCDDD.
+..FFFeeeeeeee..
+..FFFFFFFFFF...
+..FFFFFFFFF....
+.FFFFFFFFFF....
+.FFFFFFFFFF....
+FFFFFFFFFFF....
+FFFFFFFFFFF....
+
+== boat | 15 | Sailboat | twemoji:26f5
+a #a7a9ac
+b #f4900c
+c #ffac33
+d #e6e7e8
+e #d1d3d4
+f #55acee
+--
+.......a.......
+.......aB......
+.......aBB.....
+......CaaBB....
+.....CCaaBB....
+....CCCaaBBB...
+...CCCCaaBBBB..
+...CCCCaaBBBB..
+..CCCCCaaBBBBB.
+.......a.......
+.DDDDDDDDDDDDD.
+..eeeeeeeeeeee.
+FFFFFFFFFFFFFFF
+FFFFFFFFFFFFFFF
+FFFFFFFFFFFFFFF
+
+== wheel | 15 | Tire | twemoji:1f6de
+a #191919
+b #313131
+c #aeb3b2
+d #787878
+e #e1e1e1
+--
+.....ABBBA.....
+...ABBBBBBBA...
+..BBBcccccBBB..
+.ABBcBBBBBcBBA.
+.BBcBDeDeDBcBB.
+ABcceDeBeDeccBA
+BBcBDBeBeBDBcBB
+BBcBeeBeBeeBcBB
+BBcBDcBBBcDBcBB
+ABcBDDBeBDDBcBA
+.BBcBDeDeDBcBB.
+.ABBccBBBccBBA.
+..BBBcccccBBB..
+...ABBBBBBBA...
+.....ABBBA.....
+
+== tram | 15 | Tram | twemoji:1f68a
+a #414042
+b #d1d3d4
+c #292f33
+d #6d6e71
+e #55acee
+f #808285
+g #ffd983
+h #5c913b
+i #a7a9ac
+j #58595b
+--
+.......A.......
+....BBBBBBB....
+...BccDDcccB...
+...BcccccccB...
+...BEEEEEEEB...
+...BEEEEEEEB...
+...BfffffffB...
+...BBgfffgBH...
+...HHHHHHHHH...
+....HHHHHHH....
+...IjjjjjjjI...
+..IIjIIIIIjI...
+..IjIIIIIIIjI..
+.IjjfffffffjjI.
+IIjIIIIIIIIIjII
+
+== light-rail | 15 | Light rail | twemoji:1f688
+a #414042
+b #d1d3d4
+c #55acee
+d #3b88c3
+e #dd2e44
+f #f4900c
+g #939598
+--
+.....aaaaBBBBBB
+....aaaBBBBBBBB
+....CaBBaaaaaaa
+...CCBBaaDDDDDD
+...CaBBaDDDDDDD
+...CaBBaDDDDDDD
+..CaBBBaDDDDDDD
+..aaBBBaaaaaaaa
+..BBBBBBBBBBBBB
+..eeBBBBBBBBBBB
+..BBBBBBBBBBBBB
+.ffffffffffffff
+.ffffffffffffff
+GGGGGGGGGGGGGGG
+...............
+
+== wheelbarrow | 15 | Wheelbarrow | drawn
+a #8a5a3b
+b #d64545
+c #ffd9d4
+d #39424e
+--
+....AAAA.......
+..AAAAAAAA.....
+.AAAAAAAAAA....
+BBBBBBBBBBBB...
+BBcBBBBBBBBBDDD
+.BBcBBBBBBBDDDD
+..BBcBBBBBDD...
+...BBBBBBDD....
+....DDDDDD.....
+...DD...DD.....
+..DD....DD.....
+.DDDD...DD.....
+DDccDD...DD....
+DDccDD...DD....
+.DDDD....DDD...
+
+== motor-scooter | 15 | Motor scooter | twemoji:1f6f5
+a #292f33
+b #dd2e44
+c #f4900c
+d #99aab5
+e #be1931
+--
+...............
+.....A.........
+.....A.........
+...BAA.........
+...BB..........
+...BB......AA..
+...B....AAAAA..
+..BB....BBBBBC.
+..BB....BBBBBB.
+BBBBB...BBBBBBB
+BBBBBBBBBBBBBBB
+AddBBBBEEEBBdA.
+AddA..EEE.AAdA.
+.AA........AAA.
+...............
+
+== steering-wheel | 15 | Steering wheel | drawn
+a #39424e
+b #8fa0af
+c #d64545
+--
+....AAAAAAA....
+..AAAAAAAAAAA..
+.AAA.......AAA.
+.AA.........AA.
+AAA.........AAA
+AA...BBBBB...AA
+AABBBBBBBBBBBAA
+AABBBBcccBBBBAA
+AA..BBcccBB..AA
+AA...BBBBB...AA
+AAA...BBB...AAA
+.AA...BBB...AA.
+.AAA..BBB..AAA.
+..AAAAAAAAAAA..
+....AAAAAAA....
+
+== auto-rickshaw | 15 | Auto rickshaw | twemoji:1f6fa
+a #ffac33
+b #55acee
+c #99aab5
+d #f4900c
+e #3e721d
+f #5c913b
+g #1e5200
+h #292f33
+--
+....AAAAAAAAAA.
+....AAAAAAAAAAA
+...BB...c..AAAA
+...BB...c..AAAA
+..AAA...c...AAA
+..ddA...c...AAA
+..EEE...E...EEE
+..EEE...E..EEEE
+.FEEE.GGE.GGEEE
+FFFEE.GGE.GFFFE
+.HFEE.GGE.FFHFF
+HccHEEEEEEEHcHF
+HccHEEEEEEEHcHE
+.HH........HHH.
+...............
+
+== motor-boat | 15 | Motorboat | twemoji:1f6e5
+a #f5b82e
+b #b9cbdb
+c #e1e8ed
+d #66757f
+e #ccd6dd
+f #3b88c3
+g #f4900c
+h #55acee
+--
+..AA...........
+.AAAA......BB..
+.AAAA....BBBBB.
+..AA...........
+...............
+.....CC......D.
+...EFFC.....DDD
+.gggggEEEEEEED.
+..gggggggggggg.
+HHHHHHHHHHHHHHH
+HHHHHHHHHHHHHHH
+HHHHHHHHHHHHHHH
+HHHHHHHHHHHHHHH
+HHHHHHHHHHHHHHH
+HHHHHHHHHHHHHHH
+
+== satellite | 15 | Satellite | twemoji:1f6f0
+a #55acee
+b #88c9f9
+c #99aab5
+d #ccd6dd
+e #ffac33
+--
+.........AA....
+........ABAA...
+...CC..BAABA...
+..CCCD.ABAAB...
+...CDDDDABA....
+...DDDDDDAB....
+...DDDDDD......
+..BADDDDD......
+.ABBADDDDCC....
+BBABBADDCCC....
+ABBABB..CCC.E.E
+.ABBA.......E.E
+..AB......EE..E
+.............E.
+..........EEE..
+
+== traffic-cone | 15 | Traffic cone | drawn
+a #f0801f
+b #ffffff
+--
+......AAA......
+......AAA......
+.....AAAAA.....
+.....AbbbA.....
+....AbbbbbA....
+....AAAAAAA....
+....AAAAAAA....
+...AAAAAAAAA...
+...AbbbbbbbA...
+..AAbbbbbbbAA..
+..AAAAAAAAAAA..
+..AAAAAAAAAAA..
+.AAAAAAAAAAAAA.
+AAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAA
+
+== bus | 15 | Bus | twemoji:1f68c
+a #ccd6dd
+b #292f33
+c #58595b
+d #55acee
+e #939598
+f #f4900c
+g #808285
+h #bcbec0
+i #000000
+j #99aab5
+--
+...............
+.AAAAAAAAAAAAA.
+BACCCCCCCCCCCCC
+BBCdddddddddCCC
+dBdddddddddddCC
+dBdddddddddddCC
+dBCCCCCCCCCCCCC
+BBeeeeeeeeeeeeF
+FGhhGGGGGGGhhGG
+GhIIhGGGGGhIIhG
+hIjjhGGGGGhjjIh
+.IjjI.....IjjI.
+..II.......II..
+...............
+...............
+
+== helicopter | 15 | Helicopter | twemoji:1f681
+a #99aab5
+b #66757f
+c #ffcc4d
+d #3b88c3
+--
+AAAAAbAAAAA....
+.....A.......C.
+....CCCCCCC.AC.
+..CCCCCCCCCCCb.
+.CddddCdCCCCCCA
+.ddddddddCCC..A
+CddddddddC.....
+CdddddCddCC....
+CddddCCCCC.....
+CCCCCCCCCC.....
+.CCCCCCCCC.....
+..CCCCCCC......
+...b...b.......
+.AAAAAAAAA.....
+.AAAAAAAAA.....
 
 == tractor | 15 | Tractor | twemoji:1f69c
 a #77b255
@@ -27,6 +629,982 @@ GABBAAFBBhIjhBB
 .BhhBAAABBhhhBB
 .BhhB...BBBBBB.
 ..BB.....BBBB..
+
+== oncoming-police-car | 15 | Police cruiser | twemoji:1f694
+a #dd2e44
+b #f5f8fa
+c #55acee
+d #ccd6dd
+e #66757f
+f #99aab5
+g #292f33
+--
+...AAAABCCCC...
+...ddddddddd...
+...ddCCCCCdd...
+..dCCCCCCCCCd..
+..dCCCCCCCCCd..
+EEdCCCCCCCCCdEE
+EdFdddddddddFdE
+.ddFFdddddFFdd.
+.dddFdddddFddd.
+.GdddGGGGGdddG.
+.GdddGGGGGdddG.
+.GGEEEEEEEEEGG.
+.GGEEEEEEEEEGG.
+.EGGGGGGGGGGGE.
+.EEE.......EEE.
+
+== anchor | 15 | Anchor | twemoji:2693
+a #226699
+--
+......AAA......
+.....AA.AA.....
+.....A...A.....
+.....AA.AA.....
+......AAA......
+.....AAAAA.....
+....AAAAAA.....
+......AA.......
+.AA....A....AA.
+.AA....A....AA.
+.AA....A....AA.
+..A....A....A..
+..AA...A...AA..
+...AAAAAAAAA...
+.....AAAAA.....
+
+== skateboard | 15 | Skateboard | twemoji:1f6f9
+a #a0041e
+b #dd2e44
+c #88c9f9
+d #3b88c3
+e #a7a9ac
+--
+...........AAA.
+..........ABBBB
+.........aABBBB
+........AaCCBBB
+.......AACCdBB.
+......AABBdeeC.
+.....AABBBBeeCd
+.....ABBBBBBCC.
+....ABBBBBB....
+...ACCBBBB.....
+..ACdCBBB......
+.ABCCdeB.......
+ABBBBeeC.......
+.BBBBBCCd......
+..BBB.Cd.......
+
+== pickup-truck | 15 | Pickup truck | twemoji:1f6fb
+a #f5b82e
+b #dd2e44
+c #bbddf5
+d #f492a9
+e #99aab5
+f #ccd6dd
+g #292f33
+h #a8835a
+--
+............AA.
+...........AAAA
+...........AAAA
+.....BBB....AA.
+....BCcB.......
+...BCccB.......
+...BcccBB......
+.BBBbbbbDDDDDDD
+EBbbbbbbbbbbbB.
+EbbbbbbbbbbbbB.
+FbbggbbbbbggbB.
+FBGfGBBBBBGfGFF
+..GFG.....GFG..
+...GG.....GG...
+HHHHHHHHHHHHHHH
+
+== lawn-mower | 15 | Lawn mower | drawn
+a #39424e
+b #8fa0af
+c #d64545
+d #ffd9d4
+e #6da544
+--
+AA.............
+.AA............
+..AA...........
+...AA....AAA...
+....AA..AAAAA..
+.....AA.BBBBBB.
+......AABBBBBB.
+...CCCCCCCCCCCC
+..CCCCddddCCCCC
+.CCCCCCCCCCCCCC
+.CAAACCCCCAAACC
+..AddA...AddA..
+..AAAA...AAAA..
+E.EE.E.EE.E.EE.
+EEEEEEEEEEEEEEE
+
+== tricycle | 15 | Tricycle | drawn
+a #39424e
+b #d64545
+--
+.AAA...........
+...AA..........
+....B..........
+....B....AAAA..
+....B.....AA...
+....BB....BB...
+....BBBBBBBB...
+..AAAAA...BB...
+.AA...AA..BBB..
+AA..B..AA..BB..
+A..BBB..A.AAAA.
+A...B...AAA..AA
+AA.....AAAA..AA
+.AA...AA.AA..AA
+..AAAAA...AAAA.
+
+== hot-air-balloon | 15 | Hot air balloon | drawn
+a #d64545
+b #ffd166
+c #39424e
+d #a8683a
+--
+....AAAAAAA....
+..AAAbAAAbbAA..
+.AAbbbAAAbbbAA.
+.AAbbAAAAAbbAA.
+AAAbbAAAAAbbAAA
+AAAbbAAAAAbbAAA
+.AAbbAAAAAbbAA.
+.AAAbbAAAbbAAA.
+..AAbbAAAbbAA..
+...AAbAAAbAA...
+....AAAAAAA....
+.....C...C.....
+.....C...C.....
+.....DDDDD.....
+.....DDDDD.....
+
+== metro | 15 | Subway | twemoji:1f687
+a #292f33
+b #d1d3d4
+c #58595b
+d #808285
+e #55acee
+f #dd2e44
+g #ffd983
+h #a7a9ac
+--
+.....AAAAA.....
+...AAAAAAAAA...
+..AAbbbbbbbAA..
+.AAbbCCDCCbbAA.
+.AAbCeeeeeCbAA.
+AaAbCeeeeeCbAaA
+AaAFCeeeeeCFAaA
+AaAfCCCCCCCfAaA
+AaAfFFfffFFfAaA
+AaAFggFFFggFAaA
+.AaAHHhhhHHAaA.
+.AaaAdAAAdAaaA.
+..AAddAaAddAA..
+...ADAaaaADA...
+.....AAAAA.....
+
+== car | 15 | Car | twemoji:1f697
+a #f5b82e
+b #b9cbdb
+c #dd2e44
+d #bbddf5
+e #292f33
+f #ccd6dd
+g #8a96a3
+--
+.AA........BB..
+AAAA.....BBBBB.
+AAAA...........
+.AA............
+......CCCCC....
+.....CCdCdDCC..
+....CDddCdddDC.
+...CCdddCCCCCCC
+.CCCcCCCccccccC
+CCccccccccccccC
+CccEEcccccEEccC
+CCcEfEccccEfECC
+.CEFFECCCEFFEC.
+...EE.....EE...
+GGGGGGGGGGGGGGG
+
+== suspension-railway | 15 | Hanging train | twemoji:1f69f
+a #a7a9ac
+b #808285
+c #58595b
+d #f4900c
+e #3b88c3
+f #414042
+g #ffd983
+--
+......AAAAAAA..
+BBBBBBaaaaaaaBB
+BBBBBBBBaaaBBBB
+........BaA....
+........AaA....
+.......CcccCC..
+DDDDDDEeeeeeeEE
+CdCCCdEFFFeFFFE
+CdCcCdEFFFeFFFE
+CdCcCdEFFFeFFFE
+CdCCCdEeeeeeeeE
+DdddddEEEEEEEEE
+GgggggggggggggG
+.DddddddddddddD
+..DDDDDDDDDDDDD
+
+== aerial-tramway | 15 | Cable car | twemoji:1f6a1
+a #6d6e71
+b #808285
+c #a7a9ac
+d #58595b
+e #dd2e44
+f #55acee
+g #88c9f9
+h #231f20
+--
+AAA.BCCC.......
+...BBCccCC.....
+......CcCBB....
+.......D.BBAAAA
+......DD.......
+.....EDDDE.....
+..FFEEFFFEFFF..
+..GgHHggHHggG..
+..GgHHgggHggG..
+..GgHHgggHggG..
+..GgHHgggHggG..
+..EEeeEEEeEEE..
+..EeeeeeeeeeE..
+..EeeeeeeeeeE..
+..EEEEEEEEEE...
+
+== blimp | 15 | Blimp | drawn
+a #8fa0af
+b #39424e
+c #e0567a
+d #f4f7f9
+e #b9cbdb
+--
+....AAAAAAA....
+..AAAaaaaaAA.BB
+.AAaaaaaaaaABBB
+ACccccccccccaaA
+AaaaaaaaaaaaaaA
+ACccccccccccaaA
+.AAaaaaaaaaABBB
+..AAAaaaaaAA.BB
+....AAAaaAA....
+......BbBB.....
+.....BDBdBB....
+.....BBBBBB....
+.EE.......EEE..
+EEEE....EEEeEE.
+EEEEE..EEEEEEEE
+
+== blue-car | 15 | SUV | twemoji:1f699
+a #3b88c3
+b #bbddf5
+c #292f33
+d #55acee
+e #ccd6dd
+--
+...............
+.....AAAAAAAA..
+.....AbbbAbbA..
+....AAbbbAbbAA.
+...AAAAAAaAAaAC
+.AAAaaaaaaaaaaC
+AAaadddddddddaC
+AaaddddddddddAC
+AaaaaaaaaaaaaA.
+AAaCCaaaaaCCaA.
+.ACeCAAAAACeCA.
+..CEC.....CEC..
+...CC.....CC...
+...............
+...............
+
+== police-car | 15 | Police car | twemoji:1f693
+a #b9cbdb
+b #dd2e44
+c #55acee
+d #e1e8ed
+e #292f33
+f #66757f
+g #8a96a3
+--
+..AA...........
+AAAAA..........
+...............
+.......BC......
+......DDDDDD...
+.....DCccdcCD..
+....DCcccdccD..
+...DDdddddddD..
+.DDDddddddddDDD
+EEeffeeeeeffeeE
+EefeefeeefeefeE
+EEfedefeefedeFE
+.EEDDEFEEEEDEF.
+...EE.....EE...
+GGGGGGGGGGGGGGG
+
+== truck | 15 | Delivery truck | twemoji:1f69a
+a #ccd6dd
+b #ffcc4d
+c #55acee
+d #dd2e44
+e #292f33
+--
+...............
+......AAAAAAAA.
+.....AaaaaaaaaA
+..BBBaaaaaaaaaA
+.BCCBaaaaaaaaaA
+.CcCBaaaaaaaaaA
+BCCCBaaaaaaaaaA
+BbbbBaaaaaaaaaA
+BbbbBaaaaaaaaaA
+DDDDDDDDDDDDDDD
+DddEEdddddEEddD
+DDEaEDDDDDEaEDD
+..EaE.....EaE..
+...EE.....EE...
+...............
+
+== submarine | 15 | Submarine | drawn
+a #39424e
+b #f5b82e
+c #bfe3f2
+d #9fd4f0
+e #d9b77a
+--
+.......AAA.....
+.......A.......
+.......A.......
+....BBBBBB.....
+....BbbbbB.....
+..BBBbbbbBBBB.A
+.BBbbbbbbbbbBAA
+BBbccbbccbbccbA
+BbbccbbccbbccbA
+BBbbbbbbbbbbBAA
+.BBbbbbbbbbBB.A
+..BBBBBBBBBB...
+..D....D....D..
+EEE..EEEE...EEE
+EEEEEEEEEEEEEEE
+
+== minibus | 15 | Minibus | twemoji:1f690
+a #ccd6dd
+b #99aab5
+c #55acee
+d #66757f
+e #e1e8ed
+f #292f33
+--
+...AAAAAAAAAAA.
+..ABbbbbbbbbbBA
+..AaaaaaaaaaaaA
+.ACcaacccaccccC
+.AcccccccaccccC
+ACcccccccaccccC
+AcccaacccaccccC
+AaaaaaaaaaaaaaA
+DddDDdddddDDddD
+DdDeeDdddDeeDdD
+AAeFFeaaaeFFeAA
+.EFbFEAAAEFbFE.
+..FBF.....FBF..
+...FF.....FF...
+...............
+
+== bullettrain-front | 20 | Bullet train | twemoji:1f685
+a #d1d3d4
+b #3b88c3
+c #55acee
+d #226699
+e #939598
+--
+..........AAAAAAAAAA
+.........BBBBBBAAAAA
+........ccccccAAAAAA
+........ccccccAAAAAA
+.......ccccccAAAAAAA
+......AAAAAAAAAAAAAA
+....AAAAAAAAAAAAAAAA
+...AAAAAAAAAAAAAAAAA
+..BAAAAAAAAAAAAAAAAA
+.BBAAAAAAAAAAAAAAAAA
+BBBAAAAAAAAAAAAAAAAA
+BBBAAAAAAAAAAABBBBBB
+BBBAAAAAAAAAABBBBBBB
+.BBAAAAAAAAABBBBBBBB
+..BAAAAAAAAABBBBBBBB
+...ddddddddddddddddd
+...ddddddddddddddddd
+..dddddddddddddddddd
+EEEEEEEEEEEEEEEEEEEE
+....................
+
+== railway-car | 20 | Railroad car | twemoji:1f683
+a #b9cbdb
+b #77b255
+c #ffe8b6
+d #55acee
+e #ffac33
+f #5c913b
+g #58595b
+h #292f33
+i #939598
+j #8a5a3b
+--
+...AA...............
+..AAAAAA.......AA...
+.AAAAAAA.....AAAAA..
+....................
+....................
+.BBBBBBBBBBBBBBBBBB.
+CCCCCCCCCCCCCCCCCCCC
+CCCCCCCCCCCCCCCCCCCC
+CddCddCddCCddCddCddC
+CddCddCddCCddCddCddC
+CddCddCddCCddCddCddC
+CCCCCCCCCCCCCCCCCCCC
+CCCCCCCCCCCCCCCCCCCC
+eeeeeeeeeeeeeeeeeeee
+FFFFFFFFFFFFFFFFFFFF
+FFFFFFFFFFFFFFFFFFFF
+.GhhFFhhG..FhhG.GhhF
+.GhG..GhG...GhG.GhG.
+IIIIIIIIIIIIIIIIIIII
+JJJJJJJJJJJJJJJJJJJJ
+
+== vertical-traffic-light | 20 | Traffic light | twemoji:1f6a6
+a #31373d
+b #dd2e44
+c #ffcc4d
+d #77b255
+e #8a96a3
+--
+....AAAAAAAAAAAA....
+....AAAAbbbbAAAA....
+....AAAbbbbbbAAA....
+....AAAbbbbbbAAA....
+....AAAAbbbbAAAA....
+....AAAAAAAAAAAA....
+....AAAAAAAAAAAA....
+....AAAAccccAAAA....
+....AAAccccccAAA....
+....AAAccccccAAA....
+....AAAAccccAAAA....
+....AAAAAAAAAAAA....
+....AAAAAAAAAAAA....
+....AAAAddddAAAA....
+....AAAddddddAAA....
+....AAAddddddAAA....
+....AAAAddddAAAA....
+....AAAAAAAAAAAA....
+.....AAAAAAAAAA.....
+EEEEEEEEEEEEEEEEEEEE
+
+== ice-cream-truck | 20 | Ice cream truck | drawn
+a #f08fb0
+b #ffffff
+c #d9a04e
+d #5fb8a6
+e #d64545
+f #bfe3f2
+g #2f5d5a
+h #ffd1e0
+i #ffd166
+j #39424e
+k #a9b2bb
+--
+....AAA.............
+...AAAAA............
+...AbAAA............
+...CCCCC............
+....CCC.............
+.DDDDDDDDDDDDDD.....
+.DDDDDDDDDDDDDDD....
+.DEEbbEEbbEEDDffDD..
+.DEEbbEEbbEEDDfffDD.
+.DggggggggggDDffffDD
+.DggggggggggDDDDDDDD
+.DggggggggggDDDDDDDD
+.DDDDDDDDDDDDDDDDDDD
+.DhhDDDhhDDDhhDDDDiD
+.DDDDDDDDDDDDDDDDDDD
+.JJJJJJJJJJJJJJJJJJJ
+...JJJJ......JJJJ...
+...JbbJ......JbbJ...
+...JJJJ......JJJJ...
+KKKKKKKKKKKKKKKKKKKK
+
+== racing-car | 20 | Race car | twemoji:1f3ce
+a #39424e
+b #d64545
+c #f4900c
+d #88c9f9
+e #414042
+f #3b88c3
+g #dd2e44
+h #ffcc4d
+i #ffffff
+j #231f20
+k #292f33
+l #58595b
+m #8a96a3
+--
+.ABB............ABB.
+.ABB............ABB.
+.A..............A...
+.A..............A...
+....................
+....................
+........CCCCCCC.....
+.......CddddddC..CCC
+......CdddddddCC.EE.
+.....CCCCFFFFFFCCCCC
+..CCCCCCCFFFFFFCCCCG
+.HHCCCCCFFiiFFFCCCCG
+.CHCCCCCFiJJiFFCCCCG
+.CCCCCCCFiiJiFCCCCCC
+.CCKKKCFFiJJiFCKKKCC
+CCKKlKKFFFiiFFKllKCC
+CCKlllKFFFFFFCKllKCC
+CCKKlKFFFFFFFCKKlKCC
+...KKK.........KKK..
+MMMMMMMMMMMMMMMMMMMM
+
+== train | 20 | Streetcar | twemoji:1f68b
+a #e6e7e8
+b #66757f
+c #bcbec0
+d #dd2e44
+e #55acee
+f #be1931
+g #a0041e
+h #58595b
+i #292f33
+j #939598
+--
+.AAAAAAAABBAAAAAAAA.
+........BBBB........
+.......BB..BB.......
+.......BB..B........
+....CCCCCCCCCCCC....
+...CCCCCCCCCCCCCC...
+AAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAA
+dddddddddddddddddddd
+EEddEEdddEEdddEEddEE
+EEddEEEdEEEEdEEEddEE
+EEddEEEdEEEEdEEEddEE
+EEddEEEddEEddEEEddEE
+EEFddddFFFFFFddddFEE
+FFFddddFFFFFFddddFFF
+FFFgggggFFFFgggggFFF
+gggggggggggggggggggg
+AAAAAAAAAAAAAAAAAAAA
+..HII.........HIIH..
+jjjjjjjjjjjjjjjjjjjj
+
+== monorail | 20 | Monorail | twemoji:1f69d
+a #bcbec0
+b #e6e7e8
+c #55acee
+d #5c913b
+e #939598
+f #d1d3d4
+g #6d6e71
+--
+................AAAA
+..........BBBBBBBBBB
+........ccccBBBBcccB
+......ccccccccBBcccB
+....ccccccccccBBcccB
+...BccccccccBBBBccBB
+..BBBBBBBBBBBBBBBBBB
+..dddddddddddddddddd
+..dddddddddBBBBBBBBB
+..ddddBBBBBBBBBBBBBB
+....BBBBBBBBBBBBBBBB
+......AAAAAAAAAAAAAA
+EEEEEEEfffffffffffff
+EEEEEEEEEfffffffffff
+GGGGGGGGGGGGGGGGGGGG
+GGGGGGGGGGGGGGGGGGGG
+...GGG...GG...GGG...
+...EEE...EE...EEE...
+...EEE...EE...EEE...
+...EEE...EE...EEE...
+
+== double-decker-bus | 20 | Double-decker bus | drawn
+a #c8372d
+b #bfe3f2
+c #fff6e0
+d #39424e
+e #7a1f1a
+f #ffd166
+g #a9b2bb
+--
+..AAAAAAAAAAAAAAAA..
+.AAAAAAAAAAAAAAAAAA.
+.AbbAbbAbbAbbAbbAbb.
+.AbbAbbAbbAbbAbbAbb.
+.AbbAbbAbbAbbAbbAbb.
+.AAAAAAAAAAAAAAAAAA.
+.AcDDcDccDcDDccDccA.
+.AAAAAAAAAAAAAAAAAA.
+.AbbAbbAbbAbbAeeAbb.
+.AbbAbbAbbAbbAeeAbb.
+.AbbAbbAbbAbbAeeAbb.
+.AAAAAAAAAAAAAeeAAA.
+.AAAAAAAAAAAAAeeAAf.
+.AAAAAAAAAAAAAeeAAA.
+.DDDDDDDDDDDDDDDDDD.
+...DDDD......DDDD...
+...DccD......DccD...
+...DDDD......DDDD...
+GGGGGGGGGGGGGGGGGGGG
+G.GGG.GGG.GGG.GGG.GG
+
+== airplane | 20 | Airplane | twemoji:2708
+a #ccd6dd
+b #66757f
+c #55acee
+--
+................AAAA
+........b......AAbAA
+.......bbb....AAAAAA
+.CCCCCCCCCCCCAAAAAA.
+.CCCCCCCCCCCAAAAAAA.
+...CCCCCCCCAAAAAAA..
+......CCCCAAAAAAA...
+.........AAAAAAA....
+........AAAAAAAC....
+.......AAAAAAACCC...
+......AAAAAAACCCCb..
+......AAAAAA.CCCCbb.
+CCCCCAAAAA...CCCCb..
+CCCCAAbAA....CCCC...
+.CCCAbAA......CCC...
+...AbAAC......CCC...
+...bACCC......CCC...
+.....CCC.......CC...
+.....CCC.......CC...
+......CC............
+
+== camper-van | 20 | Camper van | drawn
+a #f4b740
+b #e4572e
+c #2b3440
+d #2a9d8f
+e #bfe3f2
+f #f7f3e8
+g #ffe9a8
+h #b8c0c8
+i #8a8f98
+--
+...AAAAAAAAAAAAAA...
+..AAAAbbbbbbbAAAAA..
+...AAAAAAAAAAAAAA...
+....C....C....C.....
+..DDDDDDDDDDDDDDDD..
+.DDDDDDDDDDDDDDDDDD.
+.DeeeeDeeeeDeeeeeDD.
+.DeeeeDeeeeDeeeeeeD.
+.DeeeeDeeeeDeeeeeeD.
+.DeeeeDeeeeDeeeeeeD.
+.DDDDDDDDDDDDDDDDDD.
+DffffffffffffffffffD
+DDDDDDDDDDDDDDDDDDDD
+DDDDDDDDDDDDDDDDggDD
+DDDffffDDDDDDffffDDD
+DDfCCCCfDDDDfCCCCfDD
+DDfChhCfDDDDfChhCfDD
+...ChhC......ChhC...
+...CCCC......CCCC...
+IIIIIIIIIIIIIIIIIIII
+
+== railway-track | 20 | Railroad track | twemoji:1f6e4
+a #88c9f9
+b #f5f8fa
+c #5c913b
+d #77b255
+e #c1694f
+f #58595b
+g #808285
+h #ccd6dd
+i #a7a9ac
+--
+.AAAAAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAbbbAAAA
+AAAAAAAAAAAAbbbbbbAA
+AAAAAAAAAAAbbbbbbbAA
+AAAAAAAAAAAAbbbbbAAA
+AAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAA
+AccAAAAAAAAAAAAAAAAA
+ccccAcAAAAAAAAAAcccc
+cccccccAAAAAAccccccc
+DDDDDDDefggfeDDDDDDD
+DDDDDDeHggggHeDDDDDD
+DDDDDeHfggggfHeDDDDD
+DDDDDeHIggggIHeDDDDD
+DDDDeHfggggggfHeDDDD
+DDDeHHfggggggfHHeDDD
+DDDeHfIIIIIIIIfHeDDD
+DDeHffggggggggffHeDD
+.eeHfIIIIIIIIIIfHee.
+
+== fuelpump | 20 | Gas pump | twemoji:26fd
+a #e1e8ed
+b #66757f
+c #ffac33
+d #aab8c2
+e #be1931
+f #99aab5
+--
+.AAAAAAAAAAAAA......
+AAbbbbbbbbbbbbA...CC
+AbbbbbbbbbbbbbA...C.
+AbbbbbDDDDDDbbA..CC.
+AbbbbbbbbbbbbbA..EC.
+AbbbbbbbbbbbbbA..EE.
+AbbbbbbbbbbbbbA..EE.
+AbbbbbbbbbbbbbAFFFE.
+AAbbbbbbbbbbbbA.EEE.
+.AAAAAAAAAAAAAA..EE.
+..CCCCCCCCCCCCFF.F..
+..CCCCCCCCCCCC..FF..
+..CCCCCCCCCCCC..FFF.
+..CCCCCCCCCCCC.FF.F.
+..CCCCCCCCCCCCFF..FF
+..CCCCCCCCCCCCF....F
+..CCCCCCCCCCC.FF..FF
+..CCCCCCCCCCC..FFFF.
+DDDDDDDDDDDDDDD.....
+DDDDDDDDDDDDDDD.....
+
+== scooter | 20 | Kick scooter | twemoji:1f6f4
+a #dd2e44
+b #55acee
+c #ea596e
+d #b9cbdb
+e #99aab5
+f #292f33
+g #8a96a3
+--
+....ABACC...........
+.....BB.............
+....BB........DD....
+....BB.......DDDDDD.
+.....B......DDDDDDD.
+....E...............
+....E...............
+....E...............
+....................
+...BB...............
+...BB...............
+...BB...............
+..BBBB...........B..
+...BBBB........BB.BB
+.FEF.BB.......B.FFF.
+FAEAFBBB.....BBBBAAF
+FAAAF.BBBBBBBBBBBBAF
+FAAAF..........FAAAF
+.FFF............FFF.
+GGGGGGGGGGGGGGGGGGGG
+
+== airplane-arriving | 20 | Landing | twemoji:1f6ec
+a #5dadec
+b #ccd6dd
+c #9aaab4
+d #67757f
+e #5d9040
+f #f5f8fa
+--
+...A................
+..AA................
+..AAA...AA..........
+..ABBBBBAAA.........
+..ABBBBBBBBBB.......
+.AABBBBccccBBBBBB...
+....BBBBBBBBccBcBDD.
+.......BAAAABBBBBBBB
+.......AAAA.BBBBBBBB
+......AAAD....DD....
+....................
+....................
+....................
+EEEEEEEEEEEEEEEEEEEE
+BBBBBBBBBBBBBBBBBBBB
+BfffffBBffffBBfffffB
+BBBBBBBBBBBBBBBBBBBB
+EEEEEEEEEEEEEEEEEEEE
+EEEEEEEEEEEEEEEEEEEE
+EEEEEEEEEEEEEEEEEEEE
+
+== seat | 20 | Airplane seat | twemoji:1f4ba
+a #4289c1
+b #e1e8ed
+c #5dadec
+d #9aaab4
+e #ccd6dd
+f #67757f
+g #2a6797
+--
+.....AAbbbbbbbAAc...
+....AAAbbbbbbbAAAc..
+....AAAbbbbbbbAAAc..
+....AAAbbbbbbbAAAc..
+....AAAAbbbbbAAAAc..
+....AAAAAAAAAAAAAc..
+....AAAAAAAAAAAAAc..
+....AAAAAAAAAAAAAc..
+...DAAAAAAAAAAAAAEE.
+.DEEAAAAAAAAAADEEE..
+.DEDAAAAAAAAAADEDD..
+.FDcccccccccccFDDD..
+.GccccccccccccFDDD..
+GGGGGGGGGGGGGcFDD...
+GGGGGGGGGGGGGcccc...
+GGGGGGGGGGGGGcDD....
+.FFDDDD...FFDDDD....
+.FFDDDD...FFDDDD....
+.FFDDD....FFDDD.....
+.FF.......FFD.......
+
+== tow-truck | 20 | Tow truck | drawn
+a #39424e
+b #2d6fb5
+c #cfe8fa
+d #ffd166
+e #fff6d6
+f #a9b2bb
+--
+AA..................
+AAAA................
+A..AAA..............
+A....AAA............
+A......AAA.BBBBBB...
+AA.......AABccccBB..
+AA........ABcccccBB.
+..........ABcccccBB.
+AAAAAAAAAAABBBBBBBBB
+AddAddAddAABBBBBBBBB
+AAAAAAAAAAABBBBBBBeB
+AAAAAAAAAAABBBBBBBBB
+AAAAAAAAAAAAAAAAAAAA
+..AAAA.......AAAA...
+.AAeeAA.....AAeeAA..
+.AAeeAA.....AAeeAA..
+..AAAA.......AAAA...
+FFFFFFFFFFFFFFFFFFFF
+FFF.FFFF.FFFF.FFFF.F
+FFFFFFFFFFFFFFFFFFFF
+
+== articulated-lorry | 20 | Semi truck | twemoji:1f69b
+a #77b255
+b #ffcc4d
+c #55acee
+d #99aab5
+e #292f33
+f #ccd6dd
+--
+....................
+.........AAAAAAAAAA.
+........AAAAAAAAAAAA
+........AAAAAAAAAAAA
+..BBBBB.AAAAAAAAAAAA
+.BBccBB.AAAAAAAAAAAA
+.BcccBB.AAAAAAAAAAAA
+BccccBB.AAAAAAAAAAAA
+BccccBB.AAAAAAAAAAAA
+BBBBBBB.AAAAAAAAAAAA
+BBBBBBB.AAAAAAAAAAAA
+BBBBBBBDAAAAAAAAAAAA
+DDDDDDDDDDDDDDDDDDDD
+DDEEEDDDDDEEDDDEEEDD
+DEEfEDDDDEffEDDEfEED
+.EfffE..DEffEEEfffE.
+.EEfE....EffE..EfEE.
+..EEE.....EE...EEE..
+....................
+....................
+
+== manual-wheelchair | 20 | Wheelchair | twemoji:1f9bd
+a #292f33
+b #dd2e44
+c #66757f
+--
+...............ABAA.
+..............AA....
+..............AB....
+..............AB....
+..............AB....
+..............AB....
+.........AAAAAAB....
+.............AAB....
+......AA...AACCAA...
+.....BBBAAACCABCCA..
+....B.B..ACBBCBC.CA.
+....B.B..CC..CBC..CA
+....B.B.AC.CCCC..CCA
+...B..BBACBBBCCCC.CA
+...B....ACCCCCCC..CA
+...BAAA.AC...CC.CCCA
+.CCACBCA.A..C.C..CC.
+...A.CCA.ACC.....CA.
+....AC.A..ACCCCCCA..
+....AAA.....AAAA....
+
+== busstop | 20 | Bus stop | twemoji:1f68f
+a #f5b82e
+b #be1931
+c #dd2e44
+d #6d6e71
+e #bcbec0
+f #808285
+g #f4900c
+h #8a96a3
+--
+.AA..BCCBB..........
+AAAA.BCCCB..........
+AAAA.BBBB...........
+.AA...BD............
+.......D.BBBBBBB....
+.......D.BBCCCCB....
+.......DDEffEffE....
+.......D.EEfEffE....
+.......D.EEgEfEE....
+.......D.EggEffE....
+.......DDEEEEEEE....
+.......D.EggEggE....
+.......D.EEEEEEE....
+.......D............
+.......D............
+.......D............
+......DD............
+....DDDDDD..........
+...DDDDDDDDD........
+HHHHHHHHHHHHHHHHHHHH
 
 == steam-locomotive | 20 | Steam locomotive | twemoji:1f682
 a #414042
@@ -64,3 +1642,693 @@ jjjjBlBBlGlBkkkkkBl.
 ..lllllll.llll.llll.
 mmmmmmmmmmmmmmmmmmmm
 
+== oncoming-bus | 20 | Oncoming bus | twemoji:1f68d
+a #ccd6dd
+b #292f33
+c #66757f
+d #99aab5
+e #88c9f9
+f #ffcc4d
+g #dd2e44
+h #ffffff
+i #ffac33
+--
+.......AAAAAA.......
+...AAAAABBBBAAAAA...
+..AAAAAABBBBAAAAAA..
+..AAAAAAAAAAAAAAAA..
+..ACCCCCCCCCCCCCCA..
+DDCCeeeeeeeeeeeeCCDD
+DDCeeeeeeeeeeeeeeCDD
+DDCeeeeeeeeeeeeeeCDD
+DDCeeeeeeeeeeeeeeCDD
+DDCCeeeeeeeeeeeeCCDD
+..fCCCCCCCCCCCCCCf..
+..ffffffffffffffff..
+..ffffffffffffffff..
+..ffffffffffffffff..
+..GHHHHiCCCCiHHHHG..
+..GiHHiiiiiiiiHHiG..
+..iiiiiiiiiiiiiiii..
+..CCCCCCCCCCCCCCCC..
+..CBBB........BBBC..
+...BBB........BBB...
+
+== oncoming-taxi | 20 | Oncoming taxi | twemoji:1f696
+a #ffe8b6
+b #ccd6dd
+c #99aab5
+d #ffcc4d
+e #55acee
+f #ffac33
+g #f4900c
+h #ffffff
+i #66757f
+j #292f33
+--
+.......AAAAAA.......
+......AAbccbAA......
+....DDDDDDDDDDDD....
+...DDeeeeeeeeeeDD...
+...DeeeeeeeeeeeeD...
+...DeeeeeeeeeeeeD...
+..DDeeeeeeeeeeeeD...
+DDDeeeeeeeeeeeeeeDDD
+DDDDDDDDDDDDDDDDDDDD
+.DDffDDDDDDDDDDffDD.
+.DDDffDDDDDDDDffDDD.
+.DDDDffffffffffDDDD.
+.DDDDDDDDDDDDDDDDDD.
+.GGhhDDiiiiiiDDhhGG.
+.GhhhhiiiiiiiihhhhG.
+.GGhhDDiiiiiiDDhhGG.
+.DDDDDDDDDDDDDDDDDD.
+.jDDDDDDDDDDDDDDDDj.
+.jjjj..........jjjj.
+.jjjj..........jjjj.
+
+== cement-mixer | 20 | Cement mixer | drawn
+a #4f9d69
+b #eaf3ea
+c #39424e
+d #f0801f
+e #bfe3f2
+f #a9b2bb
+--
+.....AAAAA..........
+...AAAbbAAA.........
+..AAbbbAAAbb........
+.AAbbAAAbbbAA.......
+.AbbAAAbbbAAAA......
+CAAAAbbbAAAAbA.DDDD.
+CAAbbbAAAAbbbA.DeeeD
+CAbbbAAAbbbAAA.DeeeD
+.AAAAAAbbbAAAA.DeeeD
+..AAAbbbAAAAAC.DDDDD
+...CAAAAAAACCC.DDDDD
+..CCCCAAAACCCC.DDDDD
+.CCCCCCCCCCCCCCDDDDb
+.CCCCCCCCCCCCCCDDDDD
+.CCCCCCCCCCCCCCCCCCC
+..CCCC.CCCC...CCCC..
+..CbbC.CbbC...CbbC..
+..CbbC.CbbC...CbbC..
+..CCCC.CCCC...CCCC..
+FFFFFFFFFFFFFFFFFFFF
+
+== trolleybus | 20 | Trolleybus | twemoji:1f68e
+a #6d6e71
+b #a7a9ac
+c #e6e7e8
+d #55acee
+e #5c913b
+f #f4abba
+g #77b255
+h #ffe8b6
+i #ea596e
+j #000000
+k #99aab5
+--
+.............AAAA...
+...........AAA......
+..........AA........
+.........AA.........
+......BBBBBBBB......
+.CCCCCCCCCCCCCCCCCC.
+CCCCCCCCCCCCCCCCCCCC
+dddCCddCCddCCdCCCdCC
+dddCdddCdddCdddCdddC
+dddCdddCdddCdddCdddC
+dddCCdDCCddCCddCdddC
+dddCCCCCCCCCCCCCCCCC
+EEEEEEEEEEEEEEEEEEEF
+GGGGGGGGGGGGGGGGGGGG
+hGEEEEGGGGGGGGEEEEGI
+GEEjjEEGGGGGGEEjjEEG
+GEjkkjEGGGGGGEjkkjEG
+.jjkkjE......Ejkkjj.
+..jkkj........jkkj..
+...jj..........jj...
+
+== ring-buoy | 20 | Life ring | twemoji:1f6df
+a #e1e1e1
+b #ff4018
+c #e2121c
+d #aeb3b2
+--
+.....AAAA.aAAAA.....
+....A..BBBBB...A....
+...A.BBBBBBBBBB.A...
+...AABBBBBBBBBBAA...
+.A.AAABBBBBBBBAAAA..
+..BBAAACC..CCAAABBA.
+A.BBBAD......DABBB..
+ABBBBC........CBBB.A
+ABBBBC........CBBBBA
+.BBBB..........BBBB.
+.BBBB..........BBBB.
+ABBBBC........CBBBBA
+ABBBBC........CBBB.A
+A.BBBAD......DABBB.A
+A.BBAAACC..CCAAABBA.
+.A.AAABBBBBBBBAAA...
+..A.ABBBBBBBBBBA.A..
+...A.BBBBBBBBBB..A..
+....A..BBBBB....A...
+.....AAAA..AAAA.....
+
+== monster-truck | 20 | Monster truck | drawn
+a #7a5bb5
+b #cfe8fa
+c #ffb03b
+d #fff6d6
+e #2f3640
+f #8fa0af
+g #b8c0c8
+h #a8835a
+--
+......AAAAAA........
+.....AAbbAbbA.......
+....AAbbbAbbAA......
+....AbbbbAbbbbA.....
+.AAAAAAAAAAAAAAAAAA.
+AcccAAccAAAAAAAAAAdd
+AcccccccccAAAAAAAAdd
+AAAcccAAcccAAAAAAAAA
+EEEEAAAAAAAAAAAEEEEE
+..EEEEEE....EEEEEE..
+.EEEEEEEEFFFEEEEEEEE
+EEEgggEEEFFEEEgggEEE
+EEgEEEgEEEEEEgEEEgEE
+EEgEEEgEE..EEgEEEgEE
+EEgEEEgEE..EEgEEEgEE
+EEEgggEEE..EEEgggEEE
+.EEEEEEE....EEEEEEE.
+..EEEEE......EEEEE..
+HHHHHHHHHHHHHHHHHHHH
+HH.HHHH.HHHH.HHHH.HH
+
+== mountain-cableway | 20 | Gondola lift | twemoji:1f6a0
+a #6d6e71
+b #a7a9ac
+c #808285
+d #58595b
+e #ffd983
+f #55acee
+g #88c9f9
+h #226699
+--
+AAA...BBBB..........
+..AAACCBBBBB........
+.....CCBBBBBBB......
+.........DBBCCC.....
+.........D..CCAAAAA.
+.........D........AA
+......DDDDDDD.......
+..EEEEEDDDDDDEEEEE..
+EEEEEEEEEEEEEEEEEEE.
+EEEEEEEEEEEEEEEEEEEE
+ffffEffffEfffffEffff
+ggggEggggEgggggEgggg
+ggggHggggHgggggHgggg
+ggggHggggHgggggHgggg
+ggggHggggHHggggHgggg
+HHHHHHHHHHHHHHHHHHHH
+HHHHHHHHHHHHHHHHHHHH
+HHHHHHHHHHHHHHHHHHH.
+.HHHHHHHHHHHHHHHHH..
+...HHHHHHHHHHHHHH...
+
+== rocket | 20 | Rocket | twemoji:1f680
+a #55acee
+b #000000
+c #a0041e
+d #ffac33
+e #ffcc4d
+--
+.................AAa
+..............AAAAAA
+............AAAAAAAA
+..........AAAbbbAAA.
+.........AAAAAAbbAA.
+........AAAAAAAAbAA.
+....CCCAAAAAAAAAbA..
+..CCCCAAAAAAAAAAAA..
+.CCCCAAAAACCAAAAA...
+.CCCCAAAACCCAAAAA...
+...CCAAACCCAAAAA....
+....AAACCCAAAAA.....
+....ACCCCAAAAA......
+..DeCCCCCAAAAC......
+.DeeCCCCAAAACC......
+.DeeCCCAACCCCC......
+DDDeeee..CCCC.......
+DDDDeeD...CCC.......
+DDDDDD....CC........
+DDDD......C.........
+
+== construction | 20 | Road barrier | twemoji:1f6a7
+a #292f33
+b #ffcc4d
+c #99aab5
+--
+.aaBBBaaaBBBaaaBBBa.
+aaBBBaaaBBBaaaBBBBaa
+aBBBaaaBBBBaaBBBBaaB
+BBBBaaBBBBaaBBBBaaaB
+BBBaaBBBBaaaBBBaaaBB
+BBaaaBBBaaaBBBaaaBBB
+BaaaBBBaaaBBBaaaBBBa
+aaaBBBaaaBBBaaaBBBaa
+aaBBBaaaBBBaaaBBBBaa
+.BBBaaaBBBBaaBBBBaa.
+..CCC..........CCC..
+..CCC..........CCC..
+..CCC..........CCC..
+..CCC..........CCC..
+..CCC..........CCC..
+..CCC..........CCC..
+..CCC..........CCC..
+..CCC..........CCC..
+..CCC..........CCC..
+....................
+
+== ship | 20 | Ocean liner | twemoji:1f6a2
+a #58595b
+b #292f33
+c #39424e
+d #d1d3d4
+e #a7a9ac
+f #e6e7e8
+g #bcbec0
+h #6d6e71
+i #99aab5
+j #66757f
+k #be1931
+l #a0041e
+m #55acee
+--
+.........AB.........
+C.A.C....DE.........
+.C.C.....DE.....C.C.
+..C..FFFFFFFFFF..C..
+.....GggggggggG.....
+...FFFffffffffFFF...
+...FHHHHHHHHHHHHF...
+...FFffffffffffFF...
+....FfddddddddfF....
+....FddggggggddF....
+....IidggggggdJJ....
+...IIiiiiiJJJJjJJ...
+...KKKKKKKLLLLLLL...
+...IIiiiiijjjjjJJ...
+....IiiiiijjjjjJ....
+....IiiiiijjjjjJ....
+....IiiiiiJJJJJM....
+MMMMMmmmmmmmmmmMMMMM
+MmmmmmmmmmmmmmmmmmmM
+MMMMMMMMMMMMMMMMMMMM
+
+== bike | 20 | Bicycle | twemoji:1f6b2
+a #292f33
+b #dd2e44
+c #ea596e
+d #66757f
+--
+....................
+....................
+....aAAA............
+.....BAAA...........
+......B......AA.....
+......B....AAAA.....
+......BB...BB.......
+......BBBBBBB.......
+..cccBBBB..BBBcccc..
+..AAABc.BB.B.BBAAAcc
+.AAABBAc.BBBcABAAAA.
+AA..BBAc..B.cABB..AA
+A...B.AA.DD.AA.B...A
+A..BB..A.DDBBBBBB..A
+A.....AA.DD.AA.....A
+AA....A......A....AA
+.AA..AA......AA..AA.
+..AAAA........AAAA..
+....................
+....................
+
+== pirate-ship | 20 | Pirate ship | drawn
+a #2f3640
+b #ffffff
+c #8a4a2a
+d #e8dcc0
+e #2f3640
+f #f0c15a
+g #3b88c3
+--
+.........AAAA.......
+.........AbbA.......
+.........AAAA.......
+.........C..........
+...DDDDDDDDDDDDD....
+...DDDDDDDDDDDDD....
+....DDDDeeDDDDD.....
+....DDDeeeeDDDD.....
+....DDDDeeDDDDD.....
+...DDDDDDDDDDDDD....
+.........C.........C
+C........C.......CC.
+CCC......C.....CCC..
+CCCCCCCCCCCCCCCCCC..
+CCfCCCfCCCfCCCfCCC..
+.CCCCCCCCCCCCCCCC...
+.CCCCCCCCCCCCCCC....
+..CCCCCCCCCCCCC.....
+GGGGGGGGGGGGGGGGGGGG
+GG.GGGG.GGGG.GGGG.GG
+
+== passenger-ship | 20 | Cruise ship | twemoji:1f6f3
+a #ccd6dd
+b #dd2e44
+c #226699
+d #ffac33
+e #55acee
+--
+......AA.......BB...
+.....AAAA.....AAAA..
+.....CccAA....AAAA..
+....Accccccccccccccc
+....AAAAAAAAAAAAAAAA
+....AAAAAAAAAAAAAAA.
+...Accccccccccccccc.
+.AAAAAAAAdddddAdddA.
+..AAAAAAAAAAAAAAAAA.
+...cccccccccccccccc.
+...cccccccccccccccc.
+EEEEEEEEEEEEEEEEEEEE
+EEEEEEEEEEEEEEEEEEEE
+EEEEEEEEEEEEEEEEEEEE
+EEEEEEEEEEEEEEEEEEEE
+EEEEEEEEEEEEEEEEEEEE
+EEEEEEEEEEEEEEEEEEEE
+EEEEEEEEEEEEEEEEEEEE
+EEEEEEEEEEEEEEEEEEEE
+....................
+
+== excavator | 20 | Excavator | drawn
+a #f5a623
+b #bfe3f2
+c #39424e
+d #8a5a10
+e #a8835a
+--
+......AAAA..........
+.....AAAAAA.........
+....AAA..AAA........
+...AAA....AAA.......
+...AA......AAAAAAAA.
+..AAA.......AbbbbAA.
+..AA........AbbbbAA.
+..AA........AbbbbAAA
+.CCC........AbbbbAaA
+CCcCC.......AAAAAaaA
+CcccCC....AAAaaaaaaA
+CCCCC.....AaaaDDDaaA
+.CC.C.....AaaaaaaaaA
+..........AaaaaaaaaA
+.........CCCCCCCCCCC
+........CCddCddCddCC
+........CddddddddddC
+........CCddCddCddCC
+.........CCCCCCCCCC.
+EEEEEEEEEEEEEEEEEEEE
+
+== space-shuttle | 20 | Space shuttle | drawn
+a #d9743a
+b #c5d0d9
+c #d64545
+d #ffffff
+e #39424e
+f #ffc533
+--
+.........AA.........
+........AAAA........
+....B..AAaaAA..B....
+...BBB.AaaaaA.BBB...
+...BbB.AaAAaA.BbB...
+...BCB.AAddAA.BCB...
+...BbB.AddddA.BbB...
+...BbB.AdEEdA.BbB...
+...BbB.AddddA.BbB...
+...BCB.AddddA.BCB...
+...BbB.AddddA.BbB...
+...BbBDDddddDDBbB...
+...BbdddEEEEdddbB...
+...BddddddddddddB...
+..EDddddddddddddDE..
+..EEEEDDEEEEDDEEEE..
+...FfF..FffF..FfF...
+...FfF..FffF..FfF...
+...FAF..FAAF..FAF...
+....F....FF....F....
+
+== racing-motorcycle | 20 | Motorcycle | twemoji:1f3cd
+a #ccd6dd
+b #66757f
+c #292f33
+d #77b255
+e #99aab5
+f #ffffff
+--
+....................
+....................
+....A...............
+...AA...............
+...A.BC.............
+..DDDB.DD...........
+..DDDBDDDD.....DDCDD
+...DDDDDDCCCCCDDDDD.
+.....DDDCCCCCDDDDD..
+..DDDADDDCCDDDD.....
+.CCDDADDDDDDDeeCCC..
+.CeeAADDDDDDDCeeeAAf
+Ce..AeC.DDBD.CeAAfBB
+Ce.AAeC.DBBBeeefBBeC
+Ce...eC.DDBDeCe...eC
+CC...eC......Ce...CC
+.CCeCC........CCeCC.
+..CCC..........CCC..
+....................
+....................
+
+== ambulance | 20 | Ambulance | twemoji:1f691
+a #dd2e44
+b #be1931
+c #ccd6dd
+d #55acee
+e #3b88c3
+f #e1e8ed
+g #292f33
+h #99aab5
+--
+......AABB..........
+......AABB..........
+....CCCccCCCCCCCCCC.
+...CDDDcccccccEEccC.
+...CDdDccccccEeeEcC.
+..CDddDccccccEeeEcCC
+..CDddDccccccEeeEccC
+.CCDDDDcccccccEEcccC
+CCcccccccccccccccccC
+CccccccccccccccccccC
+AAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAA
+CccccccccccccccccccC
+CccffffccccccffffccC
+CcffGGffccccffGGffcC
+CCFGhhGFCCCCFGhhGFCC
+..FGhhGF....FGhhGF..
+...GHHG......GHHG...
+....GG........GG....
+....................
+
+== roller-skate | 20 | Roller skate | twemoji:1f6fc
+a #88c9f9
+b #ea596e
+c #be1931
+d #226699
+e #662113
+f #99aab5
+g #f4900c
+--
+......AABB..........
+...AAAACcC..........
+.AAAaaaDbB..........
+.AAaaaaaBC..........
+..AaaaaCcC..........
+..AaaaaaBBB.........
+.AAaaaaaaCC.........
+.AaaaaaaaCBBC.......
+.AaaaaaaaaaCCB......
+AAaaaaaaaaaCBBCB....
+AaaaaaaaaaaaaaCAAA..
+EEEEaaaaaaaaaaaaaAA.
+EeeEEEEAaaaaaaaaaaA.
+EEEE...EEEEEEEEEEEE.
+FffFFFFFffffffffffF.
+FGGGFFFFFFFFGGGFFFFF
+GgEgG......GgEgG.GGG
+GEeEG......GEeEG.GG.
+GGEGG......GGEGG....
+.GGG........GGG.....
+
+== fire-engine | 20 | Fire engine | twemoji:1f692
+a #ccd6dd
+b #ffac33
+c #3b88c3
+d #dd2e44
+e #55acee
+f #f5f8fa
+g #292f33
+h #8899a6
+--
+....................
+.......AAAAAAAAAAAAA
+..BCC...AaaA.A.A.AA.
+..BDcD..AaaaAA.AAaA.
+.DDDDDDDaaaaaaAaaaaA
+DDeeDeeDDDDDDDDDDDD.
+DeeeDeeDdddddddddddD
+DeeeDeeDdddddddddddD
+DeeeDeDddddddddddddD
+DDDDDDDDDDDDDDDDDDDD
+DffffffffffffffffffD
+DffffffffffffffffffD
+DDDDDDDDDDDDDDDDDDDD
+DddGGdddddddddGGGddD
+DdGhhGdDDDDDDdGhGGDD
+.GGhhGD......GhhhG..
+..GhhG.......GGhGG..
+...GG.........GGG...
+....................
+....................
+
+== station | 20 | Station | twemoji:1f689
+a #414042
+b #6d6e71
+c #d1d3d4
+d #292f33
+e #58595b
+f #939598
+g #55acee
+h #808285
+i #ffd983
+j #5c913b
+k #a7a9ac
+--
+.......A............
+......BBBB..........
+...CCCCCCCCC........
+...CdddBBdddC...EEE.
+...CdddBBdddC...EFEE
+...CggggggggC...EFFE
+...CggggggggC...EEEE
+...CHggggggHC....F..
+...CHHHHHHHHC....F..
+...CiiHHHiiCj....F..
+...jjHHHHHjjj....B..
+...jjjjjjjjj.kkkkBBk
+....jjjjjjjj.ekkkBkk
+...kEEEEEEEk.EEkkBkk
+...kkkkkkkkkk.Ekkkkk
+..kkEHHHHHkEk..Ekkkk
+..kEkHHHHHHEkk.EEkkk
+.kkEkkkkkkkkEK..EEEE
+.kEEHHHHHHHHEkk..EEE
+kkkkkkkkkkkkkEk..EEE
+
+== train2 | 20 | Train | twemoji:1f686
+a #a7a9ac
+b #e6e7e8
+c #55acee
+d #226699
+e #ffac33
+f #58595b
+g #808285
+--
+......AAAAAAAA......
+....AbbbbbbbbbAA....
+...AAbbbbbbbbbbAA...
+...AbCCCCbCCCCbbA...
+..AAbbCCCbCCCCbbA...
+..AAbbbbCbbCbbbbA...
+..AAbbbbbbbbbbbbA...
+..DAbbbbbbbbbbbbA...
+..DDbbbbbbbbbbbbD...
+..ADAbbbbbbbbbbAD...
+...AAAbbbEEbbbAAA...
+...AAAAEEEEEEAAAA...
+....AAAAAAAAAAAA....
+....AAAAAAAAAAAA....
+....AfAAAAAAAAfA....
+...AAffffAAffffAA...
+..AAffGGffffGGffA...
+..AffAAAAAAAAAAfAA..
+.AAffGGGGGGGGGGffAA.
+AAffAAAAAAAAAAAAffAA
+
+== small-airplane | 20 | Small plane | twemoji:1f6e9
+a #be1931
+b #226699
+c #ea596e
+d #292f33
+e #ccd6dd
+f #66757f
+--
+.....aa.............
+.....AAA........bA..
+....CCAAA...D..EEbA.
+.....CCAAA..FFEEEEb.
+......CCAAA..FEEEE..
+.......CCAAAEEFEE...
+........CAAAAEEFF...
+........AAAAAAE.FD..
+.........AAAAAA.....
+........EEAAAAAA....
+.......EEEEAAAAAA...
+......EEEEE.ACCAAA..
+......EEEE....CCAAA.
+.AA..EEEE......CCAAA
+CCAAEEE.........CCAA
+.CAEAE...........C..
+..AAEA..............
+..AAAAA.............
+....CCA.............
+.....C..............
+
+== biplane | 20 | Biplane | drawn
+a #d64545
+b #39424e
+c #a8683a
+d #ffd166
+e #b9cbdb
+--
+AAAAAAAAAAAAAAAAAAAA
+AAaAAAaAAaaAAaAAAaAA
+..B...B..CC..B...B..
+..B...B..CC..B...B..
+..B...BAACCAAB...B..
+..B...AaaCCaaA...B..
+..B..AaabbbbaaA..B..
+..B..AabddddbaA..B..
+..B..AabddddbaA..B..
+..B..AaabbbbaaA..B..
+AAaAAaaaaaaaaaaAAaAA
+AAAAAAaaaaaaaaAAAAAA
+......AAACCAAA......
+.....B...CC...B.....
+....B....CC....B....
+...BbB...CC...BbB...
+...BBB........BBB...
+......EE....EE......
+.EE..EeeEEEEeeE..EE.
+EEEEEEEEEEEEEEEEEEEE
