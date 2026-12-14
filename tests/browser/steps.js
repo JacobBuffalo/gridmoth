@@ -68,7 +68,10 @@ for (const control of ['.pad', '.mark.fill', '.mark.cross']) {
 must(q('.bar h1').scrollWidth <= q('.bar h1').clientWidth, 'the title fits');
 const mini = q('.mini');
 must(rect('.mini').width >= 80, 'the small picture is big enough');
-must(rect('.mini').top >= rect('.board').bottom && rect('.mini').bottom <= rect('.mark.fill').top, 'the small picture has its own space');
+must(rect('.mini').left < 16 && rect('.mini').top < 16, 'the small picture is in the top left corner');
+must(rect('.mini').bottom <= rect('.board').top && rect('.mini').right <= rect('.heading').left, 'nothing overlaps the small picture');
+const middle = (rect('.pad').top + rect('.pad').bottom) / 2;
+if (innerHeight > 700) must(Math.abs(middle - (innerHeight + 124 + rect('.board').height) / 2) < 2, 'the D-pad is where the owner likes it');
 const pixels = mini.getContext('2d').getImageData(0, 0, 20, 20).data;
 const cells20 = [...document.querySelectorAll('.cells .c')];
 must(cells20.every((c, i) => (pixels[i * 4 + 3] > 0) === (c.classList.contains('f') && !c.classList.contains('gone'))), 'the small picture matches the board');

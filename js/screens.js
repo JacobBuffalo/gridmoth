@@ -234,19 +234,21 @@ function playScreen(p, again = false, game = null) {
     createMarkButton({ mark: FILL, label: 'Fill', name: 'Fill square', ...actions }),
   ];
   const controls = h('div', { class: `controls${store.settings.lefty ? ' lefty' : ''}` },
-    pad.element,
-    h('div', { class: 'side' }, board.mini, h('div', { class: 'marks' }, buttons.map((b) => b.element))));
+    pad.element, h('div', { class: 'marks' }, buttons.map((b) => b.element)));
   const stage = h('div', { class: 'stage' }, board.root);
   const openSettings = () => {
     // Leaving the screen ends this round, so note now whether to come back to it.
     const unfinished = over ? null : game;
     settingsScreen(() => playScreen(p, again, unfinished));
   };
+  // The small picture fills the top left corner, with two rows beside it.
   const bar = h('header', { class: 'bar playing' },
-    h('button', { 'aria-label': 'Levels', onclick: back }, icon('back')),
-    h('h1', null, categoryName(p.cat), h('small', null, `${sizeName(p.n)} level ${p.level}`)),
-    undoButton, redoButton,
-    h('button', { 'aria-label': 'Settings', onclick: openSettings }, icon('settings')));
+    board.mini,
+    h('div', { class: 'heading' },
+      h('button', { 'aria-label': 'Levels', onclick: back }, icon('back')),
+      h('h1', null, categoryName(p.cat), h('small', null, `${sizeName(p.n)} level ${p.level}`))),
+    h('div', { class: 'tools' }, undoButton, redoButton,
+      h('button', { 'aria-label': 'Settings', onclick: openSettings }, icon('settings'))));
   const screen = h('main', { class: 'screen play' }, bar, stage, status, controls);
 
   // Tapping the grid moves the cursor there. It never marks anything.
@@ -272,34 +274,31 @@ function playScreen(p, again = false, game = null) {
   };
   document.addEventListener('visibilitychange', onHide);
 
-  // Gives the board as much room as it can while keeping the controls usable.
   const layout = () => {
     const style = getComputedStyle(screen);
     const width = screen.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight);
     const height = screen.clientHeight - parseFloat(style.paddingTop) - parseFloat(style.paddingBottom);
     if (!width || !height) return;
-    const bars = 48 + 26; // title and message line
-    const room = height - bars - board.fit(width - 12, height - bars - 200);
-    const key = Math.floor(Math.max(38, Math.min(66, (room - 66) / 3, (width - 52) / 5.6)));
-    const button = Math.round(Math.max(56, key * 1.3));
 
-    // The D-pad's middle sits 25 below the middle of the space. X and Fill line
-    // up with it, then drop a little if that gives the small picture more room.
-    const frame = 14;
-    const place = (stagger) => {
-      const marks = button + stagger;
-      const top = room / 2 + 25 - marks / 2;
-      const drop = Math.max(0, Math.min(16, room - top - marks - 10));
-      return { stagger, bottom: room - top - marks - drop, mini: top + drop - frame - 10 };
-    };
-    let side = place(36);
-    if (side.mini < 88) side = place(18);
+    // The D-pad comes first. This sum gives the size and place that feel right
+    // in the hand, so changes elsewhere must not alter it.
+    let boardHeight = board.fit(width - 12, height - 274);
+    const room = height - 124 - boardHeight;
+    const key = Math.floor(Math.max(38, Math.min(66, (room - 16) / 3, (width - 52) / 5.6)));
+    const padTop = height - room / 2 - key * 1.5;
+
+    // The top bar gets whatever is left above the board, for the small picture.
+    const message = 24;
+    const spare = () => padTop - message - boardHeight;
+    if (spare() < 92) boardHeight = board.fit(width - 12, padTop - message - 92);
+    const top = Math.floor(Math.min(116, spare()));
     // Whole screen pixels per square keep the small picture sharp.
     const dpr = window.devicePixelRatio || 1;
-    const square = Math.floor((Math.min(128, side.mini) * dpr) / p.n) / dpr;
+    const frame = 10;
+    const square = Math.floor(((top - 8 - frame) * dpr) / p.n) / dpr;
     for (const [name, value] of Object.entries({
-      key, button, stagger: side.stagger, bottom: side.bottom, mini: square * p.n + frame,
-    })) controls.style.setProperty(`--${name}`, `${value}px`);
+      top, key, button: Math.round(Math.max(56, key * 1.3)), gap: spare() - top, mini: square * p.n + frame,
+    })) screen.style.setProperty(`--${name}`, `${value}px`);
   };
   const watcher = new ResizeObserver(layout);
 
