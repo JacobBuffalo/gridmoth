@@ -1,4 +1,520 @@
-# things
+# Clothes, tech and tools
+
+== receipt | 15 | Receipt | twemoji:1f9fe
+a #ccd6dd
+b #99aab5
+--
+.AAAA.A.A.AAAA.
+.AAAAAAAAAAAAA.
+.AAAAAbbbAAAAA.
+.AAAAAbbbAAAAA.
+.AAAAAbbbAAAAA.
+.AAAAAAAAAAAAA.
+.AAbbbbbAAbbAA.
+.AAAAAAAAAAAAA.
+.AAbbbbbAAbbAA.
+.AAAAAAAAAAAAA.
+.AAbbbbbbbbbAA.
+.AAAAAAAAAAAAA.
+.AAAAAAAAAbbAA.
+.AAAAAAAAAAAAA.
+.AAAA.A.A.AAAA.
+
+== safety-vest | 15 | Safety vest | twemoji:1f9ba
+a #eb7421
+b #fcfb65
+c #994308
+--
+...AbC...CbA...
+...AbCCCCCbA...
+...AbACCCAbA...
+...AbACCCAbA...
+..AAbAACAAbAA..
+..AAbAACAAbAA..
+AAAAbAACAAbAAAA
+AAAAbAACAAbAAAA
+AAAAbAACAAbAAAA
+bbbbbbbCbbbbbbb
+AAAAAAACAAAAAAA
+AAAAAAACAAAAAAA
+bbbbbbbCbbbbbbb
+AAAAAAACAAAAAAA
+AAAAAAA.AAAAAAA
+
+== floppy-disk | 15 | Floppy disk | twemoji:1f4be
+a #31373d
+b #e1e8ed
+c #55acee
+--
+AAAAAAAAAAAAA..
+AAAAbbbbbAAbAA.
+AAAAbbbbbAAbAAA
+AAAAbbbbbAAbAAA
+AAAAbbbbbAAbAAA
+AAAAbbbbbAAbAAA
+AAAAAAAAAAAAAAA
+AAccccccccccAAA
+AAbbbbbbbbbbAAA
+AAbbbbbbbbbbAAA
+AAbbbbbbbbbbAAA
+AAbbbbbbbbbbAAA
+AAbbbbbbbbbbAAA
+AAbbbbbbbbbbAAA
+AAAAAAAAAAAAAAA
+
+== newspaper | 15 | Newspaper | twemoji:1f4f0
+a #ccd6dd
+b #99aab5
+c #55acee
+--
+AAAAAAAAAAAA...
+AAbbbbbbbbbA...
+AbbbbbbbbbbA...
+AAbbbbbbbbbA...
+AAAAAAAAAAAA...
+AcccccAAAAAAbbb
+AcccccAbbbbAbbb
+AcccccAAAAAAbbb
+AAccccAbbbbAbbb
+AAAAAAAAAAAAbbb
+AAAAAAAAAAAAbbb
+AbbbbbbbbbbAbbb
+AAAAAAAAAAAAbbb
+AbbbbbbbbbbAbbb
+AAAAAAAAAAAAAbb
+
+== school-satchel | 15 | Backpack | twemoji:1f392
+a #c1694f
+b #662113
+c #be1931
+d #a0041e
+e #ffffff
+--
+.AAAAA...AAAAA.
+ABBAAA...AAABBA
+BB.CCCCCCCCC.BB
+BB.CCCCCCCCC.BB
+BBCCCCCCCCCC.BB
+BBCCdCCCCCdCCBB
+BBCCdCCCCCdCBBB
+.BCCdCCCCCdCBB.
+.BCCdCCCCCdCBB.
+.BCCdCCCCCdCBB.
+..CCdCCeCCdCB..
+..CCddeeeddCC..
+..CCCCCeCCCC...
+..CCCCCCCCCC...
+...CCCCCCCCC...
+
+== camera | 15 | Camera | twemoji:1f4f7
+a #66757f
+b #31373d
+c #f5f8fa
+d #ccd6dd
+e #ffffff
+f #3b88c3
+--
+...............
+..AAA..........
+BBBBBBBBBBBBBBB
+BBcccBBBddBBBeB
+BBBBBBddBBdBBBB
+BBBBBdBBBBBdBBB
+BBBBBdBfffBBdBB
+BBBBBBBffffBdBB
+BBBBBBBffffBdBB
+BBBBBdBfffBBdBB
+BBBBBdBBBBBdBBB
+BBBBBBddBBdBBBB
+BBBBBBBBddBBBBB
+BBBBBBBBBBBBBBB
+...............
+
+== toolbox | 15 | Toolbox | twemoji:1f9f0
+a #292f33
+b #dd2e44
+c #aab8c2
+d #be1931
+e #ccd6dd
+--
+...AAAAAAAAA...
+...A.......A...
+...A.......A...
+BBBBBBBBBBBBBBB
+BBBBBBBBBBBBBBB
+BBBcBBBBBBBcBBB
+dddAcdddddcAddd
+BBBABBBBBBBABBB
+BBBBBBBBBBBBBBB
+BBeeeeeeeeeeeBB
+BBdddddddddddBB
+BBBBBBBBBBBBBBB
+BBdddddddddddBB
+BBBBBBBBBBBBBBB
+BBBBBBBBBBBBBBB
+
+== battery | 15 | Battery | twemoji:1f50b
+a #5c913b
+b #ccd6dd
+c #77b255
+d #ffffff
+--
+..AAbbbbbbAA...
+.AbbbbbbbbbbA..
+.CCCCCCCCCCCC..
+.CCCCCCCCCCCC..
+.CCCCCddCCCCC..
+.CCCCddddCCCC..
+.CCCCCddCCCCC..
+.CCCCCCCCCCCC..
+.CCCCCCCCCCCC..
+.CCCCCCCCCCCC..
+.CCCCCCCCCCCC..
+.CCCCCCCCCCCC..
+.CCCCCCCCCCCC..
+.CCCCCddCCCCC..
+..CCCCCCCCCC...
+
+== shirt | 15 | T-shirt | twemoji:1f455
+a #3b88c3
+b #55acee
+--
+..AAA.....AAA..
+AAAAABBBBBAAAAA
+BAAAAAAAAAAAAAB
+BAAAAAAAAAAAAAB
+BAAAAAAAAAAAAAB
+.AAAAAAAAAAAAA.
+..AAAAAAAAAAA..
+..AAAAAAAAAAA..
+..AAAAAAAAAAA..
+..AAAAAAAAAAA..
+..AAAAAAAAAAA..
+..AAAAAAAAAAA..
+..AAAAAAAAAAA..
+..AAAAAAAAAAA..
+..AAAAAAAAAAA..
+
+== three-button-mouse | 15 | Computer mouse | twemoji:1f5b1
+a #99aab5
+b #292f33
+--
+......AA.......
+..AAAbAAbAAA...
+.AAAAbAAbAAAA..
+.AAAAbAAbAAAA..
+.AbbbbbbbbbbA..
+.bAAAAAAAAAAb..
+.AAAAAAAAAAAA..
+.AAAAAAAAAAAA..
+.AAAAAAAAAAAA..
+.AAAAAAAAAAAA..
+.AAAAAAAAAAAA..
+.AAAAAAAAAAAA..
+..AAAAAAAAAA...
+...AAAAAAAA....
+....AAAAAA.....
+
+== shorts | 15 | Shorts | twemoji:1fa73
+a #78b159
+b #5d9040
+--
+..AAAAAAAAAAA..
+..bbbbbbbbbbb..
+..AAAbAbAbAAA..
+..AAbAAbAbbAA..
+..AbAAAbAbAbA..
+.bAAAAAbAbAAAb.
+.AAAAAAbAbAAAA.
+.AAAAAAbAbAAAA.
+.AAAAAAbbAAAAA.
+.AAAAAAbAAAAAA.
+AAAAAAAbAAAAAAA
+AAAAAAA.AAAAAAA
+AAAAAAA.AAAAAAA
+.AAAAA...AAAAA.
+....AA...AA....
+
+== moneybag | 15 | Money bag | twemoji:1f4b0
+a #fdd888
+b #bf6952
+c #67757f
+--
+....AAAAAAA....
+....AAAAAAA....
+.....bbbbb.....
+.....AAAAA.....
+....AAAAAAA....
+...AAAAcAAAA...
+..AAAcccccAAA..
+..AAAcAAAAAAA..
+AAAAAAccAAAAAA.
+AAAAAAAAccAAAA.
+AAAAAAAAAcAAAAA
+.AAAAcccccAAAAA
+.AAAAAAcAAAAAAA
+.AAAAAAAAAAAAA.
+..AAAAAAAAAAA..
+
+== necktie | 15 | Necktie | twemoji:1f454
+a #4ca0d3
+b #226699
+c #dd2e44
+d #88c9f9
+e #a0041e
+--
+AAbbbbbbbbbbbAA
+AAAAAAAAAAAAAAA
+AAAAAAAcAAAAAAA
+DAAAAAcccAAAAAD
+DDAAADcccDAAADD
+DDDADDEEEDDADDD
+DDDDDDcccDDDDDD
+DDDDDcccccDDDDD
+DDDDDcccccDDDDD
+DDDDDcccccDDDDD
+DDDDcccccccDDDD
+DDDDcccccccDDDD
+DDDDDcccccDDDDD
+DDDDDDcccDDDDDD
+.DDDDDDcDDDDDD.
+
+== spiral-note-pad | 15 | Notepad | twemoji:1f5d2
+a #66757f
+b #ccd6dd
+c #55acee
+d #99aab5
+--
+.aaaaaaaaaaa...
+.a.aaBaaBaBBC..
+BaBBaBBaBaaBBC.
+BBBBBBBBBBBBBC.
+BBBBBBBBBBBBBC.
+BBBBBBBBBBBBBC.
+BBdddddddddBBC.
+BBBBBBBBBBBBBC.
+BBdddddddddBBC.
+BBBBBBBBBBBBBC.
+BBdddddddddBBC.
+BBBBBBBBBBBBBC.
+BBddddddBBBBBC.
+BBBBBBBBBBBBBC.
+.BBBBBBBBBBBC..
+
+== file-cabinet | 15 | File cabinet | twemoji:1f5c4
+a #292f33
+b #66757f
+c #e1e8ed
+--
+.AAAAAAAAAAAA..
+.AbbbbbbbbbbA..
+.AbbbAccAbbbA..
+.AbbbAAAAbbbA..
+.AbbbbbbbbbbA..
+.AbbccccccbbA..
+.AbbbbbbbbbbA..
+.AAAAAAAAAAAA..
+.AbbbbbbbbbbA..
+.AbbbAccAbbbA..
+.AbbbAccAbbbA..
+.AbbbbbbbbbbA..
+.AbbccccccbbA..
+.AbbbbbbbbbbA..
+.AAAAAAAAAAAA..
+
+== chains | 15 | Chains | twemoji:26d3
+a #edf1f4
+b #c6d5db
+c #e1e8ed
+--
+..AB....CB.B.B.
+CCABB...CBABCB.
+CBABCB...CABB..
+C...CB....AB...
+CBA.CB....ABB..
+CBABB....CABBB.
+.CABB...CBABCB.
+..AB....CB...B.
+.CABB...CBABCB.
+CBABB....CABBB.
+CBA.CB....ABB..
+C...CB....AB...
+CBABCB...CABB..
+CCABB...CBABCB.
+..AB....CB.B.B.
+
+== hourglass | 15 | Hourglass | twemoji:231b
+a #3b88c3
+b #ffe8b6
+c #ffac33
+--
+.AAAAAAAAAAAA..
+.AAAAAAAAAAAA..
+..BBBBBBBBBB...
+..BBBBBBBBBB...
+...BBBBBBBB....
+...BBccccBB....
+.....BccB......
+.....BcBB......
+.....BcBB......
+...BBBccBBB....
+...BccccccB....
+..BccccccccB...
+..BccccccccB...
+.AAAAAAAAAAAA..
+.AAAAAAAAAAAA..
+
+== notebook | 15 | Notebook | twemoji:1f4d3
+a #292f33
+b #ccd6dd
+c #e1e8ed
+d #66757f
+--
+.AAAAAAAAAAAAA.
+AAbbbbbbbbbbbbA
+AAcccccccccccbA
+AAAbDDbDDbbAAbA
+AAAbDDbDDbbDAbA
+AAADbbDbbDDbAbA
+AAADbbDbbDDbAbA
+AAAbDDbDDbbDAbA
+AAADbbDbbDDbAbA
+AAADbbDbbDDbAbA
+AAAbDDbDDbbDAbA
+AAAbDDbDDbbDAbA
+AAADbbDbbDDbAb.
+AAAbDDbDDbbDAb.
+.AAbDDbDDbbDA..
+
+== clipboard | 15 | Clipboard | twemoji:1f4cb
+a #ccd6dd
+b #292f33
+c #c1694f
+d #ffffff
+e #99aab5
+--
+......ABA......
+....AAaBaAA....
+.CCAaaaaaaaACC.
+.CCaaaaaaaaaCC.
+.CdddddddddddC.
+.CddEEEEdddddC.
+.CdddddddddddC.
+.CddEEEEEEEddC.
+.CdddddddddddC.
+.CddEEEEEEEddC.
+.CddEEEEEEEddC.
+.CdddddddddddC.
+.CdddddEEEEddC.
+.CCdddddddddCC.
+.CCCCCCCCCCCCC.
+
+== mailbox | 15 | Mailbox | twemoji:1f4eb
+a #dd2e44
+b #99aab5
+c #292f33
+d #c1694f
+--
+.........aaa...
+.BBBBcBBaaaaB..
+.BBBBBcBaaaaBB.
+BBBBBBcBaaBBBBB
+BBBBBBccaaBBBBB
+BBBBBBccaaBBBBB
+BBBBBBccBaBBBBB
+BBBBBBccBBBBBBB
+BBBBBBccBBBBBBB
+BBBBBBccBBBBBBB
+......DDD......
+......DDD......
+......DDD......
+......DDD......
+......DDD......
+
+== jeans | 15 | Jeans | twemoji:1f456
+a #3b88c3
+b #226699
+--
+...AbAAAAbA....
+...bbbbbbbb....
+...AAAbAAAA....
+...AAAbAAAA....
+..AAAAbbAAAA...
+..AAAAAAAAAA...
+..AAAAAAAAAA...
+..AAAA..AAAA...
+.AAAAA..AAAAA..
+.AAAAA..AAAAA..
+.AAAA....AAAA..
+.AAAA....AAAA..
+AAAAA....AAAAA.
+AAAA......AAAA.
+..AA......AA...
+
+== gear | 15 | Gear | twemoji:2699
+a #66757f
+--
+......AAA......
+......AAA......
+..AA.AAAAA.AA..
+..AAAAAAAAAAA..
+...AAA...AAA...
+..AAA.....AAA..
+AAAA.......AAAA
+AAAA.......AAAA
+AAAA.......AAAA
+..AAA.....AAA..
+...AAA...AAA...
+..AAAAAAAAAAA..
+..AA.AAAAA.AA..
+......AAA......
+......AAA......
+
+== package | 15 | Package | twemoji:1f4e6
+a #d99e82
+b #e1e8ed
+c #ccd6dd
+d #662113
+e #c1694f
+f #99aab5
+--
+......AA.......
+....bAAAAA.....
+...cbbAAAAA....
+.AAcccbbAAAAA..
+AAAAAccbbAAAAA.
+DAAAAAcccbbAAE.
+DDAAAAAcccbbEE.
+DDDDAAAAAcfcEE.
+DDDDDAAAAffcEE.
+DDDDDDAAEEfEEE.
+DDDDDDAEEEEEEE.
+..DDDDAEEEEE...
+...DDDAEEEE....
+.....DAEE......
+......AA.......
+
+== credit-card | 15 | Credit card | twemoji:1f4b3
+a #ffac33
+b #292f33
+c #f4f7f9
+d #8899a6
+--
+...............
+.AAAAAAAAAAAAAA
+AAaaaaaaaaaaaaA
+BBBBBBBBBBBBBBB
+BbbbbbbbbbbbbbB
+BBBBBBBBBBBBBBB
+AaAAAAAAAAAAAaA
+AAcccccccccccAA
+AAcDDcDDcDDDcAA
+AaDcDDcDDccDcAA
+AaaAaaAaaAAaAaA
+AAaaaaaaaaaaaAA
+.AAAAAAAAAAAAA.
+...............
+...............
 
 == alarm-clock | 15 | Alarm clock | twemoji:23f0
 a #ffcc4d
@@ -23,6 +539,1103 @@ AAcBBdddddBBBAA
 ...BBdddddBBB..
 ...BBBBBBBBB...
 ...FF.BBBB.F...
+
+== cd | 15 | Compact disc | twemoji:1f4bf
+a #8899a6
+b #f5f8fa
+c #ccd6dd
+--
+.....AAAAA.....
+...AAbbAAAAA...
+..AbbbbAAAAAA..
+.ACCbbbAAAAAAA.
+.ACCCbbAAAAAAA.
+ACCCCCbAAAAAAAA
+ACCCCCA.AAAAAAA
+AAAAAA...AAAAAA
+AAAAAAA.ACCCCCA
+AAAAAAAAbCCCCCA
+.AAAAAAAbbCCCA.
+.AAAAAAAbbbCCA.
+..AAAAAAbbbbA..
+...AAAAAbbAA...
+.....AAAAA.....
+
+== dress | 15 | Dress | twemoji:1f457
+a #55acee
+b #bbddf5
+c #3b88c3
+--
+....A.....A....
+....AAA.AAA....
+.....AAAAA.....
+.....AAAAA.....
+.....bbbbb.....
+.....AbbbA.....
+....AcAAAcA....
+...AcAAcAAcA...
+..AAcAAcAAcAA..
+.AAAAAAcAAAAAA.
+AAAAAAAAAAAAAAA
+.AAAAAAAAAAAAA.
+..AAAAAAAAAAA..
+...AAAAAAAAA...
+.....AAAAA.....
+
+== books | 15 | Stack of books | twemoji:1f4da
+a #226699
+b #55acee
+c #99aab5
+d #ccd6dd
+e #f4900c
+f #ffac33
+g #553788
+h #9266cc
+--
+AABBBBBBBBBBB..
+AbbcccccccccC..
+AbddddddddddD..
+AabdddddddddD..
+.ABBBBBBBBBBB..
+.EeeeffffffffFF
+.EeeefccccccccC
+.EeeeFddddddddD
+.EeeefFFFFFFFFF
+.GGHHHHHHHHHHHH
+.GghccccccccccC
+GgghddddddddddD
+GgghddddddddddD
+.GghdddddddddD.
+.GGHHHHHHHHHHH.
+
+== straight-ruler | 15 | Ruler | twemoji:1f4cf
+a #ffcc4d
+b #292f33
+--
+..aAA..........
+.AAAbA.........
+AAAbAAb........
+AAAAAAAA.......
+AAAAAAAbA......
+.AAAAAbAAb.....
+..AAAAAAAAA....
+...AAAAAAAbA...
+....AAAAAbAAb..
+.....AAAAAAAAA.
+......AAAAAAAbA
+.......AAAAAbAA
+........AAAAAAA
+.........AAAAA.
+..........AAA..
+
+== socks | 15 | Socks | twemoji:1f9e6
+a #55acee
+b #1c6399
+c #ffcc4d
+--
+....AAAA.......
+....AaaA.......
+....BbbB..AAAA.
+....BBBB..BBBB.
+....CccC..CccC.
+....BBBB..BBBB.
+....BbbB..CccC.
+....BbbB..BBBB.
+...BBbaA..BbbB.
+..BBbbBA..BbbB.
+.ABbbBB..BBbAA.
+.AaaBB.BBBbBB..
+.AAAB..AbbBB...
+.......AaBB....
+.......AAA.....
+
+== kimono | 15 | Kimono | twemoji:1f458
+a #3b88c3
+b #ffffff
+c #99aab5
+d #226699
+e #88c9f9
+--
+...AABBCBBAA...
+..AAaAbbbAaAA..
+..AaaAbbbAaaA..
+..AaaaAAAaaaA..
+.AAaaaaaaaaaAA.
+.AaadDAAAAdaaA.
+.AaaDEEEEEDaaA.
+.AaaDbbbbbDaaA.
+.AaaDEEEEEDaaA.
+AAaadAAAAAdaaAA
+AAAAAaaaaaAAAAA
+....AaaaaaA....
+....AaaaaaA....
+....AaaaaaA....
+....AAAAAAA....
+
+== telescope | 15 | Telescope | twemoji:1f52d
+a #292f33
+b #da2f47
+c #bb1a34
+d #9aaab4
+e #9d0522
+--
+.AA............
+.AAAB..........
+AAABBB.........
+.AABBBBB.......
+...BBBBBBc.....
+.....BBBBcb....
+......BBcBBBB..
+......DD.BBBBEE
+......DD...BEEE
+.....AAAA....E.
+....AAAAAA.....
+...DD.DD.DD....
+...DD.DD.DD....
+...DD.DD..DD...
+..DD..DD..DD...
+
+== coat | 15 | Puffer jacket | twemoji:1f9e5
+a #55acee
+b #226699
+c #3b88c3
+--
+.....ABBBA.....
+.....AaBaA.....
+...AAAaaaAAA...
+..AAaaaaaaaAA..
+..AaaaaaaaaaA..
+..AaaaaaaaaaA..
+.AAaCaaaaaCaAA.
+.AaaaaaaaaaaaA.
+.AaaaaaaaaaaaA.
+.AaaaaaaaaaaaA.
+.AAAAaaaaaAAAA.
+AAA.AaaaaaA.AAA
+AaA.AaaaaaA.AaA
+AAA.AaaaaaA.AAA
+AA..AAAAAAA..AA
+
+== ring | 15 | Ring | twemoji:1f48d
+a #8ccaf7
+b #5dadec
+c #9aaab4
+--
+...AAAABBBB....
+..AAAAABBBBB...
+..BBBBBAAAAA...
+....BBBAAA.....
+....CCCCCC.....
+...CCCCCCC.....
+...CCCCCCCc....
+..CC......CC...
+.CC........CC..
+.CC........CC..
+.CC........CC..
+.CC........CC..
+..CC......CC...
+...CCCCCCCC....
+....CCCCCC.....
+
+== hammer-and-wrench | 15 | Hammer and wrench | twemoji:1f6e0
+a #66757f
+b #8899a6
+c #f4900c
+--
+.....AAAA.BB...
+....AAA..BBB...
+...AAA...BB....
+..AAAA...BBb..B
+AAAAAcc.BBBBBBB
+AAAAAcccBBBBBB.
+.AA..cccBBB....
+..A..BcccB.....
+.....BBccc.....
+....BBBbccc....
+...BBBB..ccc...
+..BBBB....ccc..
+.BBBB......ccc.
+.B.B........ccc
+.BB..........cc
+
+== athletic-shoe | 15 | Sneaker | twemoji:1f45f
+a #be1931
+b #dd2e44
+c #a0041e
+d #ccd6dd
+e #8899a6
+--
+....A..........
+...BAC.........
+..BBBC.........
+.BBBBAACCC.....
+dddBBBAAAAd....
+EdddBBAAAAA....
+.ddddAAAAAdA...
+..edddAAAAAd...
+...EdDdAAAAAd..
+....EdddAAAAA..
+.....EddAAAABB.
+.......ddAAAAB.
+........EdAAABB
+.........EddAAA
+...........Edd.
+
+== printer | 15 | Printer | twemoji:1f5a8
+a #e1e8ed
+b #67757f
+c #4289c1
+d #5dadec
+e #f5f8fa
+f #292f33
+g #9aaab4
+--
+...AAAAAAAAA...
+..BaaaaaaaaaB..
+..BaaaaaaaaaB..
+..BaaaaaaaaaB..
+..BCaaaaaaaCB..
+.DCcCCCCCCCccD.
+DdcccccccccccDD
+DdddddddddddDeD
+DdddddddddddDeD
+DddFFFFFFFFFdDD
+DdFFFFFFFFFFFdD
+.DFaaGgggGaaFD.
+..BaaGgggGaaB..
+..BaGGGGGGGaB..
+...AAAAAAAAA...
+
+== high-heel | 15 | High heel | twemoji:1f460
+a #dd2e44
+b #292f33
+--
+.AA............
+AAAA...........
+AaaAA..........
+AaaaAA.........
+AaaaaA.........
+AaaaaAA........
+BBBBaaA........
+BBBBBaAA.......
+BB..BBaA.......
+.B...BaAA......
+.B...BBaAA.....
+.B....BaaAAAAA.
+.B....BAaaaaaAA
+.B.....BAaaaaAA
+.B......BBBBBB.
+
+== mag | 15 | Magnifying glass | twemoji:1f50d
+a #8899a6
+b #bbddf5
+c #9aaab4
+d #66757f
+--
+...AAaAA.......
+..AAAAAAA......
+.AAbbbbbAA.....
+AAbbbbbbbAA....
+AAbbbbbbbAA....
+AAbbbbbbbbA....
+AAbbbbbbbbA....
+AAbbbbbbbAA....
+.AAbbbbbAAA....
+.AAAAbbAAACD...
+...AAAAAACDDD..
+.........DDDDD.
+..........DDDDD
+...........DDDD
+............DD.
+
+== coin | 15 | Coin | twemoji:1fa99
+a #ffcc4d
+b #ffac33
+c #ffd983
+d #f4900c
+e #ffe8b6
+--
+.....AAAAA.....
+...AAAbbbAAA...
+..AAbbbbbbbAA..
+.AAbbbCCCbbbAA.
+.AbbCCbbbCCbbA.
+AAbbAAAAAAAbbAA
+AbbbCbCbCbCbbbA
+AbbbCbCbCbCbbbA
+AbbbCACACACbbbA
+AAbCCCCCCCCCbAA
+.AbbbbbbbbbbbA.
+.DAbbbbbbbbbAD.
+..DAEbbbbbEAD..
+...DAAAAAAAD...
+.....DDDDD.....
+
+== ballet-shoes | 15 | Ballet shoes | twemoji:1fa70
+a #f4abba
+b #ea596e
+--
+........AAA....
+.......AAaBB...
+...AAA.AAAbBA..
+..ABaAA.AabbB..
+.ABbaAA.AaabBA.
+.BbbaA..AaabaA.
+ABbbaA..AabaaA.
+AabaaA..AaabbA.
+AaabaA..AaabaA.
+AbbaaA..AaaaAA.
+AabaaA..AaaaA..
+AAaaaA..AaaAA..
+.AaaaA..AAAA...
+.AAaaA.........
+..AAAA.........
+
+== satellite-antenna | 15 | Satellite dish | twemoji:1f4e1
+a #ffac33
+b #66757f
+c #ccd6dd
+d #99aab5
+--
+.........AAA...
+..BB........AA.
+.BBBBBB..AAA.AA
+CBbbbbBB....A.A
+CBbbbbbBCCC.A.A
+CcBbbbbBccB....
+CcBbbBBcBBB....
+CCcBBccBbbBB...
+.CCcBCBbbbbBB..
+..CccBBbbbbbB..
+.DDccccBBbbbB..
+.DddcccccBBBB..
+DDddddcCCCC....
+BBddddBB.......
+.BBBBBB........
+
+== ballot-box-with-ballot | 15 | Ballot box | twemoji:1f5f3
+a #ffd983
+b #c1694f
+c #8ccaf7
+d #292f33
+e #5dadec
+f #4289c1
+--
+....AAAAAAA....
+....ABaBBBA....
+....AaaaAaA....
+..CAaBaBBBaCC..
+.CccaaaaaaaccC.
+.CccaaaBBBaccC.
+.CcDaaaaaaaDcC.
+CccccccccccDccC
+CccccceeecccccC
+CcccceeeeeccccC
+EeeeeFFFFFeeeeE
+EeeeeFFeFFeeeeE
+EeeeeFFFFFeeeeE
+EeeeeeeeeeeeeeE
+EEEEEEEEEEEEEEE
+
+== dollar | 20 | Cash | twemoji:1f4b5
+a #a7d28b
+b #ffe8b6
+c #5c913b
+d #77b255
+e #ffac33
+--
+AAAAAAAAbbbbAAAAAAAA
+ACCCCCCCbbbbCCCCCCCA
+AAAAAAAAbbbbAAAAAAAA
+AAAACAAAbbbbAdAAAAAA
+AAACCCAAbbbbddddAAAA
+AAACACAAbbbbdddddAAA
+AAACAAAAbbbbdddddAAA
+AAAACCAAbbbbdddddAAA
+AAAAACAAbbbbdddddAAA
+AAAAACAAbbbbdddddAAA
+AAACCCAAbbbbddddAAAA
+AAAACAAAbbbbAddAAAAA
+AAAAAAAAbbbbAAAAAAAA
+ACAAAAAAbbbbAAAAAACA
+AAAAAAAAbbbbAAAAAAAA
+CCCCCCCCEEEECCCCCCCC
+CCCCCCCCEEEECCCCCCCC
+CCCCCCCCEEEECCCCCCCC
+CCCCCCCCEEEECCCCCCCC
+....................
+
+== abacus | 20 | Abacus | twemoji:1f9ee
+a #d5ab88
+b #3b94d9
+c #ccd6dd
+d #be1931
+e #5c913b
+f #ffac33
+g #bf6952
+--
+.AA..............AA.
+.AAAAAAAAAAAAAAAAAA.
+.A................A.
+.A.BBBBBBBB....BB.A.
+.AcBBBBBBBBccccBBcA.
+.A.BBBBBBBB....BB.A.
+.A................A.
+.A.DDDDDDDD....DD.A.
+.AcDDDDDDDDccccDDcA.
+.A.DDD.DDDD.....D.A.
+.A................A.
+.AcEEEEEEEEE...EEcA.
+.AcEEEEEEEEccccEEcA.
+.A...E.E..E.......A.
+.A................A.
+.AcFFFFFFFFF...FFcA.
+.AcFFFFFFFFccccFFcA.
+.A................A.
+GGGGGGGGGGGGGGGGGGGG
+GGGGGGGGGGGGGGGGGGGG
+
+== computer | 20 | Laptop | twemoji:1f4bb
+a #ccd6dd
+b #5dadec
+c #aebbc1
+d #9aaab4
+--
+..AAAAAAAAAAAAAAAA..
+..AbbbbbbbbbbbbbbA..
+..AbbbbbbbbbbbbbbA..
+..AbbbbbbbbbbbbbbA..
+..AbbbbbbbbbbbbbbA..
+..AbbbbbbbbbbbbbbA..
+..AbbbbbbbbbbbbbbA..
+..AbbbbbbbbbbbbbbA..
+..AbbbbbbbbbbbbbbA..
+..AbbbbbbbbbbbbbbA..
+..AbbbbbbbbbbbbbbA..
+..AbbbbbbbbbbbbbbA..
+..AAAAAAAAAAAAAAAA..
+..AAAAAAAAAAAAAAAA..
+.AccccccccccccccccA.
+.AcccccADDDDAcccccA.
+AAAAAAAADDDDDAAAAAAA
+AAAAAAAAAAAAAAAAAAAA
+DDDDDDDDDDDDDDDDDDDD
+....................
+
+== crown | 20 | Crown | twemoji:1f451
+a #ffcc4d
+b #f4900c
+c #5c913b
+d #dd2e44
+e #981ceb
+f #ffac33
+--
+......AA....AA......
+......AA.BB.AA......
+......A..BB..A......
+A..B..AA.BB.AA..B..A
+AA.B.AAA.BB.AAA.B.AA
+.A.BBAAAABBAAAABB.A.
+.AABBAAAABBAAAABBAA.
+.AAAAAAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAAAAAA.
+.AAAAAAAAccAAAAAAAA.
+.DAAeeAAccccAAeeAAD.
+.DDAeeeAccccAeeeADD.
+.DAAeeAAccccAAeeAAD.
+..AAAAAAAccAAAAAAA..
+..AAAAAAAAAAAAAAAA..
+.FAAAAAAAAAAAAAAAAF.
+.FFFFFFFFFFFFFFFFFF.
+..AAAAAAAAAAAAAAAA..
+.FFFFFFFFFFFFFFFFFF.
+
+== lab-coat | 20 | Lab coat | twemoji:1f97c
+a #f5f8fa
+b #ccd6dd
+c #e1e8ed
+d #9aaab4
+--
+........aBBa........
+......CaDDDDaC......
+....CCCaDDDDaCCC....
+...CCCCaDDDDaCCCC...
+..CCCCCaDDDDaCCCCC..
+..CCCCCaDDDDaCCCCC..
+..CCCCCCDDDDCCCCCC..
+.CCCCCCCDDDDaaaCCCC.
+.CCCCCCCDDDDaaaCCCC.
+.CCCCCCCDDDDCCCCCCC.
+CCCCCCCCDDDDCCCCCCCC
+CCCCCCCCDDDDCCCCCCCC
+CCC.CCCCDDDDCCCC.CCC
+CCC.CaaCDDDDCaaC.CCC
+....CaaCDDDDCaaC....
+....CaaCDDDDCaaC....
+...CCCCCDDDDCCCCC...
+...CCCCCDDDDCCCCC...
+...CCCCCD..DCCCCC...
+.....CCC....CCC.....
+
+== email | 20 | Envelope | twemoji:2709
+a #e1e8ed
+b #99aab5
+c #ccd6dd
+--
+....................
+.AAAAAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAAAAAAA
+bAAAAAAAAAAAAAAAAAAb
+bbAAAAAAAAAAAAAAAAbb
+CbbAAAAAAAAAAAAAAbbC
+CCbbAAAAAAAAAAAAbbCC
+CCCbbAAAAAAAAAAbbCCC
+CCCCbAAAAAAAAAAbCCCC
+CCCCbbAAAAAAAAbbCCCC
+CCCCCbbAAAAAAbbCCCCC
+CCCCCbbbAAAAbbbCCCCC
+CCCCbCCbbAAbbCCbCCCC
+CCCbbCCCbbbbCCCbbCCC
+CCbbCCCCCbbCCCCCbbCC
+CbbCCCCCCCCCCCCCCbbC
+bbCCCCCCCCCCCCCCCCbb
+.CCCCCCCCCCCCCCCCCC.
+....................
+....................
+
+== chart-with-upwards-trend | 20 | Rising chart | twemoji:1f4c8
+a #e1e8ed
+b #ccd6dd
+c #dd2e44
+--
+.AAAAAAAAAAAAAAAAAA.
+AAbbbAbbbAAbbbAbbCAA
+AbbbbAbbbAAbbbAbCCCA
+AbbbbAbbbAAbbbAbCCbA
+AbbbAAbbbAAbbbACCCbA
+AAAAAAAAAAAAAAACCAAA
+AbbbbAbbbAAbbbCCCbbA
+AbbbbAbbbAAbbbCCbbbA
+AbbbbAbbbAAbbCCCbbbA
+AAAAACCCAAAACCCAAAAA
+AAAAACCCCAAACCCAAAAA
+AbbbCCCCCCAbCCAbbbbA
+AbbbCCbCCCCCCCAbbbbA
+AbbCCCbbCCCCCbAbbbbA
+AAACCAAAACCCCAAAAAAA
+AbCCCAbbbACCbbAAbbbA
+AbCCbAbbbAAbbbAbbbbA
+ACCCbAbbbAAbbbAbbbbA
+AACbbAbbbAAbbbAbbbAA
+.AAAAAAAAAAAAAAAAAA.
+
+== mantelpiece-clock | 20 | Mantel clock | twemoji:1f570
+a #662113
+b #ffac33
+c #f5f8fa
+d #c1694f
+e #a0041e
+--
+....................
+........AAAA........
+......AAAAAAAA......
+.....AAAbbbbAAA.....
+....AAACCCCCCAAA....
+....AAbCCddCCbAA....
+....AbCCCddCCCbA....
+...AAbCCCddCCCbAA...
+...AAbCCddCCCCbAA...
+...AAbCCCCCCCCbAA...
+...AAbCCCCCCCCbAA...
+...AAACCCCCCCCAAA...
+...AAAbCCCCCCbAAA...
+..AAAAAbCCCCbAAAAA..
+.EEEEEEEEEEEEEEEEEE.
+.AAAAAAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAAAAAA.
+.AAAAA........AAAAA.
+EEEEEE........EEEEEE
+....................
+
+== bar-chart | 20 | Bar chart | twemoji:1f4ca
+a #e1e8ed
+b #ccd6dd
+c #3b94d9
+d #5c913b
+e #dd2e44
+--
+.AAAAAAAAAAAAAAAAAA.
+AAbbbAbbbAAbbbAbbbAA
+AbbbbAbbbAAbbbAbbbbA
+AbbbbAbbbAAbbbAbbbbA
+AbbbAAbbbAAbbCCCbbbA
+AAAAAAAAAAAAACCCAAAA
+AbbbbAbbbAAbbCCCbbbA
+AbbbbAbbbAAbbCCCbbbA
+AbbbDDDbbAAbbCCCbbbA
+AAADDDDAAAAAACCCCAAA
+AAADDDDAAAAAACCCCAAA
+AbbbDDDbbAAbbCCCbbbA
+AbbbDDDbEEEEbCCCbbbA
+AbbbDDDbEEEEbCCCbbbA
+AAAADDDAEEEEACCCAAAA
+AbbDDDDbEEEEbCCCCbbA
+AbbbDDDbEEEEbCCCbbbA
+AbbbDDDbEEEEbCCCbbbA
+AAbbDDDbEEEEbCCCbbAA
+.AAAAAAAAAAAAAAAAAA.
+
+== compression | 20 | Clamp | twemoji:1f5dc
+a #da2f47
+b #e75a70
+c #67757f
+d #9aaab4
+--
+.AAAAAAAAAAAAAA.....
+AAAAAAAAAAAAAAA.....
+AAAAAAAAAAAAAAAA....
+AbbbA....AAAAAA.....
+AbbbA...............
+AbbbA...............
+AbbbA...............
+AbbbA...............
+AbbbA....CCCCCC.....
+AbbbA.....CddC......
+AbbbA......ddd......
+AbbbA....AAAAAA.....
+AAAAAAAAAAAAAAAA....
+AAAAAAAAAAAAAAAA....
+.AAAAAAAAAAAAAAA....
+.........AAAAAA.....
+...........ddd......
+.....CCC..dddd..CCCC
+....CCCCCCCdddCCCCCC
+.....CCC...dd....CC.
+
+== x-ray | 20 | X-ray | twemoji:1fa7b
+a #88c9f9
+b #1c6399
+c #50a5e6
+d #ffffff
+--
+AAAAAAAAAAAAAAAAAAAA
+ABBBBBBBBBBBBBBBBBBA
+ABBBBBBBBBBBccBBBBBA
+ABBBBcBBBBBccBBBBBBA
+ABBBBdcBBBcdBBBBBBBA
+ABBBcccBBcdcBBBccBBA
+ABBBccBBBdcBBcdcBBBA
+ABBcccBBcdBBcdcBBBBA
+ABBcdcccdcBddBBBccBA
+ABBcdccdccccBBcdccBA
+ABBcdccccdccddccBBBA
+ABBcdcdcdcdcccBBcBBA
+ABBcddcdcdcccccccBBA
+ABcccddddcdcdccBBBBA
+ABccddddddccBBBBBBBA
+AcdcdddcccBBBBBBBBBA
+AcddcccccBBBBBBBBBBA
+AdddcdcBBBBBBBBBBBBA
+AddcdcBBBBBBBBBBBBBA
+AAAAAAAAAAAAAAAAAAAA
+
+== book | 20 | Open book | twemoji:1f4d6
+a #e1e8ed
+b #ccd6dd
+c #99aab5
+d #226699
+e #292f33
+--
+....................
+......AAA..BBB......
+..cAAAAAAABBBBBBBc..
+.cAAAAAAAABBBBBBBBc.
+DcAAAAAAAABBBBBBBBcD
+DcAAAAAAAABBBBBBBBcD
+DcAAAAAAAABBBBBBBBcD
+DcAAAAAAAABBBBBBBBcD
+DcAAAAAAAABBBBBBBBcD
+DcAAAAAAAABBBBBBBBcD
+DcAAAAAAAABBBBBBBBcD
+DcAAAAAAAABBBBBBBBcD
+DcAAAAAAAABBBBBBBBcD
+DcAAAAAAAABBBBBBBBcD
+DccAAccccccccccBBccD
+DccccccccccccccccccD
+.DDDDDDDDEEDDDDDDDD.
+.........DD.........
+....................
+....................
+
+== phone | 20 | Telephone | twemoji:260e
+a #be1931
+b #dd2e44
+c #ffffff
+--
+....................
+.....aaaaaaaaaa.....
+..aaaaaaaaaaaaaaaa..
+.aaaaaBBaaaaBBaaaaa.
+aaaaaaBBaaaaBBaaaaaa
+aaaaaaBBBBBBBBaaaaaa
+aaaaBBBBBBBBBBBBaaaa
+aaaaBBBcBBBBcBBBaaaa
+.aaBBBBBBBBBBBBBBaa.
+..BBBBccBccBccBBBB..
+..BBBBcBBBBBBcBBBB..
+.BBBBccBBccBBccBBBB.
+.BBBccccccccccccBBB.
+BBBBBBBBBBBBBBBBBBBB
+BBBBBBBBBBBBBBBBBBBB
+BBBBBBBBBBBBBBBBBBBB
+BBBBBBBBBBBBBBBBBBBB
+BBBBBBBBBBBBBBBBBBBB
+.BBBBBBBBBBBBBBBBBB.
+....................
+
+== memo | 20 | Memo | twemoji:1f4dd
+a #ccd6dd
+b #ea596e
+c #99aab5
+d #ffcc4d
+e #66757f
+f #d99e82
+g #292f33
+--
+.AAAAAAAAAAAAAAABB..
+AAAAAAAAAAAAAAAABBB.
+AAAAAAAAAAAAAAAcABBB
+AAAAAAAAAAAAAAcAcABB
+AAccccccccccddAcAcA.
+AAAAAAAAAAAddddAcA..
+AAccccccccdddddddE..
+AAAAAAAAAdddddddE...
+AAAcccccdddddddEE...
+AAAAAAcdddddddEEE...
+AAAAAAfddddddEEEA...
+AAAccfffddddEEEAA...
+AAAAAffffddEEEAAA...
+AAcccfffffEEcccAA...
+AAAAGGfEEEEAAAAAA...
+AAccEEEEEAAAAAAAA...
+AAAAAAAAAAAAAAAAA...
+AAAAAAAAAAAAAAAAA...
+AAAAAAAAAAAAAAAAA...
+.AAAAAAAAAAAAAAAA...
+
+== treasure-chest | 20 | Treasure chest | twemoji:1fa8e
+a #b6b6b6
+b #c77e61
+c #636363
+d #4f4f4f
+e #9f5c3a
+f #664333
+g #d89636
+h #f6c24b
+i #d33b2f
+j #558956
+k #c88433
+l #9e9e9e
+m #5386dc
+n #f8c34a
+--
+....AABB............
+...AABBBBAAB........
+..AABBBBABBBBB......
+..AABBBABBBBBBAAC...
+..DAAAAABBBBBAEEEEE.
+....CCAAAABBAEEEEEEC
+......CCffAACEEEEEEE
+.......GGGfffCCEEEEE
+....HGGGGGGiGfCCEEEE
+..HHHHHHGGGGGGGGCCEC
+AAHHjjHHHHkGGGGGGCC.
+lllAHHHHHHHmmmkGGAC.
+lBBlllAHHHHHHHACCC..
+lBBBBllllAAACCCCEE..
+lBBBBlBBlllCCEEEEC..
+.lBBBlBBBBlCEEEEEC..
+...lllBBBBlCEEEEnnn.
+.nn..lllBBlCEECCkknn
+.k......lllCC..nnnk.
+..........lC....k...
+
+== ledger | 20 | Ledger | twemoji:1f4d2
+a #f4900c
+b #ccd6dd
+c #e1e8ed
+d #66757f
+e #ffac33
+f #662113
+g #ffcc4d
+--
+....AAAAAAAAAAAAAAA.
+...AAbbbbbbbbbbbbbAA
+..AAcccccccccccccbbA
+DDAAAcEEEEEEEEEEccbA
+D.AfAAgggggggggEEEbA
+DDDDAgggggggggggEEbA
+.DDAAggggggggggggEbA
+.DAAAggggggggggggEbA
+DDAAAggggggggggggEbA
+D.ADfggggggggggggEbA
+.DDDAggggggggggggEbA
+..AAAggggggggggggEbA
+DDAAAggggggggggggEbA
+D.AfAggggggggggggEbA
+DDDDAggggggggggggEbA
+..DAAggggggggggggEbA
+.DAAAggggggggggggEb.
+D.AAAggggggggggggEb.
+D.ADAgggggggggggEE..
+.DDDAgggggggggggE...
+
+== scales | 20 | Balance scale | twemoji:2696
+a #ffac33
+b #66757f
+--
+.........AA.........
+.........AA.........
+.........AA.........
+......AAAAAAAA......
+...AAAAAAAAAAAAAA...
+...AAA...AA...AAA...
+...bbb...AA...bbb...
+...b.b...AA...b.b...
+..bb.b...AA...b.bb..
+..b..bb..AA..bb..b..
+..b...b..AA..b...b..
+.bb...b..AA..b...bb.
+.AAAAAAA.AA.AAAAAAA.
+AAAAAAAAAAAAAAAAAAAA
+AAAAAAAA.AA.AAAAAAAA
+..AAAAA..AA..AAAAA..
+.........AA.........
+.......AAAAAA.......
+......AAAAAAAA......
+......AAAAAAAA......
+
+== shopping-bags | 20 | Shopping bags | twemoji:1f6cd
+a #f4900c
+b #ffcc4d
+c #dd2e44
+d #744eaa
+--
+....AAAA............
+..AA...AA...........
+..A......A..........
+.AA......AA.BBBBB...
+.AA......ABB....BB..
+CCCCCCCCCCBC.....B..
+CCCCCCCCCBBC.....BB.
+CCCCCCCCCBDC...D.DB.
+CCCCCCCCDDDDDDDDDDDD
+CCCCCCCCDDDDDDDDDDDD
+CCCCCCCCDDDDDDDDDDDD
+CCCCCCCCDDDDDDDDDDDD
+CCCCCCCCDDDDDDDDDDDD
+CCCCCCCCDDDDDDDDDDDD
+CCCCCCCCDDDDDDDDDDDD
+CCCCCCCCDDDDDDDDDDDD
+CCCCCCCCDDDDDDDDDDDD
+........DDDDDDDDDDDD
+........DDDDDDDDDDDD
+........DDDDDDDDDDDD
+
+== scroll | 20 | Scroll | twemoji:1f4dc
+a #ffe8b6
+b #ffd983
+c #c1694f
+d #e39f3d
+--
+....AAABBBBBBBBBBBB.
+...AAcAABBBBBBBBBBBB
+...AAccABBBBBBBBBBBB
+...AAAABBBBBBBBBBBBB
+...AAddddddddddddd..
+...AAddddddddddddd..
+...ABBBBBBBBBBBBBB..
+...ABBBBBBBBBBBBBB..
+...ABBcccccccccccB..
+...ABBBBBBBBBBBBBB..
+...ABBcccccccccccB..
+...ABBBBBBBBBBBBBB..
+...ABBccccccccccBB..
+...ABBBBBBBBBBBBBB..
+...ABBccccccccccBB..
+...ABBccccccccccBB..
+AAAABBBBBBBBBBBBBB..
+AccABBBBBBBBBBBBBB..
+AccABBBBBBBBBBBBBB..
+.AAABBBBBBBBBBBBB...
+
+== hiking-boot | 20 | Hiking boot | twemoji:1f97e
+a #662113
+b #c1694f
+c #be1931
+d #292f33
+--
+....................
+....................
+....aaaaB...........
+.aaaaaaaB...........
+.aBBBBBaB...........
+.BBBBBBBBc..........
+.BBBBBBccc..........
+.BBBBBBDBBc.........
+.BBBBBBDccBc........
+.BBBBBBBDBccc.......
+.BBBBBBBBDcBccc.....
+aaBBBBBBBDBccccBBB..
+aaaaBBBBBBBDBDBBBBB.
+aaaaaBBBBBBBBBBBBaaa
+aaaaaaBBBBBBBBaaaaaa
+DDDDDDDDDDDDDDDDDDDD
+DDDDDDDDDDDDDDDDDDDD
+D.DDDD....DDDDDDDD..
+....................
+....................
+
+== tophat | 20 | Top hat | twemoji:1f3a9
+a #31373d
+b #66757f
+c #744eaa
+--
+....AAAAAAAAAAAA....
+..AAAAAAAAAAAAAAAA..
+..AbbbbbbbbbbbbbAA..
+..AAAAAbbbbbbAAAAA..
+..AAAAAAAAAAAAAAAA..
+..AAAAAAAAAAAAAAAA..
+...AAAAAAAAAAAAAA...
+...AAAAAAAAAAAAAA...
+...AAAAAAAAAAAAAA...
+...AAAAAAAAAAAAAA...
+...AAAAAAAAAAAAAA...
+...AAAAAAAAAAAAAA...
+...cccAAAAAAAAAcc...
+...cccccccccccccc...
+...cccccccccccccc...
+..AccccccccccccccA..
+AAAAccccccccccccAAAA
+AAAAAAccccccccAAAAAA
+.AAAAAAAAAAAAAAAAAA.
+....AAAAAAAAAAAA....
+
+== postbox | 20 | Post box | twemoji:1f4ee
+a #dd2e44
+b #a0041e
+c #292f33
+d #ccd6dd
+e #66757f
+f #e1e8ed
+--
+..AAAAAAAAAAAAAAA...
+.AAAAAAAAAAAAAAAAA..
+.AABBBBBBBBBBBBBAA..
+.ABBBBBBBBBBBBBBBA..
+.AcccdddddEfffcccA..
+.AcccdddDEffffcccA..
+.AAccdddEfffffccAA..
+.AAAAddeEfffffAAAA..
+.AAAAdddEfffffAAAA..
+.AAAAddddEfFffAAAA..
+.AAAAdddddEfffAAAA..
+.AAAAddddddEffAAAA..
+.AAAAdddddddEAAAAA..
+.AAAAAAAAAAAAAAAAA..
+.AAAAAAAAAAAAAAAAA..
+..AAAAAAAAAAAAAAA...
+.......EEEEEE.......
+.......EEEEEE.......
+.......EEEEEE.......
+.......EEEEEE.......
+
+== timer-clock | 20 | Kitchen timer | twemoji:23f2
+a #aab8c2
+b #66757f
+c #ffffff
+d #292f33
+e #dd2e44
+--
+.......AAAAAA.......
+.....AABBBBBBAA.....
+...AABBBccccBBBAA...
+..AABBcccDDcccBBAA..
+.AABcDccccccccDBBAA.
+.ABBcDccccccccDcBBA.
+AABccccccccccccccBAA
+ABBccEEccccccccccBBA
+ABccccEEEcccccccccBA
+ABcDDcccEEEccccDDcBA
+ABccccccccccccccccBA
+ABBccccccccccccccBBA
+AABccccccccccccccBAA
+AABBcDccccccccDcBBAA
+AAABBccccccccccBBAAA
+AAAABBcccDDcccBBAAAA
+AAAAABBBccccBBBAAAAA
+AAAAAAAABBBBAAAAAAAA
+AAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAA
+
+== movie-camera | 20 | Movie camera | twemoji:1f3a5
+a #31373d
+b #66757f
+c #ccd6dd
+d #8899a6
+--
+........AAA.........
+......AAAbAA........
+......AbbbbbA.......
+.....AAbbCbbAAAAAA..
+.....AbbCCCbAAAbbAA.
+.....AAbCCbbAAbbbbA.
+......AbbbbbAAbCCbA.
+......AAbbbAAAbCCbA.
+.......AAAAAAAbbbbA.
+A.....AAAAAAAAAbbAA.
+AAA..AAAAAAAAAAAAA..
+AAAAAAAAAddddddAA...
+AAAAAAAAAddAAAdAAAAA
+AAAAAAAAAddAAAdAAAAA
+AAAAAAAAAddAAAdAAAAA
+AAAAAAddAddAAAdAA.AA
+AAA..AddAddAAAdAA...
+AA...AddAAdddddAA...
+A....AAAAAAAAAAAA...
+......AAAAAAAAAA....
+
+== calendar | 20 | Calendar | twemoji:1f4c6
+a #99aab5
+b #292f33
+c #dd2e44
+d #f5f8fa
+e #f4abba
+f #e1e8ed
+g #66757f
+--
+.....A........A.....
+.....A........A.....
+.BBBBABBBBBBBBABBBB.
+BBccAAccccccccAAccBB
+BccccccccccccccccccB
+BccDDDcDDccccccccccB
+BccDDDcDDccccccccEcB
+BcDDcDDDDDccccEEcEcB
+BccccccccccccccccccB
+BffffffffffffffffffB
+BffffGGGfGGGGGGffffB
+BfffffGGfffffGGffffB
+BfffffGGffffGGfffffB
+BfffffGGffffGGfffffB
+BfffffGGfffGGffffffB
+BfffffGGfffGGffffffB
+BfffffGGffGGfffffffB
+BfffffGGffGGfffffffB
+BBffffffffffffffffBB
+.BBBBBBBBBBBBBBBBBB.
 
 == crossed-swords | 20 | Crossed swords | twemoji:2694
 a #ccd6dd
@@ -54,3 +1667,467 @@ GGCE............ECGG
 GGGC............CGGG
 GGG..............GGG
 
+== military-helmet | 20 | Army helmet | twemoji:1fa96
+a #717735
+b #a3a364
+c #677032
+d #383a18
+e #c1694f
+f #464f25
+g #662113
+--
+......AAAAAAAA......
+.....AAAAAAAAAA.....
+...AAAAAAAAAAAAAA...
+...AAAAAAAAAAAAAA...
+..AAAAAAAAAAAAAAAA..
+..AAAAAAAAAAAAAAAA..
+.AAAAAAAAAAAAAAAAAA.
+.AAAAbbbbbbbbbbAAAA.
+.AbbbbbbbbbbbbbbbbA.
+AbCCCCCDDDDDDCCCCCbA
+CCCDDDDDDDDDDDDDDCCC
+CCEDFFFFFFFFFFFFDECC
+CCEFFFFFFFFFFFFFFECC
+.CEFFFFFFFFFFFFFFEC.
+..E..............E..
+..EE............EE..
+...E............E...
+....EE........EE....
+.....EEGGGGGGEE.....
+.......GGGGG........
+
+== handbag | 20 | Handbag | twemoji:1f45c
+a #ffd983
+b #ffac33
+c #9266cc
+--
+........aaaa........
+......AaBBBBaa......
+.....aaBB..BBaa.....
+.....aB......Ba.....
+....aB........Ba....
+..CCaCCCCCCCCCCaC...
+.CCCaCCCCCCCCCCaCC..
+.CCCaCCCCCCCCCCaCCC.
+.CCCaCCCCCCCCCCaCCC.
+.CCCaCCCCCCCCCCaCCC.
+.CCCaCCCCCCCCCCaCCC.
+.CCCCCCCCCCCCCCCCCC.
+.CCCCCCCCCCCCCCCCCC.
+CCCCCCCCCCCCCCCCCCC.
+CCCCCCCCCCCCCCCCCCCC
+CCCCCCCCCCCCCCCCCCCC
+CCCCCCCCCCCCCCCCCCCC
+CCCCCCCCCCCCCCCCCCCC
+CCCCCCCCCCCCCCCCCCCC
+.CCCCCCCCCCCCCCCCCC.
+
+== helmet-with-white-cross | 20 | Rescue helmet | twemoji:26d1
+a #dd2e44
+b #a0041e
+c #ffffff
+d #ea596e
+e #d99e82
+f #c1694f
+--
+.......AAAAAA.......
+.....AbAAAAAAbA.....
+...AAAbAAAAAAbAAA...
+...AAAbAAAAAAbAAA...
+..AAAbbAAAAAAbbAAA..
+.AAAAbbAAccAAbbAAAA.
+.AAAAbAAccccAAbAAAA.
+.AAAAbAAccccAAbAAAA.
+DbAAAbAAAccAAAbAAAbD
+DbbbbbAAAAAAAAbbbbbD
+.DDDbbAAAAAAAAbbDDD.
+..DDDDDDDDDDDDDDDD..
+..E..DDDDDDDDDD..E..
+..E..............E..
+..EE............EE..
+...E............E...
+...EE..........EE...
+....EEE.FFFF.EEE....
+......EFFFFFFE......
+........FFFF........
+
+== boomerang | 20 | Boomerang | twemoji:1fa83
+a #ccd6dd
+b #c1694f
+c #ffcc4d
+d #662113
+--
+...........AAAAAAA..
+........AAAA......A.
+......AAA...........
+.....AAA............
+.BBCCCBBBBBBBBBBB...
+BBBCCCBBBBBBBBBBBB..
+dddddddBBBBBBBBBBB..
+.AAA.....ddddBBBBBB.
+.AA..........dBBBBB.
+AAA...........dBBBB.
+AA.......AA....BBBB.
+AA.....AAAAA...dBBBB
+AAA..AAAAAAAA...BBBB
+AAAAAAAAAAA.....BBBB
+.AAAAAAAA.......dCCC
+...AAA...........CCC
+.................CCC
+.................dBB
+.................dBB
+..................dd
+
+== adhesive-bandage | 20 | Bandage | twemoji:1fa79
+a #d99e82
+b #c1694f
+c #eabaa7
+d #f7ded5
+--
+.............AAAA...
+............AAAAAAA.
+...........AAAbAAAA.
+..........AAbAAAAAAA
+.........CCAAAAAAAAA
+........CdCCAAbAAbAA
+.......CdCCCCAAAAAAA
+......CdCCCCCCAAbAA.
+.....CdCCCCCCCCAAA..
+....CdCCCCCCCCCCA...
+...ACCCCCCCCCCCC....
+..AAACCCCCCCCCC.....
+.AAbAACCCCCCCC......
+AAAAAAACCCCCC.......
+AAbAAbAACCCC........
+AAAAAAAAACC.........
+AAAAAAAbAA..........
+.AAAAbAAA...........
+.AAAAAAA............
+...AAAA.............
+
+== scissors | 20 | Scissors | twemoji:2702
+a #dd2e44
+b #99aab5
+c #ccd6dd
+--
+..AAAA........AAAA..
+.AA.AAA......AAA.AA.
+AA....A......A....AA
+AA....AA....AA....AA
+AA....AA....AA....AA
+.AA...AAA..AAA...AA.
+.AAAAAAABBCCAAAAAAA.
+...AA.ABBBCCCA.AA...
+.......BBCCCC.......
+........BBBC........
+........CBBB........
+.......CCCCBB.......
+.......CCCBBB.......
+......CCC..BBB......
+......CC....BB......
+.....CCC....BBB.....
+....CCC......BBB....
+....CC........BB....
+...CCC........BBB...
+....C..........B....
+
+== watch | 20 | Wristwatch | twemoji:231a
+a #31373d
+b #ccd6dd
+c #f5f8fa
+d #66757f
+e #99aab5
+--
+.....AAAAAAA........
+....AAAAAAAAA.......
+....AAAAAAAAA.......
+....AAABBBBAA.......
+....BBBBBBBBBB......
+...BBBBBBBBBBBB.....
+..BBBBccDDccBBBB....
+..BBBcccDDcccBBB....
+.BBBccccDDccccBBB...
+.BBBccccDDccccBBBE..
+.BBBcccccDDcccBBBE..
+.BBBccccccDDDcBBB...
+..BBBccccccccBBB....
+..BBBBccccccBBBB....
+...BBBBBBBBBBBB.....
+....BBBBBBBBBB......
+....AAABBBAAA.......
+....AAAAAAAAA.......
+....AAAAAAAAA.......
+.....AAAAAAA........
+
+== microscope | 20 | Microscope | twemoji:1f52c
+a #aab8c2
+b #66757f
+c #e1e8ed
+d #8899a6
+e #67757f
+--
+................AA..
+...............AAAA.
+............AAbbAAAA
+...........AAAAbbAAA
+..........AAAAAAbb..
+.........AAAAAAAA...
+........cAAAAAAAAA..
+......AcccAAAAAAA...
+......AAAccAAAAAD...
+.E....bbAAccAAADD...
+EEE...bbbAAcc..DDD..
+.EEE...bbbAA...DDD..
+..EEEE.........DDD..
+...EEEE........DD...
+....EEEE...DD.DDD...
+.....EEEEDDDDDDD....
+EEEEE.EEEDDDDDDD....
+.DDD....DDDDDDDD....
+DDDDDDDDDDDDDDDDDDD.
+DDDDDDDDDDDDDDDDDDD.
+
+== gem | 20 | Gemstone | twemoji:1f48e
+a #bdddf4
+b #8ccaf7
+c #5dadec
+d #4289c1
+--
+...AAAABBBBBBccc....
+...AAAABBBBBBcccc...
+..AAAABBBBBBBBcccc..
+.AAAAABBBBBBBBccccc.
+.AAAAABBBBBBBBccccc.
+AAAAAABBBBBBBBcccccc
+.BBBBBccccccccDDDDD.
+.BBBBBccccccccDDDDD.
+..BBBBcccccccDDDDD..
+...BBBBccccccDDDD...
+....BBBccccccDDD....
+....BBBccccccDDD....
+.....BBBccccDDD.....
+......BBccccDD......
+.......BccccD.......
+.......BBccDD.......
+........BccD........
+.........cc.........
+....................
+....................
+
+== money-with-wings | 20 | Money with wings | twemoji:1f4b8
+a #e1e8ed
+b #ccd6dd
+c #a7d28b
+d #ffe8b6
+e #77b255
+f #5c913b
+g #ffac33
+--
+..AAa...............
+.AAAAA..............
+.BBAAAA...CCCC......
+...AAAAA.CCCCCC.....
+...BAAAACCCCCCCC....
+....BAAAdCEEEECCC...
+.....BAAddEEEEECC...
+.....dBddddEEEECCC..
+....CddddddEEEECCCC.
+..CCCCddddddEEECCCCC
+.CCCCCCddddddECCCCCF
+CCCCFFCCddddddCCCF..
+FCCCFCCCCdddAAAA....
+.FCCFFFFCddAAAAAA...
+..CCCCCCCCddBBAAAA..
+...CCCFFCCCddAAAAA..
+....CCCCCCCCGBAAAAA.
+....FCCCCCC...BBAAA.
+.....FCCCF......AA..
+......FF........BB..
+
+== mortar-board | 20 | Graduation cap | twemoji:1f393
+a #394146
+b #31373d
+c #fcab40
+d #fdd888
+--
+.........AA.........
+.......AAAAAA.......
+......AAAAAAAA......
+.....AAAAAAAAAA.....
+...AAAAAAAAAAAAAA...
+..AAAAAAAbbAAAAAAA..
+.AAAAAAAbbbbAAAAAAA.
+AAAAAAAAbbbbAAAAAAAA
+.AAAAAAcAbbAAAAAAAA.
+..AAAccAAAAAAAAAAA..
+...AccAAAAAAAAAAA...
+....cAAAAAAAAAAb....
+...ccbAAAAAAAAbb....
+...DcDbAAAAAAbbb....
+..DDDDbbbAAbbbbb....
+...DDbbbbbbbbbb.....
+...cc.bbbbbbbb......
+...cc..bbbbbb.......
+...cc....bb.........
+...cc...............
+
+== film-projector | 20 | Film projector | twemoji:1f4fd
+a #31373d
+b #8899a6
+--
+.............AAAA...
+...........AAA.AAA..
+...AA......A...A.AA.
+.AAAAAA...AAAAAA..A.
+AA...AAA..A..AAAA.A.
+AAAAA..A..A...AAAAA.
+A..AA..A..AA..A..AA.
+AA.AAAAAAAAAAAA.AA..
+.AAAAaaaaaaaaAAAA...
+.AAAbAaaaaaaAbAA....
+..AAbbAaaaaAbbbA...A
+..AAbAaaaaaaAbAA.AAA
+..AaAaaaaaaaaAaAAAaA
+..AaaAAAAAAAAaaaaaaA
+..AaAbbbbbbbbAaAAAAA
+..AaAbbbbbbbbbAA..AA
+..AAAbbbbbbbbbAA....
+...AAbbbbbbbbbAA....
+....ABbbbbbbBBA.....
+.....BBBBBBBB.......
+
+== card-index | 20 | Card index | twemoji:1f4c7
+a #ccd6dd
+b #55acee
+c #66757f
+d #292f33
+e #99aab5
+--
+....AAAAAAAAAAAA....
+...AABBBBBaaaaaAA...
+...ABbbbbBaCCCCaA...
+...ABbbbbBaaaaaaA...
+...ABbbbbBaCCCCCA...
+...ABbbbbBaaaaaaA...
+...ABbbbbBaCCCCCA...
+.DDAaBBbBBaaaaaaADD.
+DDDaaaaeaaaaeaaaaDDD
+DddDDDeeDDDDeeDDDddD
+DddDDDeeDDDDeeDDDddD
+DDDaaaaeaaaaeaaaaDDD
+.DDaaaaaaaaaaaaaaDD.
+..DaaaaaaaaaaaaaaD..
+..DaaaaaaaaaaaaaaD..
+..DaaaaaaaaaaaaaaD..
+..DaaaaaaaaaaaaaaD..
+..DaaaaaaaaaaaaaaD..
+..DDaaaaaaaaaaaaDD..
+...DDDDDDDDDDDDDD...
+
+== shield | 20 | Shield | twemoji:1f6e1
+a #ccd6dd
+b #55acee
+c #226699
+--
+.....AAAAAAAAAA.....
+.AAAAABBBBccccAAAAA.
+AABBBBBBBBccccccccA.
+AABBBBBBBBccccccccAA
+ABBBBBBBBBccccccccAA
+ABBBBBBBBBcccccccccA
+ABBBBBBBBBcccccccccA
+ABBBBBBBBBcccccccccA
+ABBBBBBBBBcccccccccA
+ABBBBBBBBBccccccccAA
+AABBBBBBBBccccccccAA
+.ABBBBBBBBccccccccA.
+.ABBBBBBBBccccccccA.
+.AABBBBBBBcccccccAA.
+..ABBBBBBBccccccAA..
+...ABBBBBBccccccA...
+....ABBBBBcccccA....
+.....AABBBcccAA.....
+......AAABcAAA......
+........AAAA........
+
+== stopwatch | 20 | Stopwatch | twemoji:23f1
+a #8899a6
+b #292f33
+c #66757f
+d #f5f8fa
+e #dd2e44
+--
+......AAAAAAA.......
+.....AAAAAAAAA......
+........bbb.........
+........bbb.....a...
+.....CCCCCCCCC.AAA..
+...CCCCCdddCCCCCAAA.
+..CCCddddbddddCCC...
+.CCCdddddddddddCCC..
+.CCddbdddddddbddCC..
+CCddddddddddddddCCC.
+CCdddddddddddddddCC.
+CCdbddddbEEbbbbbdCC.
+CCdddDddEEdddddddCC.
+CCddddEEEddddddddCC.
+.CCddEEdddddddddCC..
+.CCddEdddddddbddCC..
+..CCdddddbdddddCC...
+...CCCdddbdddCCC....
+....CCCCCCCCCCC.....
+......CCCCCCC.......
+
+== magnet | 20 | Magnet | twemoji:1f9f2
+a #ffac33
+b #ccd6dd
+c #be1931
+--
+...........AA.......
+...........AA.......
+.......BB..AA.......
+......BBBB..........
+....CcCBBBB.........
+...CCCCCBB..........
+..CCCCCCC...........
+.CCCCCCC.........aA.
+.CCCCCC...........AA
+CCCCCC........BB....
+CCCCC........BBBB...
+CCCCC........BBBBB..
+CCCCC.......CCCBBB..
+CCCCC......CCCCCB...
+CCCCCC....CCCCCC....
+.CCCCCCCCCCCCCC.....
+.CCCCCCCCCCCCC......
+..CCCCCCCCCCC.......
+...CCCCCCCCC........
+.....CCCCCC.........
+
+== test-tube | 20 | Test tube | twemoji:1f9ea
+a #8899a6
+b #ccd6dd
+c #17bf63
+d #68e090
+--
+..............AA....
+.............AaBB...
+............AAAABB..
+...........AABBAABB.
+..........AABBBBAABA
+.........AABBBBBBAAA
+........AACCCCCBBAA.
+.......AAddddCCCAA..
+......AAddCddddAA...
+.....AAdddDdddAA....
+....AAddCdCddAA.....
+...AAddDCdddAA......
+..AAdCdddddAA.......
+.AAddddCddAA........
+AAdddddCdAA.........
+AAdCCdddAA..........
+AAddCddAA...........
+AAddddAA............
+.AAAAAA.............
+..AAAA..............
