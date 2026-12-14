@@ -88,6 +88,9 @@ test('each ladder climbs from easy to hard with no gaps', () => {
   }
 });
 
-const full = categories.length * 2 * PER_SIZE;
-print(`        ${puzzles.length} of ${full} puzzles made so far`);
+test('all 602 puzzles are there', () => {
+  equal(puzzles.length, categories.length * 2 * PER_SIZE);
+  equal(puzzles.length, 602);
+});
+
 report('puzzles');
