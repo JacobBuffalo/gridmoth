@@ -1,4 +1,458 @@
-# food
+# Food and drink
+
+== canned-food | 15 | Canned food | twemoji:1f96b
+a #e6e7e8
+b #ccd6dd
+c #99aab5
+d #5c913b
+e #a6d388
+f #ffcc4d
+g #ffac33
+--
+..AAAAAAAAAA...
+.AbAbbAAbbAbA..
+.CCCAAAAAACCC..
+.DDDDDDDDDDD...
+.DDDDDDDDDDD...
+.DDDDDDDDDDD...
+.EDDDfGGfDDD...
+.EEEfGGGGfEE...
+.EEffGGGGfEE...
+.EEEfGGGGfEE...
+.DDEfGGGGfED...
+.DDDDffffDDD...
+.DDDDDDDDDDDD..
+.ADDDDDDDDDDA..
+..CCCCCCCCCC...
+
+== pancakes | 15 | Pancakes | twemoji:1f95e
+a #f19020
+b #d17a28
+c #ffd882
+d #faaa35
+e #ccd6dc
+f #e5922e
+g #e18524
+h #929497
+--
+....AAAAAAA....
+...ABBcccBBA...
+..AABBcccBBAA..
+..ABBBBdBBAAA..
+..ABBBBBBBAAA..
+..dAAAAAAABBd..
+.EAdAAAAAAAfAE.
+EEdAdddddddgdEE
+EEAdAAAAAAAfAEE
+EEEAdddddddgEEE
+HEEEAAAAAAAEEEH
+.HEEEEEEEEEEEH.
+..HHEEEEEEEHH..
+....HHHHHHH....
+...............
+
+== rice | 15 | Bowl of rice | twemoji:1f35a
+a #e6e9ea
+b #ccd6dd
+c #a0041e
+d #dd2e44
+--
+.....AAAAA.....
+...AAAAAAAAA...
+..AAAAAAAAAAA..
+.AbAAAAAAAAAAA.
+.AAAbbAAAbAAAA.
+cAbAAAAAAAAAAAc
+cAbAAAAAAAAAbAc
+cAAAAbAAbbAAAAc
+DcAAAAAAAAAAAcD
+.DDccAAAAAccDD.
+.DDDDDcccDDDDD.
+.DDDDDDDDDDDD..
+..DDDDDDDDDDD..
+...DDDDDDDDD...
+.....DDDDD.....
+
+== bubble-tea | 15 | Bubble tea | twemoji:1f9cb
+a #9266cc
+b #88c9f9
+c #8899a6
+d #ccd6dd
+e #e1e8ed
+f #55acee
+g #aa8dd8
+h #ecd2a7
+i #d3a471
+j #292f33
+--
+........AA.....
+........A......
+.....BBBAA.....
+.BBBBBBBABBBB..
+.BBBBBBBBBBBB..
+.CDEffBBBffDC..
+.CDEEEEGGEED...
+..DhhhhGGhhD...
+..IhhhhhhhhC...
+..IIIIIIIIIC...
+..CIIIIIIIIC...
+..CIIIIIjIIC...
+..CIIIIjjIIC...
+...jIjIjjjj....
+...CCCjICC.....
+
+== taco | 15 | Taco | twemoji:1f32e
+a #ffe8b6
+b #ffac33
+c #dd2e44
+d #ffd983
+e #a6d388
+f #77b255
+g #d99e82
+h #f4900c
+i #c1694f
+j #b98a5e
+--
+...............
+...............
+...............
+...ABBBABBBB...
+..ABBcABBBBBB..
+.ABcDeBBBBBBBB.
+.AfDfABBBBBBBB.
+ABfffABBBBBBBBB
+ABffABBBBBBBBBB
+ABADABBBBBBBBBB
+AgggABhBhBBBBBB
+ABiiABBBBBBBBBB
+AAiiABBBBBBBBBB
+.AAABhBBBBBBBB.
+JJJJJJJJJJJJJJJ
+
+== cookie | 15 | Cookie | twemoji:1f36a
+a #da9f83
+b #8a4b38
+--
+.....AAAAAA....
+...AAAAAAAAA...
+..AAAAAAAbAAA..
+.AAbAAAAAAAAAA.
+.AAAAAbAAAAAAAA
+AAAAAbbAAAAAAAA
+AAAAAAAAAAAAAAA
+AAbAAAAAAbbAAAA
+AAbbAAAAbbbAAAA
+AAAAAAAAAAAAAAA
+.AAAAAAAAAAAAA.
+.AAAAAbAAAbAAA.
+..AAAAbAAAAAA..
+...AAAAAAAAA...
+.....AAAAA.....
+
+== rice-ball | 15 | Rice ball | twemoji:1f359
+a #eeeeee
+b #ccd6dd
+c #292f33
+--
+......AAA......
+.....AAAAA.....
+....AAAAAAA....
+...AAAAAAAAA...
+..AAAAAAAAAAA..
+..AAAAAAAAAAA..
+.AAbAAAAAAAbAA.
+.AAAAAAAAAAAAA.
+AAAAAAAbbAAAAA.
+AbAACCCCCCCAAbA
+AAAACCCCCCCAAAA
+AAAACCCCCCCbAAA
+AAAbCCCCCCCbAAA
+.AAACCCCCCCAAA.
+..AACCCCCCCAA..
+
+== apple | 15 | Apple | twemoji:1f34e
+a #662113
+b #77b255
+c #dd2e44
+--
+........A......
+.......A..bbb..
+.......Abbbbb..
+..CCCCAACCCC...
+.CCCCCCCCCCCC..
+CCCCCCCCCCCCCC.
+CCCCCCCCCCCCCC.
+CCCCCCCCCCCCCC.
+CCCCCCCCCCCCCC.
+CCCCCCCCCCCCCC.
+.CCCCCCCCCCCC..
+.CCCCCCCCCCCC..
+..CCCCCCCCCC...
+..CCCCCCCCCC...
+...CCCCCCCC....
+
+== waffle | 15 | Waffle | twemoji:1f9c7
+a #ffac33
+b #f4900c
+c #d3790d
+d #ffd983
+e #ccd6dd
+f #939598
+--
+...............
+......AAA......
+.....AAbAA.....
+...AACbdbbAA...
+.AAAbCdddCCAAA.
+.AbACCAdACAbbA.
+EbACCCCCCCbAAbE
+EbbAAbbAbCCAbbE
+EEbbbAAbAAbbbEE
+FEEEbbAAAbbEEEF
+.FEEEbbbbbEEEF.
+..FFEEEbEEEFF..
+....FFFFFFF....
+...............
+...............
+
+== blueberries | 15 | Blueberries | twemoji:1fad0
+a #5c913b
+b #77b255
+c #5864b7
+d #253356
+e #334372
+--
+...AA...BB.....
+...AAAABBB.....
+...AAABBBCCC...
+...CCABBCCCDDC.
+.CCDDeCeCCCCeC.
+CCCDDeCCeCCCCC.
+CCCCCCCeeCeee..
+CCCCCeeCCDDCC..
+CCCCCeCCDDDDCC.
+.CCCeCCCeDDeCCC
+....CCCCCCCCCCC
+.....CCCCCCCCCC
+.....CCCCCCCCCC
+......CCCCCCCC.
+.......CCCCC...
+
+== tomato | 15 | Tomato | twemoji:1f345
+a #77b255
+b #dd2e44
+--
+...............
+....aa.a.......
+....BaaaaBB....
+..BBaaaaaBBBB..
+.BBBBBBBBBBBBB.
+BBBBBBBBBBBBBB.
+BBBBBBBBBBBBBBB
+BBBBBBBBBBBBBBB
+BBBBBBBBBBBBBBB
+BBBBBBBBBBBBBBB
+BBBBBBBBBBBBBBB
+.BBBBBBBBBBBBB.
+..BBBBBBBBBBB..
+...BBBBBBBBB...
+....BBBBBB.....
+
+== cheese-wedge | 15 | Cheese | twemoji:1f9c0
+a #ffd983
+b #ffac33
+c #f4900c
+--
+......AAAA.....
+.....AABAAAAA..
+....AAAAABBBAA.
+...AAAAAAABBAAB
+..AABBAAABBBBBB
+.AAAABBBBBBBBcB
+BBBBBBBcBBBBccB
+BBBcBBBcBBBBBBB
+BBBccBBBBBBBBBB
+.BBBBBBcBBBBBB.
+.BBBBBccBBBcBBB
+BBBBBBccBBBBBBB
+BBBBBBccBBBBB..
+BBBBBBBB.......
+BBB............
+
+== croissant | 15 | Croissant | twemoji:1f950
+a #ffac33
+b #f4900c
+c #db7803
+--
+....AAAABBB....
+..AAAAAAABBBB..
+.AAAAAAAABBBcB.
+AAAAAAAAABBBcBB
+AAAAAAAAAB.....
+AAAAAAAAA......
+cccccAAAA......
+BBBBB..A.......
+BBBBB..........
+BBBBB..........
+BBBcB..........
+.cBB...........
+..BBB..........
+..BBB..........
+....B..........
+
+== honey-pot | 15 | Honey pot | twemoji:1f36f
+a #f4900c
+b #ffcc4d
+c #662113
+d #ffac33
+e #ffe8b6
+f #be1931
+--
+.......A.......
+.....BBBBB.....
+...cBBBBBBBc...
+..DcBBBBBBBcD..
+..DcccBBBAAAD..
+.ADDDDcAAeeeeA.
+.AAffDDeeeeeeA.
+.AAAAfffeeAeeA.
+.AAAAAAAAAAAAA.
+.AAAAAAAAAAAAA.
+..BAAAAAAAAAB..
+..BBBBBBBBBBB..
+...BBBBBBBBB...
+...AABBBBBAA...
+....AAAAAAA....
+
+== mango | 15 | Mango | twemoji:1f96d
+a #ea564b
+b #f97253
+c #77b255
+--
+......AAbAA....
+....abbbbbAAc..
+...AbbbbAAAAcA.
+..abbbbAAAAAcc.
+.AbbbbAAAAAcccA
+.AbbbAAAAAAcccA
+AbbbAAAAAAAcccA
+AbbAAAAAAAAAccA
+AbbAAAAAAAAAcAA
+AbAAAAAAAAAAcA.
+AbAAAAAAAAAAAA.
+AAAAAAAAAAAAA..
+.AAAAAAAAAAA...
+.AAAAAAAAA.....
+..AAAAA........
+
+== icecream | 15 | Soft ice cream | twemoji:1f366
+a #ffe8b6
+b #ffd983
+c #ffcc4d
+d #f4900c
+e #ffac33
+--
+......AA.......
+.....AAAb......
+....AbbbAA.....
+...AAAAAAb.....
+...AAAAbbAA....
+...AbbbAAAA....
+..AAAAAAAbbA...
+..AAAAbbbAAA...
+...bbbbAAAA....
+...CCCdddCC....
+...EECCCCEE....
+....CEEEEC.....
+....CCCCCC.....
+....CCCCCC.....
+.....CCCC......
+
+== kiwifruit | 15 | Kiwi | twemoji:1f95d
+a #c1694f
+b #a6d388
+c #77b255
+d #292f33
+e #c6e5b3
+--
+....AAAAAAA....
+..AAbbAAAAAA...
+.AbCCCCbAAAAA..
+.ACCCCCCbAAAAA.
+AbCCCbDCCbAAAAA
+ACCbbebCCCAAAAA
+ACCbeeeCCCAAAAA
+ACCbeeebCCAAAAA
+ACCCeeebCCAAAAA
+AbCCbebbCCAAAA.
+.ACCCbDbCCAAAA.
+.AbCCbCCCbAAA..
+..ACCCCCCAAA...
+...AbCCbAAA....
+....AAAAA......
+
+== bell-pepper | 15 | Bell pepper | twemoji:1fad1
+a #3e721d
+b #77b255
+c #5c913b
+--
+.......AAAA....
+.......AAAA....
+......AA.......
+.....bbbbb.....
+CCCCbbbbbbbCCCC
+CCCbbbbbbbbCCCC
+CCCCbbbbbbbCCCC
+CCCCbbbbbbbCCCC
+.CCCbbbbbbbCCC.
+.CCCbbbbbbbCCC.
+.CCCbbbbbbbCCC.
+.CCCbbbbbbbCCC.
+.CCCbbbbbbbCCC.
+..CCCbbbbbCCC..
+..CCCbbbbbCCC..
+
+== tangerine | 15 | Orange | twemoji:1f34a
+a #5c913b
+b #f4900c
+c #662113
+--
+....AAAA.......
+...AAAAABB.....
+.ccAAABBBBBB...
+...ccBBBBBBBB..
+..BBBBBBBBBBBB.
+..BBBBBBBBBBBBB
+.BBBBBBBBBBBBBB
+.BBBBBBBBBBBBBB
+.BBBBBBBBBBBBBB
+.BBBBBBBBBBBBBB
+..BBBBBBBBBBBBB
+..BBBBBBBBBBBB.
+...BBBBBBBBBB..
+....BBBBBBBB...
+.....BBBBBB....
+
+== lemon | 15 | Lemon | twemoji:1f34b
+a #77b255
+b #5c913b
+c #ffcc4d
+--
+AA.............
+..AAbbbbbb.....
+..AACCCCCCC....
+.AAACCCCCCCC...
+AAAACCCCCCCCC..
+AAAACCCCCCCCCC.
+AAAACCCCCCCCCC.
+AAACCCCCCCCCCCC
+AAACCCCCCCCCCCC
+.ACCCCCCCCCCCCC
+...CCCCCCCCCCCC
+...CCCCCCCCCCCC
+....CCCCCCCCCCC
+.....CCCCCCCCC.
+.......CCCCCCC.
 
 == cupcake | 15 | Cupcake | twemoji:1f9c1
 a #ffe8b6
@@ -28,6 +482,957 @@ HHccccAAAAAAHH.
 ..IkIkIIIIkI...
 ..IkIkIIkIII...
 ....IIIIII.....
+
+== broccoli | 15 | Broccoli | twemoji:1f966
+a #3e721d
+b #5c913b
+c #77b255
+--
+......ab.......
+...AAAAbAbb....
+...AbAbbbbbbA..
+..AAAbbAAbbbbA.
+...AAAAAbAAbbA.
+...AAAAAAAAAAA.
+...AAAAAAAbAAbA
+....AAAAAAAAAbA
+....CAAAAAAbAAA
+...CCAAAAAAAAA.
+..CCCbAAAAAAAA.
+CCCCCC..AAAAAA.
+.CCCC....AAAA..
+.CCC...........
+...C...........
+
+== watermelon | 15 | Watermelon | twemoji:1f349
+a #5c913b
+b #ffe8b6
+c #dd2e44
+--
+...............
+Ab.............
+AbCC...........
+AbCCCC.........
+AbCCCCCCC......
+AbCCCCCCCCC....
+AbCCCCCCCCCCC..
+AbCCCCCCCCCCCbA
+.AbCCCCCCCCCbbA
+.AAbCCCCCCCCbA.
+..AAbCCCCCbbA..
+...AAbbbbbAA...
+.....AAAAA.....
+...............
+...............
+
+== cut-of-meat | 15 | Steak | twemoji:1f969
+a #ffe8b6
+b #a0041e
+c #e6e7e8
+d #a7a9ac
+e #ffd983
+f #c9d3db
+--
+...............
+...............
+...............
+....AAAAAAA....
+..abbbbbbAAAA..
+.AbbbbbbCCbbbA.
+AbbbbbbCddCbbbA
+AbbbbbbbCCbbbbA
+AbbbbbbbbbbbbbA
+EAbbbbbbbbbbbbA
+EEAbbAAAEEAbbbA
+.EEEEEEEEEEAAAE
+..EEEEEE..EEEEE
+...........EEE.
+FFFFFFFFFFFFFFF
+
+== pizza | 15 | Pizza | twemoji:1f355
+a #f4900c
+b #ffcc4d
+c #be1931
+--
+...AAAAAAAA....
+AAAABBBBBBAAAA.
+ABBBccccBBBBBA.
+.cBBccccBBBBB..
+..cBBccBBccc...
+..cBBBBBcccc...
+...BBBBBBcc....
+...cccBBBBB....
+....ccBBBB.....
+....ccBBcc.....
+....BBBBcc.....
+.....cBBc......
+.....ccBB......
+......cB.......
+......BB.......
+
+== hot-pepper | 15 | Chili pepper | twemoji:1f336
+a #77b255
+b #da2f47
+--
+...........aa..
+............a..
+..........aaaa.
+.........aaaaaa
+.........BBaaaa
+.........BBBBBa
+.........BBBBBB
+.........BBBBB.
+........BBBBBB.
+.......BBBBBBB.
+......BBBBBBB..
+....BBBBBBBB...
+BBBBBBBBBBB....
+BBBBBBBBBB.....
+..BBBBBB.......
+
+== ice-cube | 15 | Ice cube | twemoji:1f9ca
+a #d2ecf3
+b #f5f8fa
+c #add3e0
+d #c1e1ea
+e #9bc2d4
+f #cfe1ea
+--
+....AAAAAA.....
+.bAAAAAAAAAAA..
+CCbbbAAAAAAAbbd
+CdCCbbbbbbbdddd
+CddddCCbdddAAAd
+CdddddCbddddAAd
+CddddCCbdddddAd
+CddCCCCbddddddd
+CdCCCCCbddddddd
+CdCCCCCbddddddd
+CCCCCEEfEEddddd
+CEEEEEEfEEEEddd
+.EEEEEEEEEEEEEE
+...EEEEEEEEEE..
+......EfE......
+
+== sandwich | 15 | Sandwich | twemoji:1f96a
+a #ffac33
+b #ffd983
+c #f4900c
+d #77b255
+e #be1931
+f #ffcc4d
+--
+......AAA......
+....abbbba.....
+...AbbbbbbAa.C.
+..abbbbbbbbbA..
+AbbbbbbbbbbbbA.
+AbbbbbbbbbbbbbA
+CAAbbbbbbbbbbAC
+DCCAbbbbbbbbACC
+DDCCAbbbbbACCED
+CDffCCAbbACCEED
+.CfffCCCCCEEfCC
+..CDDDDCCDDCC..
+...CCDDDDCCC...
+.....CCCCC.....
+......CCC......
+
+== leafy-green | 15 | Lettuce | twemoji:1f96c
+a #77b255
+b #a6d388
+c #3e721d
+d #5c913b
+e #679e44
+--
+......AA.AA....
+.....AAAAAAA...
+.....AAAbAAA...
+...AAAbbAAAbCD.
+...bAAbAAAACCeD
+...AAbbAbACDDDD
+...AbAAAACDeDD.
+...AAAAACeDDDDD
+..AbbAAACeDDeDD
+.AbAACCCCDDDDD.
+.AAACDDeeDDD...
+AbCDDeeDDDD....
+AADDDDD........
+ACDeD..........
+CeDD...........
+
+== bread | 15 | Loaf of bread | twemoji:1f35e
+a #d99e82
+b #ffe8b6
+c #cc927a
+--
+..AAAAAAAAAAA..
+.AbbbbbAAAAAAA.
+AbbbbbbbAAAAAAA
+AbbbbbbbbAAAAAA
+AbbbbbbbbAAAAAA
+AbbbbbbbAAAAAAA
+.AbbbbbbCCCCCC.
+.AbbbbbbAAAAAA.
+.AbbbbbbAAAAAA.
+.AbbbbbbAAAAAA.
+.AbbbbbbAAAAAA.
+.AbbbbbbAAAAAA.
+.AbbbbbbAAAAAA.
+.AAAAAAAAAAAAA.
+...............
+
+== clinking-glasses | 15 | Clinking glasses | twemoji:1f942
+a #e1e8ed
+b #fa743e
+c #ffcc4d
+--
+..AAAA......B..
+..AaaA.AAAA.B..
+.ACCCCACCaA..B.
+.CcccCaCcCCA.B.
+.CcccCaCcccC...
+.CcccCACcccC...
+.CcccC.CcccC...
+.ACCCA.CcccC...
+..AaA..ACCCA...
+..AA.....AA....
+..A......A.....
+..A.......A....
+..A.......A....
+AAAAA....AaA...
+........AAAAA..
+
+== fries | 15 | French fries | twemoji:1f35f
+a #be1931
+b #ffcc4d
+c #f4900c
+d #dd2e44
+--
+....AAAAAAA....
+..AAAbAaaaAAA..
+.AAcAbAAAAcbAA.
+AAAccbbcbbcbcAA
+AAAbcbbcbbcbccA
+AccbccbcbbcbbcA
+DDcbccbcbbcbbDD
+DDcbccbbcbcbbDD
+DdDDccbbcbcDDdD
+DDddDDDDDDDddDD
+.DddddaaaddddD.
+.DddddaaaddddD.
+.DddddaaaddddD.
+.DDddddaddddDD.
+..DDDDDDDDDDD..
+
+== takeout-box | 15 | Takeout box | twemoji:1f961
+a #66757f
+b #99aab5
+c #e1e8ed
+d #be1931
+e #dd2e44
+--
+......AAAAAAAAA
+.....A.......A.
+....A.......A..
+BBBBBCCCCCCACCC
+BbbbbbcccccAcC.
+BbbbbbcccccccC.
+BbbbbbcccccccC.
+BBDbbbcccEEccC.
+.BDbbbcccEEccC.
+.BDDbbcccEEccC.
+.BDDbbccEEEEcC.
+.BbDbbccccccCC.
+.BDDDbcEEEEEC..
+.BbbbbccccccC..
+.BBBBBCCCCCCC..
+
+== sushi | 15 | Sushi | twemoji:1f363
+a #dd2e44
+b #ea596e
+c #a0041e
+d #ccd6dd
+e #eeeeee
+f #292f33
+g #e1e8ed
+h #f4900c
+i #77b255
+--
+.......AAA.....
+....AAAABABA...
+...AABaaBaaBAA.
+.ABAaBaaBaaBaC.
+AAaBaBaaBaaccC.
+CaaBaaBaaccCCD.
+CcaBaaBacCCddD.
+ECcaaaccFggggF.
+EeCCccCFgHHHHGF
+EEeeCCdggHhIIgF
+.EeeeddFgIIIggF
+.EEeeddFgggggFF
+..EEEDDFFFFFFFF
+.......FFfffFF.
+........FFFFF..
+
+== tropical-drink | 15 | Tropical drink | twemoji:1f379
+a #77b255
+b #3e721d
+c #ccd6dd
+d #5c913b
+e #ffffff
+f #8899a6
+g #ffcc4d
+h #c1694f
+i #ffac33
+j #f4900c
+k #cc6f00
+--
+......A...BB...
+.....AAAAAAA...
+..CCCCAAaaaAD..
+CECcccccAAaaD..
+FceeeeeeecDDDD.
+FFcGGGGHHcF....
+FFGggggigJF....
+FjjjjjKjjjF....
+FjjjjjjjjjF....
+FFjjjjjjjFF....
+.FFFFFFFFF.....
+.....FF........
+.....FF........
+...FFFFF.......
+..FFFFFFF......
+
+== candy | 15 | Candy | twemoji:1f36c
+a #dd2e44
+b #be1931
+c #f5f8fa
+--
+...AA..........
+..AAA..........
+.AAAAB.........
+AAAABAAAAA.....
+AAABAcAAccA....
+..ABAcAAccAA...
+...AAAcAAAAA...
+...AAAAccccA...
+...AcccAAAcA...
+....AAAccAAAB..
+....AAAccAABAAA
+......AAAABAAAA
+.........AAAAA.
+..........AAA..
+..........AA...
+
+== pretzel | 15 | Pretzel | twemoji:1f968
+a #f4900c
+b #ffe8b6
+c #ad5810
+--
+...............
+...AAAAAAAAA...
+.AAaaaaaabaaAB.
+.AaAAaaaaaAAaA.
+AaA..AaAcA..AaA
+BaA..AA.AA..AaA
+AA...AA.AA..AaA
+AaA...AAA...AbA
+AaA..AaAcA..AaA
+.AbAAAA.AAAAaA.
+.AaaC.....CaaA.
+..AaaAAAAAaaA..
+..ACabaaaabCA..
+....AAAAAAA....
+...............
+
+== beer | 15 | Mug of beer | twemoji:1f37a
+a #eeeeee
+b #ffac33
+c #ffcc4d
+d #f4900c
+--
+AAAAAAAAAAA....
+AaaaaaaaaaA....
+AaaaaaaaaaaABB.
+AaaaaaaaaaaBBbB
+.ABBcBBBBBcC.BB
+.CccccccccC..BB
+.CcdccdcccC..BB
+.CcdccdcccC..BB
+.CcdccdcccC..BB
+.CcdccdcccC..BB
+.CcdccdccccC.BB
+.CcdccdccccbBBB
+.CcdccdccccC...
+.CccccccccC....
+.CCCCCCCCCC....
+
+== stuffed-flatbread | 15 | Pita sandwich | twemoji:1f959
+a #77b255
+b #edb97f
+c #662113
+d #ffd983
+e #c1694f
+f #dd2e44
+g #ea596e
+h #e5a157
+--
+.........A..A..
+......AAAAAAA..
+..A.BAACCCCCCD.
+.AAAAaCCeCCAdBB
+.AaCCCCfCAAdbbB
+BDCCCCGFdddbbbB
+BbddddddbbbbbbB
+BbbbbbbbbbbbbbB
+BbbbbbbbbbbbbbB
+BBbbbbbbbbhhbBB
+.BbbbbhbbbhhbB.
+.BBbbbbbbbbbBB.
+..BBbbbbbbbBB..
+...BBBbbbBBB...
+.....BBBBB.....
+
+== pie | 15 | Slice of pie | twemoji:1f967
+a #f4900c
+b #ffcc4d
+c #be1931
+d #a0041e
+--
+...AAA.........
+..BBaAAAA......
+..BbbbbbBAA....
+..BbbbbbbbAAA..
+..BbbbaabbbaAA.
+.AAbbbbbbbbbbBA
+.BbbbbbbbbbaaaA
+BBbbbbbaaaaCDDA
+BbbaaaaDCCDcCaA
+AaaaCDCcdddcDAA
+DDDCcdccDDDDAA.
+DccddDDDAAAA...
+DcCDDAAAA......
+DDAAAA.........
+AA.............
+
+== shallow-pan-of-food | 15 | Paella | twemoji:1f958
+a #292f33
+b #ffac33
+c #ffe8b6
+d #c1694f
+e #77b255
+f #f4900c
+--
+......aAA..AA..
+....AAAAAAA..A.
+..AAABbbbbAAA.A
+..AbbbCBbbbAA.A
+.AAbbbbCDbbbAA.
+.AbbbbbbDDDbbA.
+AAbebbFbDDDDbAA
+AAbebbFbDDDDbAA
+AAbbbbbbbDDbbAA
+.AbbFbbbbbbbbA.
+.AAbbbebbbbbAA.
+A.AAbbbeebbAA..
+A.AAAbbbbbAAA..
+.A..AAAAAAA....
+..AA..AAA......
+
+== cup-with-straw | 15 | Soda | twemoji:1f964
+a #dd2e44
+b #e1e8ed
+c #ccd6dd
+d #ffffff
+e #8899a6
+f #88c9f9
+g #55acee
+h #744eaa
+i #3b88c3
+--
+...........ABAB
+.........ABAB..
+....CCCCBAB....
+CCCCCcccbACC...
+CddcccccbddDC..
+EcddddddddccE..
+EccccccbbcccE..
+EccccccAbccCE..
+EffffffAfffF...
+EgggggHggggG...
+EGggggfHgggE...
+.EggggfggggE...
+.EGggfHIggGE...
+..EIIIIIIIE....
+...EEEEEEE.....
+
+== avocado | 15 | Avocado | twemoji:1f951
+a #3e721d
+b #a6d388
+c #c6e5b3
+d #662113
+e #7c3225
+--
+.........AAAAA.
+......aAbbbbbbA
+....AAbbccccbbA
+...AbbccccccbbA
+..AbDDDDccccbAA
+.AbDDeeDDccbbAA
+.bcDDeeDDcbbAAA
+AbcDDDDDccbbAA.
+AbcDDDDccbbAAA.
+AbccccccbbAAAA.
+AbbcccbbbAAAA..
+AAbbbbbAAAAA...
+.AAAAAAAAAA....
+..AAAAAAAA.....
+...AAAAA.......
+
+== glass-of-milk | 20 | Glass of milk | twemoji:1f95b
+a #ccd6dd
+b #ffffff
+c #8899a6
+d #e1e8ed
+e #b98a5e
+--
+..AAAAAAAAAAAAAAA...
+..bbbbbAAAAAbbbbb...
+..CCAbbbbbbbbbACC...
+..CCAAAAAAAAAAACC...
+..CCAAAAAAAAAAACC...
+..CCAAAAAAAAAAACC...
+..CCAAAAAAAAAAACC...
+...CdddddddddddC....
+...CbbdddddddbbC....
+...CbbbbbbbbbbbC....
+...CbbbbbbbbbbbC....
+...CbbbbbbbbbbCC....
+...CCbbbbbbbbbCC....
+...CCbbbbbbbbbCC....
+...CCbbbbbbbbbCC....
+...CCbbbbbbbbbCC....
+...CCCbbbbbbCCCC....
+...CCCCCCCCCCCCC....
+....CCCCCCCCCCC.....
+EEEEEEEEEEEEEEEEEEEE
+
+== strawberry | 20 | Strawberry | twemoji:1f353
+a #77b255
+b #be1931
+c #f4abba
+--
+....AAA.AAAA........
+...AAAAAAAAAAA......
+...AAAAAAAABBBB.....
+..AAAAABBAABBBBBB...
+.BBABBBBBBBBBBBBBB..
+.BBBBBBBBBBBBBBBBBB.
+BBBBBBcBBBBBcBBBcBB.
+BBBBBBBBBBBBBBBBBBB.
+BBBBBBBBBBBBBBBBBBB.
+BBBcBBBccBBBBBBBBB..
+.BBBBBBBcBBBBBBcBB..
+.BBBBBBBBBBBBBBcB...
+..BBBBcBBBBcBBBBB...
+...BBBBBBBBcBBBB....
+....BBBBBBBBBBcB....
+.....BBBBBBBBBBB....
+......BBBBcBBBBB....
+......BBBBBBBBBB....
+.......BBBBBBBB.....
+.........BBB........
+
+== doughnut | 20 | Doughnut | twemoji:1f369
+a #8a4b38
+b #f4abba
+c #88c9f9
+d #55acee
+e #f4900c
+f #ffac33
+--
+......AAAAAAAA......
+....AAAAAAbbAAAA....
+..AAAAAcAAAAAAAAA...
+.AAddAAcAAAAAddAAA..
+.AAAAAAAAAAAAAAAbbA.
+AAAAAAAAEEEEAAAAAAAA
+AAbbAAEEEEEEEEAAAAAA
+AbbbAAE......EAAAAAA
+AAAAAAA......AAAdAAA
+AAAAAdAAAAAAAAAddAAF
+FAAAddAAAAAAAAAdAAAF
+FAAAAAAAbAAAcAAAAAFF
+FFFFAAAAbbAAcAAAAFFF
+FFFFFAAAAAAAAAAAFFFF
+.FFFFFAAAAAAAAAFFFF.
+..FFFFFFFFFFFFFFFF..
+..FFFFFFFFFFFFFFF...
+....FFFFFFFFFFFF....
+......FFFFFFFF......
+....................
+
+== garlic | 20 | Garlic | twemoji:1f9c4
+a #e1e8ed
+b #99aab5
+--
+......AA............
+.....AAA............
+.....AAAA...........
+......AAA...........
+......AAAA..........
+......AAAAA.........
+......AAAAAAAAA.....
+.....AAAAAbAAAAAAA..
+....AAbAAAAbAAbbAAA.
+..AAAAbAAAAbbAAAbAA.
+.AAAAAbAAAAAbAAAAbAA
+.AAbAAbAAAAAbbAAAbAA
+AAbAAAbAAAAAAbAAAbAA
+AAbAAAbbAAAAAbAAAAAA
+AAbAAAbbAAAAAbAAAAA.
+AAbAAAAbAAAAAbAAAA..
+.AAbAAAAbAAAAAAA....
+..AAAAAAAAAAAbb.....
+...AAAAAAbbbbb......
+.........b..........
+
+== bento | 20 | Bento box | twemoji:1f371
+a #292f33
+b #be1931
+c #77b255
+d #ffac33
+e #ffd983
+f #dd2e44
+g #5c913b
+h #f4900c
+i #e1e8ed
+j #b2c2cc
+k #ccd6dd
+l #b26304
+--
+.AAAAAAAAAAAAAAAAAA.
+AAbbbbbAAbbbbbbbbbAA
+AbbCCCbbAbbdEEbbbbbA
+AfCCCCffAffdEEfffffA
+AfCCCGGfAffEEEEEEffA
+AfGGGGGfAffEEEEEfffA
+AffGGfffAffEEdddfffA
+AfffGfffAfffffddfffA
+AAAAAAAAAAAAAAAAAAAA
+AAbbbbbbbbbAAAbbbbAA
+AbbbbbbbbbbbAAbHHbbA
+AiiiiiiiiiiiAAHHHHfA
+AiiiiijiiiikAAHHHHHA
+AiijiiiiiiiiAAHHHHlA
+AijjiikiijjiAAlHHlfA
+AiiiiiiiiiiiAAfllffA
+AAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAA
+.AAAAAAAAAAAAAAAAAA.
+
+== popcorn | 20 | Popcorn | twemoji:1f37f
+a #ffd983
+b #ffac33
+c #e1e8ed
+d #ffffff
+e #99aab5
+f #da2f47
+--
+............AA......
+............AAAA....
+.....AA.AAAAAbbA....
+...AAAbAAAAAAAAAAA..
+..AAAAAAAAbbbAAAAA..
+..AAAbbAAbbAbbbAAA..
+ccAbbAAbbAAAAbbAbbcc
+cDDDDDDDDDDDDDDDDDDc
+cccccccccccccccccccc
+..EEEEEEEEEEEEEEEE..
+..EEEEEEEEEEEEEEEE..
+..FFccFccFFccFFccF..
+..FFccFccFFccFFccF..
+..FFccFccFFccFFccF..
+..FFccFccFFccFFccF..
+..FFccFccFFccFFccF..
+..FFccFccFFccFFccF..
+..FFccFccFFccFFcc...
+...FccFccFFccFFcc...
+....ccFccFFccFFc....
+
+== fried-shrimp | 20 | Fried shrimp | twemoji:1f364
+a #ff839b
+b #ffac33
+c #ea596e
+d #f4900c
+--
+AAAAAAA.............
+AAAAAAAAAAAAB.......
+.AAAAAAAAAABBBB.....
+.CCAAAAAAAABBBBB....
+CCAAAAAAAAABBBBBB...
+.AAAA.....BBBBBBBB..
+...........BBBBBBBd.
+............dBBBBBd.
+.....BBBBBB..dBBBBdB
+...BBBBBBBBB.dBBBdBB
+..BBBBBBBBBBBddBBBBB
+..BBBBBBBBBBBddBBBBB
+..BBBBBBBBBBBddBBBBd
+..BBBBBBBBBBBddBBBBB
+..BBBBBBBBBBBddBBBB.
+..BBBBBBBBBBBddBBBB.
+..BBBBBBBBBBddBBBB..
+...BBBBBBBBdBBBBBB..
+....BBBBBBBBBBBB....
+.....BBBBBBBBB......
+
+== peach | 20 | Peach | twemoji:1f351
+a #77b255
+b #5c913b
+c #ff886c
+d #dd2e44
+--
+...AAAAA............
+..AAAAAAA..BBBBB....
+AAAAAAAAAABBBBBBB...
+.AAAAAAAAACCCCCC....
+..CCAAAACCddCCCCCC..
+.CCCCCCCCCCddCCCCCC.
+.CCCCCCCCCCCdCCCCCC.
+CCCCCCCCCCCCddCCCCCC
+CCCCCCCCCCCCCdCCCCCC
+CCCCCCCCCCCCCdCCCCCC
+CCCCCCCCCCCCCdCCCCCC
+CCCCCCCCCCCCCdCCCCCC
+CCCCCCCCCCCCCdCCCCCC
+.CCCCCCCCCCCCdCCCCC.
+.CCCCCCCCCCCCdCCCC..
+..CCCCCCCCCCddCCCC..
+...CCCCCCCCCdCCCC...
+....CCCCCCCCCCCC....
+......CCCCCCCC......
+.........CCC........
+
+== coffee | 20 | Hot coffee | twemoji:2615
+a #d99e82
+b #ccd6dd
+c #8a4b38
+d #f5f8fa
+e #99aab5
+--
+......AA............
+.......AA.A...BBBB..
+.....BBBABBABBBBBBB.
+...BBBBAAccABBBBBBB.
+.BBBcccAcccAccccBBB.
+.BBcccAAccAAcccccBB.
+.BccccAAccAcccccccB.
+.BcccccAccAcccccccB.
+.BccccccccAAccccccB.
+.DBccccccccccccccBD.
+.DDBBBccccccccBBDDD.
+.BDDDDBBBBBBBBDDDDB.
+BBDDDDDDDDDDDDDDDDBB
+BBBDDDDDDDDDDDDDDBBB
+BBBDDDDDDDDDDDDDBBBB
+EBBBBDDDDDDDDDDBBBBE
+.EBBBBDDDDDDDDBBBBE.
+..EEBBBBBBBBBBBBEE..
+...EEEEBBBBBBEEEE...
+......EEEEEEEE......
+
+== melon | 20 | Melon | twemoji:1f348
+a #5c913b
+b #77b255
+c #a6d388
+--
+....A...............
+....AA..............
+....AAbbbbbbbb......
+...bbbbbbbbCCCbb....
+..bbbbbbCbbbbCCCb...
+.bbbbbbbCCCbbbCCCb..
+.CbbCCbbCCCCbbCCCCb.
+CCbbCCCbbCCCCbbCCCC.
+CCbbCCCCbCCCCCbCCCCC
+CCbbCCCCbbCCCCbbCCCC
+CCbbCCCCCbCCCCCbCCCC
+CCbbCCCCCbbCCCCCCCCC
+CCCbCCCCCCbCCCCCbCCC
+.CCbCCCCCCbCCCCCbCCC
+.CCbCCCCCCCCCCCCCCC.
+..CCbCCCCCCbCCCCCCC.
+..CCCCCCCCCCCCCCCC..
+...CCCCCCCCCCCCCC...
+....CCCCCCCCCCC.....
+......CCCCCCC.......
+
+== onion | 20 | Onion | twemoji:1f9c5
+a #edd6a6
+b #e2a759
+c #d39954
+--
+.......A............
+.....AAAA...........
+.....AAAAA..........
+.....AAAAAAAA.......
+....AAbAAbAbAAA.....
+...AAAbAAAbAAbAAA...
+..AAbAbAAAbbAAbbAA..
+..AbAAbAAAAbAAAbbAA.
+.AAbAAbAAAAbbAAAbbAA
+AAbAAAbAAAAAbbAAAbAA
+AAbAAAbAAAAAbbAAAbAA
+AAbAAAbbAAAAbbAAAbAA
+AAbAAAbbAAAAAbAAAbAA
+AAbbAAbbAAAAAbAAAbA.
+.AAbAAAbbAAAAbAAAAA.
+.AAbbAAAbAAAAbAAAA..
+..AAAAAAAbAAAbAA....
+....AAAAAAAAAAC.....
+.......AACCCCC......
+.........C..........
+
+== spaghetti | 20 | Spaghetti | twemoji:1f35d
+a #99aab5
+b #ffac33
+c #f1f2f2
+d #ffcc4d
+e #ffe8b6
+f #dd2e44
+g #ea596e
+h #939598
+--
+.....AAAA...........
+.....AABAA..........
+......BBAAA.........
+.....ABAAAAAA.......
+......BBA...AAAA....
+......BB......AAAAA.
+......BBBCCCC...AAAA
+....CCBCBddCCCCC..A.
+..CCCdBdBEEEEddCCC..
+.CCdEEBBBBfffGdddCC.
+CCdEEffBfBGGGGfdEdCC
+CCdEffGGGfffffGEddCC
+CCddEEGfGGfGGGGdddCC
+CCdddddfGffGGfdEEdCC
+CCCdddEEdffffEEEdCCH
+HCCCddEddEEEEEddCCCH
+.HCCCCddddddddCCCCH.
+..HHCCCCCCCCCCCCHH..
+...HHHHCCCCCCHHHH...
+......HHHHHHHH......
+
+== pear | 20 | Pear | twemoji:1f350
+a #662113
+b #a6d388
+--
+a...................
+aa..................
+.a..................
+.aa.................
+..aaBBBBB...........
+..BBBBBBBB..........
+..BBBBBBBBBB........
+..BBBBBBBBBBBBBB....
+..BBBBBBBBBBBBBBBB..
+..BBBBBBBBBBBBBBBBB.
+...BBBBBBBBBBBBBBBBB
+...BBBBBBBBBBBBBBBBB
+....BBBBBBBBBBBBBBBB
+....BBBBBBBBBBBBBBBB
+....BBBBBBBBBBBBBBB.
+....BBBBBBBBBBBBBBB.
+....BBBBBBBBBBBBBB..
+.....BBBBBBBBBBBB...
+......BBBBBBBBB.....
+........BBBBB.......
+
+== bagel | 20 | Bagel | twemoji:1f96f
+a #c1694f
+b #8a4b38
+c #d99e82
+d #ffffff
+e #ccd6dd
+--
+.......AAAAAA.......
+....AAAAAAAAAAAA....
+...AAAAAABBBAAAAA...
+..AACAABBBBBBAAAAA..
+.AAACAABBdddBAAAACA.
+.AAAAAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAAAAAAA
+AAACAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAACAAAAAA
+CAAAAAAAAAAAAAAAAAAC
+CdAAAAAAAAAAAAAAAddC
+AedddAAAAAAAAAddddCA
+.AedddeedddddeeedeA.
+.AAeeCCCeddeeCCCeAA.
+..AAACCCCeCCCCCAAA..
+..AAAAAAAAAAAAAAAA..
+...AAAAAAAAAAAAAA...
+.....AAAAAAAAAA.....
+.......AAAAAA.......
+
+== teapot | 20 | Teapot | twemoji:1fad6
+a #226699
+b #3b88c3
+c #b98a5e
+--
+....................
+....................
+....................
+....................
+........AAA.........
+........AAA.........
+......BBBBBBB.......
+.....ABBBBBBBA......
+.BB..BAAAAAAABB....A
+BAABBBBBBBBBBBB...B.
+B...BBBBBBBBBBBB.BB.
+B..BBBBBBBBBBBBBBB..
+B..BBBBBBBBBBBBBBB..
+BB.BBBBBBBBBBBBBBB..
+.BBBBBBBBBBBBBBBB...
+..AABBBBBBBBBBBA....
+....ABBBBBBBBBA.....
+.....AAAAAAAAA......
+......AAAAAAA.......
+CCCCCCCCCCCCCCCCCCCC
+
+== grapes | 20 | Grapes | twemoji:1f347
+a #77b255
+b #aa8dd8
+c #9266cc
+d #744eaa
+e #553788
+--
+A...................
+AA..................
+.A..................
+.AA.....BBBBB.......
+..AACC.BBBBBBB......
+..CCCCBBBBBBBB......
+..CCCCBBBBBBBDDDD...
+.CCCCCBBBBBBDDDDDD..
+.CCCCCCCCCCCDDDDDDD.
+.CCCCCCCCCCCCDDDDDD.
+..CCCCCCCCCCCCDDDDD.
+..DDDDCCCCCCCCDDDDD.
+.DDDDDCCCCCCCCDCCD..
+.DDDDDCCCCCCCCCCCCC.
+.DDDDDDCCCCCCCCCCCCC
+.DDDDDDDECEECCCCCCCC
+.DDDDDDDEEEECCCCCCCC
+..DDDDDEEEEECCCCCCCC
+.......EEEEEECCCCCC.
+........EEEE..CCCC..
 
 == birthday | 20 | Birthday cake | twemoji:1f382
 a #faaa35
@@ -59,3 +1464,729 @@ GEEDffffffffffffDEEG
 ...GGGEEEEEEEEGGG...
 ......GGGGGGGG......
 
+== fondue | 20 | Fondue | twemoji:1fad5
+a #226699
+b #ea596e
+c #99aab5
+d #ffe8b6
+e #ffac33
+f #be1931
+g #66757f
+h #292f33
+i #ccd6dd
+--
+......A.............
+..AA..AA............
+...AAA..AA..........
+......A.BAcDDDDDDBB.
+.......DcDecDeeeDDDB
+FFFFFFFBecceceeeeeeF
+FFFFFFFFFFFFFBFFFFFF
+FFFFFFFFFFFFFFFFFFFF
+......FFFFFFFFFFFFFF
+.......FFFFFFFFFFFF.
+........FFFFFFFFFFF.
+........GHFFFFFFHGG.
+........HGGGGGGGGHH.
+.......HH...HH...HH.
+.......HH....H....H.
+.......HH.IeeHeeI.H.
+.......HHGcccHcccGH.
+.......HHGcccHcccGHG
+.......GGGGGcHcGGGGH
+.........HHHHHHHHH..
+
+== wine-glass | 20 | Wine glass | twemoji:1f377
+a #ccd6dd
+b #8899a6
+c #ffffff
+d #dd2e44
+e #a0041e
+f #b98a5e
+--
+..AAAAAAAAAAAAAAA...
+..BcccccccccccccB...
+..BBAAAAAAAAAAAAB...
+..BBAAdddddddAABB...
+..BBedddddddddeBB...
+...BeeeeeeeeeeeB....
+...BBeeeeeeeeeBB....
+....BBeeeeeeeBB.....
+.....BBBeeeBBB......
+.......BBBBB........
+........BBB.........
+.........BB.........
+.........BB.........
+.........BB.........
+.........BB.........
+........BBB.........
+.......BBBBB........
+.....BBBBBBBBB......
+.....BBBBBBBBB......
+FFFFFFFFFFFFFFFFFFFF
+
+== cocktail | 20 | Cocktail | twemoji:1f378
+a #662113
+b #ccd6dd
+c #ffffff
+d #5c913b
+e #8899a6
+--
+..............a.....
+.............aa.....
+......BBBBBBBaa.....
+BBBBBBBBBBBBaaBBBB..
+BBcccBBBBBddaBccccB.
+.EEBccccccccccBBEE..
+...EBBBBBBdddBBE....
+....EEBBBBaBBEE.....
+.....EEBBaBBEE......
+......EEEBBEE.......
+........EEE.........
+........EEE.........
+.........EE.........
+.........EE.........
+.........EE.........
+.........EE.........
+........EEE.........
+.......EEEEE........
+.....EEEEEEEEE......
+.....EEEEEEEEE......
+
+== ice-cream | 20 | Ice cream sundae | twemoji:1f368
+a #f4abba
+b #ffe8b6
+c #8a4b38
+d #55acee
+e #3b88c3
+--
+.......AAAAAA.......
+......AAAAAAAA......
+.....AAAAAAAAAA.....
+.....AAAAAAAAAAb....
+..CCCCCCAAAAbbbbbb..
+.CCCCCCCCCAbbbbbbbb.
+CCCCCCCCCCbbbbbbbbbb
+CCCCCCCCCCbbbbbbbbbb
+DCCCCCCCCCbbbbbbbbbb
+DDDDDCCCCCbbbbbDDDDD
+.DDDDDDDDDDDDDDDDDD.
+..eeeeeDDDDDDeeeeee.
+..DDDDeeeeeeeeeDDD..
+....DDDDDDDDDDDDD...
+.....DDDDDDDDDD.....
+.......DDDDDD.......
+.........DD.........
+.......DDDDDD.......
+.....DDDDDDDDDD.....
+.....DDDDDDDDDD.....
+
+== beers | 20 | Two beers | twemoji:1f37b
+a #e1e8ed
+b #fa743e
+c #ffac33
+d #f4900c
+e #eeeeee
+f #ffcc4d
+--
+....AAAAAAA....b....
+...AAAAAAAAA..B...B.
+...AAAAAAAAA.....b..
+CCCAAAAAAAAA........
+CC.ddddAddAA......BB
+C..CCCCCCCd.......B.
+C..CCCCCeeeeeeeee...
+C..CdCCdeeeeeeeee...
+C..CdCCdeeeeeeeee...
+CC.CdCCdeeeeeeeeeCCC
+CCCCdCCdCCCCCCCCC.CC
+CCCCdCCdCFFFFFFFF..C
+...CdCCdCFdFdFFdF..C
+...CCCCCCFdFdFFdF..C
+........FFdFdFFdF..C
+.........FdFdFFdF.CC
+.........FdFdFFdFCCC
+.........FdFdFFdFCC.
+.........FFFFFFFF...
+.........FFFFFFFF...
+
+== coconut | 20 | Coconut | twemoji:1f965
+a #603913
+b #f5f8fa
+c #8b5e3c
+d #99aab5
+e #a97c50
+--
+....AAAAAA..........
+...AAbbbbAAA........
+..CAbbbbbbbAAA......
+..CAbbDDDDbbbbA.....
+.CCAbbDDDDDDbbBA....
+.CCAAbDDDDDDDDbbA...
+CCCCAbbDDDDDDDDbba..
+CECCCAbDDDDDDDDDbbA.
+CECCCAbbDDDDDDDDDbA.
+CECCCAAbDDDDDDDDDbbA
+CCCCCCAbbDDDDDDDDbbA
+CCCCCCAAbbbDDDDDDbbA
+CCCCCCCCAAbDDDDDDbbA
+.CCCCCCCCAAbDDDDDbbA
+.CCCCCCCCCAAbbDDbbAA
+..CCCCCCCCCAAbbbbbA.
+..CCCCCCCCCCAAAAAA..
+...CCCCCCCECCCCCC...
+.....CCECCCCEECC....
+.......CCCCCC.......
+
+== pineapple | 20 | Pineapple | twemoji:1f34d
+a #5c913b
+b #ffcc4d
+c #ffac33
+--
+....................
+....AAAA............
+.....AAAA...........
+..AAAAAAA.A.........
+....AAAAAAAAA.......
+..AAAAAAAAAAA.......
+...AAAAAAAAA........
+...AAAAAAAAA........
+...AAAAAAAABB.......
+....AAAAABBBcBBB....
+.......BBBBBBBccB...
+.......BBBBcBBBBB...
+.......BBBBcBBcBBB..
+.......ccBBBBBBBcBB.
+.......BBBcBBBBBBBB.
+.......BBBBBBBBcBBB.
+........BcBBBBBcBBc.
+.........BBccBBBBB..
+..........BBBBcBBB..
+...........cBBBB....
+
+== poultry-leg | 20 | Drumstick | twemoji:1f357
+a #ffd983
+b #c1694f
+c #c9d3db
+--
+.aaaa...............
+aaaa................
+aaaaa...............
+.aaaaa..............
+....aaab............
+....aaBBBB..........
+.....BBBBBBBB.......
+.....BBBBBBBBBBB....
+......BBBBBBBBBBBb..
+.......BBBBBBBBBBBB.
+.......BBBBBBBBBBBB.
+........BBBBBBBBBBBB
+........BBBBBBBBBBBB
+........BBBBBBBBBBBB
+.........BBBBBBBBBBB
+.........BBBBBBBBBB.
+..........BBBBBBBBB.
+...........BBBBBBB..
+.............BBBB...
+CCCCCCCCCCCCCCCCCCCC
+
+== eggplant | 20 | Eggplant | twemoji:1f346
+a #77b255
+b #744eaa
+--
+.a..................
+.a..................
+.aaaa...............
+aaaaBB..............
+aBaBBBB.............
+BBBBBBBB............
+BBBBBBBB............
+.BBBBBBBBB..........
+.BBBBBBBBBB.........
+..BBBBBBBBBBB.......
+..BBBBBBBBBBBBBB....
+...BBBBBBBBBBBBBBB..
+....BBBBBBBBBBBBBBB.
+....BBBBBBBBBBBBBBB.
+.....BBBBBBBBBBBBBBB
+......BBBBBBBBBBBBBB
+.......BBBBBBBBBBBBB
+.........BBBBBBBBBBB
+..........BBBBBBBBB.
+............BBBBBB..
+
+== hamburger | 20 | Hamburger | twemoji:1f354
+a #d99e82
+b #ffe8b6
+c #dd2e44
+d #77b255
+e #ffcc4d
+f #662113
+--
+......AAAAAAAA......
+....AAAAAAAbAAAA....
+..AAAbAAAAAbAAAbAA..
+.AAAAAAAAAAAAAAbAAA.
+.AbbAAAAAbAAAAAAAAA.
+AAAAAAAAAAAAAAAAAbAA
+AAAAAAbAAAAAAAAAAAAA
+AAAAAAbAAAAAAbAAAAAA
+.AAAAAAAAAAAAAAAAAA.
+.ccAAAAAAAAAAAAAAcc.
+DDccccccccccccccccDD
+eDDDDccccccccccDDDDe
+eeeeDDDDDDDDDDDeeeee
+.FFFeeeeeDDeeeeeFFF.
+AFFFFFeeeeeeeFFFFFFA
+AAFFFFFFFeeFFFFFFFAA
+AAAAFFFFFFFFFFFFAAAA
+.AAAAAAAAAAAAAAAAAA.
+..AAAAAAAAAAAAAAAA..
+....AAAAAAAAAAAA....
+
+== custard | 20 | Caramel custard | twemoji:1f36e
+a #662113
+b #ffcc4d
+c #f1f2f2
+d #c1694f
+e #8a4b38
+f #939598
+--
+....................
+.......AAAAAA.......
+......AAAAAAAA......
+......AAAAAAAA......
+.....bAAAAAAAAb.....
+...CCbbAAAAAAbbCC...
+..CCCbbbbbbbbbbCCC..
+.CCdbbbbbbbbbbbbdCC.
+CCCdbbbbbbbbbbbbdCCC
+CCCdEbbbbbbbbbbEdCCC
+CCCdEbbbbbbbbbbEdCCC
+CCCddEEbbbbbbEEddCCC
+FCCCddEEEEEEEEddCCCF
+FCCCCCddddddddCCCCCF
+.FFCCCCCCCCCCCCCCFF.
+..FFCCCCCCCCCCCCFF..
+....FFFFCCCCFFFF....
+......FFFFFFFF......
+....................
+....................
+
+== stew | 20 | Stew | twemoji:1f372
+a #66757f
+b #77b255
+c #5c913b
+d #ffcc4d
+e #d99e82
+f #ffe8b6
+g #b27962
+h #292f33
+--
+....................
+.......ABBAAAAAAAA..
+...AAABBBBBCAAAAAAA.
+..ABBBBBBBBCdddAAAA.
+.ABBBBBBBBCCdddddAA.
+AABeeBBBBCCddFFFddAA
+AAeeeeeBCCddFFFFFddA
+AdeeeeeedddddFFFdddA
+AAdeeeeeeddddddddddA
+AAddGeeeeeeddFFdddAH
+AAAddGGGGGGGdddddAHH
+AAAAAAddGGGddddAAHH.
+.HAAAAAAAAAAAAAHHHH.
+.HHHHHHHHHHHHHHHHHH.
+.HHHHHHHHHHHHHHHHH..
+..HHHHHHHHHHHHHHHH..
+...HHHHHHHHHHHHHH...
+....HHHHHHHHHHHH....
+......HHHHHHHH......
+....................
+
+== corn | 20 | Corn | twemoji:1f33d
+a #5c913b
+b #77b255
+c #f7b82d
+d #f4900c
+--
+........AA..........
+.......AAA..........
+..BBB..AAA...cDccD..
+.BBBBBAAAAADDccDDD..
+...BBBAAADDDcDcDDD..
+...BBBBDcDDDccDDDD..
+....BBBcDDDcDDDDDD..
+...BBBBDDccDDDDDD...
+...BBBBDcDcDDDDDD...
+..BBBBBDccDDDDDDD...
+..BBBBBcDDDDDDDDAAA.
+.BBBBBDcDDDDDDDDAAAA
+.BBBBBDDDDDDDDDAAAA.
+.BBBBBDDDDBBBBBAAA..
+.BBBBDDBBBBBBBBBB...
+.BBBBBBBBBBBBBBBB...
+.BBBBBBBBBBBBBBBBB..
+BBBBBBBBBBB....BBB..
+BBBBBBBBBB......BB..
+.BB..BB.............
+
+== root-vegetable | 20 | Radish | twemoji:1fadc
+a #688f47
+b #77b255
+c #a6d388
+d #dd2e44
+e #ad2d36
+--
+...............AAAA.
+..............AAAAAA
+............AAAAAAAA
+.BBBBB.....AAAAAAAA.
+BBBBccc...AAAAAAAA..
+BBBBBBBBB.AAAAAAAA..
+BBBBBBBBB.AABAAAA...
+....BB..BBAAAAAA....
+....DDD.BBAAAAA.....
+..DDDDDDDBABAAAAA...
+.DDDDDDDDDBBBBBAAA..
+.DDDDDDDDDD..BBBAA..
+.DDDDDDDDDDD.BBBBA..
+.DDDDDDDDDDD..BBBA..
+.DDeDDeeDDDD..BBBAA.
+.DDeeDDeeDDD..BBAAA.
+..DDeeDDeeee.BBBAA..
+..DDDDDDDDD..BBAA...
+.DDDDDDDDD..BB......
+.DD.................
+
+== carrot | 20 | Carrot | twemoji:1f955
+a #77b255
+b #f4900c
+c #d67503
+--
+..............A...AA
+.............AA.AAAA
+.............AAAAAA.
+............BAAAAAA.
+..........BBBBBAAA..
+........CCBBBBBBAAAA
+.......BBCCBBBBBAAA.
+......BBBBBCBBBBA...
+.....BBBBBBBBBBB....
+.....CBBBBBBBBBB....
+....CCBBBBCBBBB.....
+...BBCCBBBCCBB......
+...BBBBCBBBCC.......
+..BBBBBBBBBB........
+.BBBBBBBBBB.........
+.BBBBCBBBB..........
+.BBBBCCBB...........
+BBBBBBC.............
+BBBBB...............
+BBB.................
+
+== shaved-ice | 20 | Shaved ice | twemoji:1f367
+a #f98097
+b #ea596e
+c #f9d2dc
+d #55acee
+e #3b88c3
+--
+........AAAa........
+......AAAAAAAA......
+.....AAAAAAAbAA.....
+...AAAbAAAAAAAAAA...
+..AAAAAAAAAAAAAAAA..
+..cccAAAAbbAAAAcccc.
+.cccccAAAAAAAcccccc.
+cccccccAAAAccccccccc
+cccccccccccccccccccc
+cccccccccccccccccccc
+dccccccccccccccccccc
+DDDccccccccccccccDDD
+DDDDDDDDDDDDDDDDDDDD
+.DDDDDDDDDDDDDDDDDD.
+..eeeeeeeDDeeeeeee..
+...DeeeeeeeeeeeeDD..
+...DDDDDDDDDDDDDD...
+....DDDDDDDDDDDD....
+.....DDDDDDDDDD.....
+......DDDDDDD.......
+
+== ramen | 20 | Ramen | twemoji:1f35c
+a #ffd983
+b #aa695b
+c #99aab5
+d #ffac33
+e #ccd6dd
+f #ea596e
+--
+.........A...BBBBBBB
+......BABABBBBBBBBBB
+......BA.AA.........
+......BABABBBBBBBBBB
+.......A.AA.........
+....CCCACACCCCC.....
+..CCCCdAdAdddCCCC...
+.CCddAAAAAAdddddCCC.
+CCddAAdddAAAAAAdddC.
+CdAddAAdAAAdddAAddC.
+CddAddAAAddAAddAddC.
+ECdAAdddddAdddAAddC.
+EECddAAAddAAAAAdCCE.
+.EECCCCdddddCCCCEfE.
+.ffEEEECCCCCEEEEff..
+.EfEffEEffEEfffEfE..
+..EEfEfffffEffffE...
+...EEffEEffEEEfE....
+....EEEEEEEEEEE.....
+......EEEEEEE.......
+
+== tea | 20 | Green tea | twemoji:1f375
+a #5c913b
+b #77b255
+c #a6d388
+d #e1e8ed
+e #66757f
+f #292f33
+--
+.......A............
+........A.AA........
+.....BBBABBAABB.....
+...BBBBBACCAABBBB...
+.BBBCCCAACCAACCCBBB.
+.BBCCCCACCCACCCCCBB.
+.BCCCCCACCAACCCCCCB.
+.BCCCCCAACAACCCCCCB.
+.BCCCCCCCCCACCCCCCB.
+.dBCCCCCCCCCCCCCCBd.
+.dddBBCCCCCCCCBBddd.
+.EddddBBBBBBBBddddE.
+EEddddddddddddddddEE
+EEEddddddddddddddEEE
+EEEdddddddddddddEEEE
+FEEEEddddddddddEEEEF
+.FEEEEddddddddEEEEF.
+..FFEEEEEEEEEEEEFF..
+...FFFFEEEEEEFFFF...
+......FFFFFFFF......
+
+== cherries | 20 | Cherries | twemoji:1f352
+a #77b255
+b #5c913b
+c #be1931
+--
+...A..BB............
+...ABBBBBBB.........
+...ABBBBBBBB........
+...AABBBBBBBB.......
+...AAABBBBBBBBB.....
+...AA.AA.BBBB.......
+....A..AA...........
+....A...A...........
+....A....A..........
+....A.....AA........
+....A......AA.......
+...CCCC.....ACCCC...
+.CCCCCCCC..CCCCCCCC.
+.CCCCCCCCCCCCCCCCCC.
+CCCCCCCCCCCCCCCCCCCC
+CCCCCCCCCCCCCCCCCCCC
+CCCCCCCCCCCCCCCCCCCC
+.CCCCCCCCCCCCCCCCCC.
+.CCCCCCCC..CCCCCCCC.
+...CCCCC....CCCCC...
+
+== banana | 20 | Banana | twemoji:1f34c
+a #ffe8b6
+b #ffd983
+c #ffcc4d
+d #c1694f
+e #3e721d
+f #a6d388
+--
+................AA..
+................AAA.
+...............AAAA.
+...............AAAb.
+...............AAAb.
+..............AAAbA.
+.....AAAAAA...AAAbA.
+....AAAAAAAAAAAAAbA.
+...AAAA...CCAAAAbb..
+...AA.....CCCAAbbA..
+...A......CCCAAAAA..
+........cbbbCCCAAAA.
+.......bbbbbCCCCAAAA
+.....CbbbbbCCCCCAAAA
+....bbbbbbCCCCC..AAA
+..CbbbbbCCCCC....AAA
+.CbbbCCCCCCC....AAAA
+DCCCCCCCCC.....AAAA.
+.CCCCCCC.....CAAAA..
+..........EFF.......
+
+== fried-egg | 20 | Fried egg | twemoji:1f373
+a #292f33
+b #66757f
+c #f5f8fa
+d #ffac33
+--
+.....AAAAAA.........
+....AAAAAAAAA.......
+..AAAbbCCbbbAA......
+..AAbCCCCCCbbAA.....
+.AAbCCCCCCCCbbAA....
+AAbbCCCCCCCCbbAA....
+AAbbCCCCCCCCbbbA....
+AAbbCCCCCCCbbbbAA...
+AAbCCCdddCCbbbbAA...
+AAbCCddddCCbbbbAA...
+AAbCCddddCCbbbbA....
+.AbCCCdddCCbbbAA....
+.AAbCCCCCCCbbbAA....
+..AAbCCCCCbbbaAA....
+...AAAbbbbbAAAAAAA..
+....AAAAAAAAAAAAAAA.
+.......AAA....AAAAAA
+..............AAAAAA
+...............AAAAA
+................AAA.
+
+== hotdog | 20 | Hot dog | twemoji:1f32d
+a #dd2e44
+b #d99e82
+c #ffcc4d
+d #f7bba6
+--
+AAA.BBBB............
+AAcADDBBB...........
+AAccADDDBB..........
+.AAcAADDDBB.........
+BBAccAADDDBB........
+BBDAcccADDDBB.......
+BBDDAAccADDDBB......
+.BBDDAAAcADDDBB.....
+.BBBDDAAcAADDDBB....
+..BBBDDAccAADDDBB...
+...BBBDDAccAADDDBB..
+....BBBDDAcccADDDBB.
+.....BBBDDAAAcADDDBB
+......BBBDDAAccADDBB
+.......BBBDDAAcAADDB
+........BBBDDAccAADB
+.........BBBDDAcccA.
+..........BBBDDAAccA
+...........BBBBBAAAA
+.............BBB.AAA
+
+== baby-bottle | 20 | Baby bottle | twemoji:1f37c
+a #ffac33
+b #55acee
+c #ccd6dd
+d #99aab5
+--
+.................AAA
+............BB..AAAA
+...........BBBAAAAAA
+........CCCBBBBAAAA.
+.......CCCCCBBBBAA..
+......CCCCCCCBBBBA..
+.....CCCddCCCCBBBB..
+....CCCddCCCCCCBBB..
+...CCCddCCCdCCCCBB..
+..CCCddCCCdCCCCCC...
+.CCCddCCCdCCCdCCC...
+CCCddCCCdCCCddCC....
+CCddCCCdCCCddCC.....
+CCCCCCdCCCddCC......
+.CCCCdCCCddCC.......
+..CCCCCCddCC........
+...CCCCddCC.........
+....CCCdCC..........
+.....CCCC...........
+......CC............
+
+== olive | 20 | Olives | twemoji:1fad2
+a #3e721d
+b #909b50
+c #c7cc62
+d #c1694f
+--
+.....A...B.......AAA
+....AA..ccB....AAAAA
+...AAAABBBB...AAAAA.
+...AAAABBBB..AAAAAA.
+...AAAABBBB..AAAA...
+..AAAA.BBBB.AAAA....
+..AAAA.BBB.AAA......
+..AAAA..D..A.BBB....
+...AAA..DDDDBBBccB..
+...AA...DD..BBBBBB..
+...AA..DDDDABBBBBB..
+...A..DD..AAABBBBB..
+.....DD....AAAABB...
+....DDD.B...AAAAA...
+...D...BBcB.AAAAAA..
+..d....BBBcB..AAAA..
+DD.....BBBBB....A...
+.D.....BBBBB........
+D.......BBBB........
+D...................
+
+== lollipop | 20 | Lollipop | twemoji:1f36d
+a #ffcc4d
+b #dd2e44
+c #f4900c
+d #ffac33
+--
+.....AaAABB.........
+...AABBBAAAB........
+..BBBBBBBBAAB.......
+.BBBccccccBAAB......
+.BBccBBABBcBAAB.....
+BBccBAAAAABcBAB.....
+BBcBAAcAAAAcBAB.....
+BccBAcAAAAAccABB....
+BcBAAcAcAAAccABB....
+BcBAAcAAAABcAAB.....
+BccBABcAAcccABB.....
+.BcBBAAcccAABBB.....
+..ccBBAAAAABBB......
+...ccBBBBBBBBDD.....
+....ccBBBBBB.DDD....
+.......cB.....DDD...
+...............DDD..
+................DDD.
+.................DDD
+..................DD
+
+== cake | 20 | Strawberry shortcake | twemoji:1f370
+a #dd2e44
+b #e1e8ed
+c #ffffff
+d #ffac33
+e #ffd983
+f #f1f2f2
+g #939598
+--
+.........AAB........
+........BAAABBB.....
+........AAAAcccBB...
+........AAAABccccB..
+.......BAAAABBBccB..
+.......BBAAABBBBBB..
+......BBBBBDDDDDB...
+.....BBDDeeeeeeeB...
+....FDeeeeeeeeeeB...
+..FFeeeeeeeeeDDDBF..
+.FFceeeeDDDeeeeeBFF.
+FFcccDeeeeeeeeeeBcFF
+FFcceeeeeeeeeeeDBcFF
+FFcceeeeeeDDDDBBccFF
+FFccceDDDBBBccccccFF
+GFFFcBBcccccccccFFFG
+.GFFFFccccccccFFFFG.
+..GGFFFFFFFFFFFFGG..
+...GGGGFFFFFFGGGG...
+......GGGGGGGG......
