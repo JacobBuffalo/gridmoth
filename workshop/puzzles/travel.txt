@@ -1,4 +1,332 @@
-# travel
+# Travel and places
+
+== sunrise | 15 | Sunset at sea | twemoji:1f305
+a #ffcc4d
+b #f4900c
+c #ffe8b6
+d #226699
+e #3b88c3
+--
+.AAAAAAAAAAAAA.
+AAAAAAAbAAAAAAA
+AAAAAbAbAbAAAAA
+AAAbAbbbbbAbAAA
+AAAAbcccccbAAAA
+AAbbcccccccbbAA
+AAAbcccccccbAAA
+AbbbcccccccbbAA
+AAAbcccccccbAAA
+DDDDDDDDDDDDDDD
+DDDDeDDeDDeDDDD
+DDDDDeeDeeDDDDD
+DDDDDDDDDDDDDDD
+DDeeeeeeeeeeeDD
+.DDDDDDDDDDDDD.
+
+== department-store | 15 | Department store | twemoji:1f3ec
+a #bcbec0
+b #ffe8b6
+c #dd2e44
+d #55acee
+e #f4abba
+f #ffffff
+g #58595b
+h #ffcc4d
+i #3b88c3
+--
+AAAAAAAA.......
+BBBBBBBB.CCCCCC
+BddddddB.CeffeC
+BBBBBBBB.CCCCCC
+BddddddB...GG..
+BddddddBAAAAAAA
+BBBBBBBBHHHHHHH
+BddddddBddddddH
+BBBBBBBBHHHHHHH
+BddddddBddddddH
+BddddddBddddddH
+BBBBBBBBHHHHHHH
+BddddddBddddddH
+BddIIIdBddIIIdH
+BdIIIIdBdIIIIdH
+
+== passport | 15 | Passport | drawn
+a #1f3f77
+b #f0c15a
+--
+..AAAAAAAAAAA..
+..AAAAAAAAAAA..
+..AAbbbbbbbAA..
+..AAAAAAAAAAA..
+..AAAAbbbAAAA..
+..AAbAAbAAbAA..
+..AAbbbbbbbAA..
+..AAbAAbAAbAA..
+..AAAAbbbAAAA..
+..AAAAAAAAAAA..
+..AAAAAAAAAAA..
+..AAAbbbbbAAA..
+..AAAAAAAAAAA..
+..AAAAbbbAAAA..
+..AAAAAAAAAAA..
+
+== suitcase | 15 | Suitcase | drawn
+a #5b3a22
+b #a9653a
+c #f0c15a
+--
+.....AAAAA.....
+.....A...A.....
+.....A...A.....
+.BBBBBBBBBBBBB.
+BBBcBBBBBBBcBBB
+BBBcBBBBBBBcBBB
+BBBcBBBBBBBcBBB
+BBBcBBcccBBcBBB
+BBBcBBcccBBcBBB
+BBBcBBBBBBBcBBB
+BBBcBBBBBBBcBBB
+BBBcBBBBBBBcBBB
+BBBcBBBBBBBcBBB
+.BBBBBBBBBBBBB.
+..AA.......AA..
+
+== sandcastle | 15 | Sandcastle | drawn
+a #39424e
+b #d64545
+c #e8c27a
+d #8a6a3a
+e #d1a155
+--
+.......ABB.....
+.......ABB.....
+.......A.......
+.....C.C.C.....
+.....CCCCC.....
+C.C..CCdCC..C.C
+CCC..CCdCC..CCC
+CCC..CCCCC..CCC
+CCCCCCCCCCCCCCC
+CdCCCCCCCCCCCdC
+CCCCCCdddCCCCCC
+CCCCCdddddCCCCC
+CCCCCdddddCCCCC
+EEEEEEEEEEEEEEE
+EE.EEEE.EEE.EEE
+
+== step-pyramid | 15 | Step pyramid | drawn
+a #c9a15e
+b #4a3520
+c #f4e2bd
+d #a8835a
+e #5c913b
+--
+....AAAAAAA....
+.....AbbbA.....
+.....AbbbA.....
+....AAAAAAA....
+...AAAcccAAA...
+...AAADDDAAA...
+..AAAAcccAAAA..
+..AAAADDDAAAA..
+.AAAAAcccAAAAA.
+.AAAAADDDAAAAA.
+AAAAAAcccAAAAAA
+AAAAAADDDAAAAAA
+AAAAAAcccAAAAAA
+EEEEEEEEEEEEEEE
+E.EE.EEEEE.EE.E
+
+== office | 15 | Office building | twemoji:1f3e2
+a #dac8b1
+b #55acee
+c #f1dcc1
+d #3b88c3
+e #66757f
+--
+......AAA......
+......AAA......
+......bbb......
+.AAAAAAAAAAAAA.
+CCCCCAAAAACCCCC
+CCCCCADADACCCCC
+CCCCbADADAbCCCC
+CbbCbADADAbCCbC
+CbbCbADADAbCCbC
+CbbCbADADAbCCbC
+CbbCbADADAbCCbC
+CbCCbADADAbCCbC
+CbCCbADADAbCCbC
+CCCCCAAAAACCCCC
+CEECEAEAEAECEEC
+
+== bridge-at-night | 15 | Bridge at night | twemoji:1f309
+a #004a77
+b #ffffff
+c #fe5011
+--
+.AAAAAAAAAAAAA.
+AbAAAAAAAAAAAAA
+AbAAAAAAAAAAAAA
+AAAAAAAcAAAAAAA
+AAAAAAcccAAAAAA
+AAAAAcccccAAAAA
+AAAAAcAcAcAAAAA
+AAAAcAAcAAcAAAA
+AAcccAAcAAcccAA
+AccAcAAcAAcAccA
+cAAAcAAcAAcAcAc
+ccccccccccccccc
+ccccccccccccccc
+AAAAAAAcAAAAAAA
+.AAAAAAcAAAAAA.
+
+== convenience-store | 15 | Corner store | twemoji:1f3ea
+a #dd2e44
+b #ffffff
+c #66757f
+d #292f33
+e #ccd6dd
+f #55acee
+g #3b88c3
+h #aab8c2
+i #f4abba
+j #a0041e
+--
+.AAAAAAAA......
+.AbbAAbbA......
+.AAbAbbbA......
+.AAbAbbbA......
+.AbbAAAbA......
+.AAAAAAAA......
+.CD....D.......
+CCCCCCCCCCDDDDD
+EfEEffEffEGHHGH
+EffEffEffEGHGGH
+EEEEEEEEEEHHHHH
+AAAibbiAAAjjjjj
+EfAGGGGfAEjjjjj
+EffGGGGffEGGGGH
+EffGGGGffEHHHHH
+
+== national-park | 15 | National park | twemoji:1f3de
+a #88c9f9
+b #f5f8fa
+c #292f33
+d #66757f
+e #226699
+f #3e721d
+g #5c913b
+h #55acee
+i #662113
+--
+AAAAAAAAAAAAAAA
+AAbbbAAAAAAAAAA
+AbbbbbAAAAAAACC
+AbbbbAAAAddACCC
+AAAAAAAdddCCeCC
+AAAffAAddCCCeCC
+AAAffAdddCCCeCC
+AAffffdddCCCeCC
+AAffffddCCCCeCC
+AAffffddCCCCeCC
+GffffffGHHGGGGG
+GGGiiGGGHHHGGGG
+GGGGGGGGHHHHGGG
+GGGGGHHHHHHHGGG
+GGGGHHHHHHHGGGG
+
+== city-sunrise | 15 | City sunrise | twemoji:1f307
+a #ffcc4d
+b #f4900c
+c #ffe8b6
+d #485359
+e #292f33
+--
+.AAAAAAAAAAAAA.
+AAAAAbAbAbAAAAA
+AAAbAbbbbbAbAAA
+AAAAbCCCCCbAAAA
+AAbbCCCCCCCbbAA
+AAAbCdddCCCbAAA
+AbbbddddCCCbbbA
+AAAbddddCCdddAA
+AAbbddddCCddAdA
+EEAAddddCCddddA
+EEAbdddEEEEEAdA
+EEEEEddEEEAEddA
+EEEAEddEEEEEddA
+EEEEEddEEEEEdEE
+.EEEEddEEEEEdE.
+
+== cityscape | 15 | City | twemoji:1f3d9
+a #88c9f9
+b #66757f
+c #292f33
+d #ffcc4d
+--
+.AAAAAAAAAAAAA.
+AAAAAAbAAAAAAAA
+AAAAAbbbAAAAAAA
+AAAAbbbbAAAAAAA
+AAAAbbbbAAbbbbA
+CCAAbbbbAAbbdbA
+CCAAbbbbAAbbbbA
+CCCAbbdCCCdCbbA
+CCCCCbbCCCCCbbA
+CCCCCbbCCdCCbbA
+CCCCCbbCCCCCbCC
+CCCCCbbCCCCCbCC
+CCCdCbbCCCCCbCC
+CCCCCbbCCCCCbCC
+.CCCCbbCCCCCbC.
+
+== post-office | 15 | Post office | twemoji:1f3e3
+a #66757f
+b #ccd6dd
+c #dd2e44
+d #aab8c2
+e #55acee
+f #3b88c3
+--
+......AAA......
+....AAAAAAA....
+...BBBBBBBBB...
+...BBcccccBB...
+...BBBcccBBB...
+...BBBcccBBB...
+...BBBBcBBBB...
+DAABBBBBBBBBAAD
+DeDBeeBeBeeBDeD
+DeDBeeBeBeeBeeD
+DDDBBBBBBBBBDDD
+DeDBeeBeBeeBeeD
+DDDBBBBBBBBBDDD
+DDDBBBBfBBBBDDD
+DDDBBBBfBBBBDDD
+
+== signpost | 15 | Signpost | drawn
+a #8a5a3b
+b #d64545
+c #ffffff
+d #3b88c3
+e #6da544
+--
+.......A.......
+..BBBBBBBBBB...
+..BccBccBccBB..
+..BBBBBBBBBBBB.
+..BBBBBBBBBBB..
+..BBBBBBBBBB...
+.......A.......
+...DDDDDDDDDDD.
+..DDDDDDDDDDDD.
+.DDccDccDccDDD.
+..DDDDDDDDDDDD.
+...DDDDDDDDDDD.
+.......A.......
+.......A.......
+EEEEEEEEEEEEEEE
 
 == circus-tent | 15 | Circus tent | twemoji:1f3aa
 a #55acee
@@ -24,6 +352,1451 @@ FFFFFgBBBgFFFFF
 FFFFggBBBggFFFF
 FFFFggBBBggFFFF
 FFFFFBBBBBgFFFF
+
+== volcano | 15 | Volcano | twemoji:1f30b
+a #ccd6dd
+b #aab8c2
+c #ffac33
+d #e95f28
+e #4b545d
+f #292f33
+--
+.....AA..AAA...
+..AABBBBABBBA..
+..AABBBBAAAA...
+.....AAAAc.....
+......cccc.....
+.....ddddd.....
+....cEEdEFF....
+....cEEdEcFd...
+..FFcEddEEFd...
+..FcEEdEEEcFd..
+.FFcEEdFEEEFFF.
+.FccEEdFEEEEFF.
+.FEEEEEFEEEEFFF
+FFEEEEFEEEEEFFF
+FFEEEEFEEEEEFFF
+
+== hospital | 15 | Hospital | twemoji:1f3e5
+a #99aab5
+b #e1e8ed
+c #dd2e44
+d #ccd6dd
+e #55acee
+f #3b88c3
+--
+...AAAAAAAAA...
+...BbbbbbbbB...
+...BbbbCbbbB...
+AAAbbbCbCbbbAAA
+DddbbbbCbbbbddD
+DEEbbbbbbbbbEED
+DEEbEEEEEEEbEED
+DEEbbbbbbbbbEED
+DEEbEEEEEEEbEED
+DddbEEEEEEEbddD
+DEEbbbbbbbbbEED
+DEEbEEEEEEEbEED
+DddbbbbbbbbbddD
+DddbbbFFFbbbddD
+DDDBBFFFFFBBDDD
+
+== factory | 15 | Factory | twemoji:1f3ed
+a #d1d3d4
+b #be1931
+c #e6e7e8
+d #a0041e
+e #c1694f
+f #aab8c2
+--
+...A...AA...A..
+...A...A....A..
+..BB...B...BB..
+..CC..CcC..CC..
+..BB..BbB..BB..
+..BB..BbB..BB..
+..CC..CcC..CC..
+.DddDDdddDDddD.
+EEEEEEEEEEEEEEE
+DdddddddddddddD
+DdffdddfdddffdD
+DdffdddfdddffdD
+DddfdddfdddfddD
+DdffdddfdddffdD
+DDDDDDDDDDDDDDD
+
+== barn | 15 | Barn | drawn
+a #5c6b78
+b #c0392b
+c #ffffff
+d #6da544
+--
+.....AAAAA.....
+...AABBBBBAA...
+..ABBBcccBBBA..
+.ABbbBcccBbbBA.
+.ABbbbBBBbbbBA.
+ABbbbbbbbbbbbBA
+.BBBBBBBBBBBBB.
+.BcccccccccccB.
+.BccBBcccBBccB.
+.BcBccBcBccBcB.
+.BcBccBcBccBcB.
+.BccBBcccBBccB.
+.BcBBBBcBBBBcB.
+DdDddddDddddDdD
+DDDDDDDDDDDDDDD
+
+== mosque | 15 | Mosque | twemoji:1f54c
+a #f4900c
+b #ffac33
+c #ffd983
+d #662113
+--
+..A............
+.AA............
+.AAB.....A.....
+.BBB....AAA....
+.BBB...AAAAAA..
+.CCC..AAAAAAA..
+.CCC.AAAAAAAAA.
+.CCC.AAAAAAAAA.
+.CCC.CAAAAAAAA.
+.CCCCCCCCCCCCCC
+.CCCCCCCCddCCCC
+.CCCCCCCdddCCCC
+.CCCCCdCdddCddC
+CCCCCCdCdddCddC
+CCCCCCdCdddCddC
+
+== mountain | 15 | Mountain | twemoji:26f0
+a #4b545d
+b #292f33
+c #5c903f
+--
+.......a.......
+......aaB......
+.....aaaB......
+.....aaaBB.....
+....aaaaaBB....
+....aaaaaaBB...
+...BaaaaaaBB...
+..BBaaBaaaBBB..
+.BBaaaaaaBaBB..
+.BBaaBaaaBaBBB.
+.BaAaBaaaBaBBBB
+.BaaaBaaaBaaBBB
+BaaaBBaaaBBBBBB
+BCCaCCaaCCCBBCB
+CCCCCCCCCCCCCCC
+
+== classical-building | 15 | Museum | twemoji:1f3db
+a #ccd6dd
+b #9aaab4
+c #292f33
+d #e1e8ed
+--
+......AAA......
+....AAAbAAA....
+..AAAbbbbbBAA..
+.AAaaaaaaaaaAA.
+.BBbbbbbbbbbBB.
+..BCCbbCbbCCB..
+..ACCaaCaaCCA..
+..ACCaaCaaCCA..
+..ACCaaCaaCCA..
+..ACCaaCaaCCA..
+..ACCaaCaaCCA..
+..ACCaaCaaCCA..
+.BBbbbbbbbbbBB.
+AAaaaaaaaaaaaAA
+DDDDDDDDDDDDDDD
+
+== church | 15 | Church | twemoji:26ea
+a #bcbec0
+b #dd2e44
+c #ffd983
+d #662113
+--
+......AA.......
+......AA.......
+...............
+......BB.......
+.....BBBB......
+....BCccCB.....
+.....CDDC......
+.....CBBC......
+....BBccBB.....
+..BBCccccCBB...
+BBCccccccccCBB.
+CcccccDDcccccC.
+CccDccDDccDccC.
+CccDDcDDcDDccC.
+CCCDDCDDCDDCCC.
+
+== roller-coaster | 15 | Roller coaster | twemoji:1f3a2
+a #aa8dd8
+b #f4900c
+c #1c6399
+d #3b94d9
+e #dd2e44
+f #e1e8ed
+g #ccd6dd
+h #a6d388
+i #8899a6
+j #ea596e
+--
+........AA.....
+.......BcDD.eee
+.......BDDFeeGe
+.......DDeeG.GG
+....HDDDeeGF.GI
+...jDDDeeG...GI
+...DDFeeGGIF.GI
+...DFeGG.G...GI
+...eeGGFFGIF.GI
+..eeGG...G...GI
+eeeGGGIFFGIF.GI
+EGG..G...G...GI
+GG.FGGIFFGIF.GI
+GG.F.G.F.GIF.GI
+GG...G...G...GI
+
+== statue-of-liberty | 15 | Statue of Liberty | twemoji:1f5fd
+a #88c9f9
+b #157569
+c #3fc9b9
+--
+.aBaaaaBaaaaBa.
+aaaBaaaBaaaBaaa
+aaaBBaBBBaBBaaa
+aaaaBBBBBBBaaaa
+BaaBBccBccBBaaB
+aBBBcBBBBBcBBBa
+aaBBBBcccBBBBaa
+BaBBBBBcBBBBBaa
+BBBBccBcBccBBBB
+BBBBcccBcccBBaa
+BBBBcccccccBBaa
+BcBBcccccccBBaa
+BccBBBBBBBBBBBa
+BBccBBBBBBBBBBa
+BBcBBBBBBBBBBa.
+
+== earth-asia | 15 | Asia and Australia | twemoji:1f30f
+a #88c9f9
+b #5c913b
+--
+.....AAAAA.....
+...bbbbAbAAA...
+..bbbbbbbbbAA..
+.bbbbbbbbbAAAA.
+.bbbbbbbbbAAAA.
+bbbbbbbbbAAAAAA
+bbbAbbbbbAAAAAA
+bAAAbAbbAAAAAAA
+bbAAAAAAAAAAAAA
+bAAAAAAAAAAAAAA
+.AAAAAAAbAAAAA.
+.AAAAAAbbbbAAA.
+..AAAAbbbbbAA..
+...AAAAAAbAA...
+.....AAAAA.....
+
+== ferris-wheel | 15 | Ferris wheel | twemoji:1f3a1
+a #cbb7ea
+b #aab8c2
+c #744eaa
+d #f4abba
+e #c6e5b3
+f #be1931
+g #5c913b
+h #ccd6dd
+i #553788
+j #bbddf5
+k #3b94d9
+l #8899a6
+--
+......AAA......
+....BBCCCBB....
+..dd...C...ee..
+..FFF..B..GGG..
+.BF..B...B..GB.
+.B..B.HIH.B..B.
+jjj.B.III.B.jjj
+kkk.B.III.B.kkk
+.kB..BlllB..Bk.
+..B.H.lBl.H.B..
+..ee.l...l.dd..
+..GGBlAAAlFFF..
+....llCCCll....
+....l..C..l....
+..IIII...IIII..
+
+== earth-africa | 15 | Africa and Europe | twemoji:1f30d
+a #88c9f9
+b #5c913b
+--
+.....AAAAA.....
+...AAAAbbbbb...
+..AAAAAAAbbbb..
+.AAAAbbbbabbbb.
+.AAAbbAAAbbbbb.
+AAAAAbAAAAbbbbb
+AAAAbbbbbbbbAAb
+AAAbbbbbbbAbAAA
+AAAbbbbbbbbAAAA
+AAAAAAAbbbbAAAA
+.AAAAAAbbbAAAA.
+.AAAAAAbbbAAAA.
+..AAAAAAbAAAA..
+...AAAAAAAAA...
+.....AAAAA.....
+
+== bellhop-bell | 15 | Hotel bell | twemoji:1f6ce
+a #ffac33
+b #f4900c
+c #c1694f
+--
+.......A.......
+......AAA......
+....AAAaAAA....
+...AAaaaaaAA...
+..AAaaaaaaaAA..
+..AaaaaaaaaaA..
+..AaaaaaaaaaA..
+..AaaaaaaaaaA..
+.AAaaaaaaaaaAA.
+.AAAAAAaAAAAAA.
+......BbB......
+.CCCCCCcCCCCCC.
+CCcccccccccccCC
+CCCCCCCCCCCCCCC
+...............
+
+== lighthouse | 15 | Lighthouse | drawn
+a #39424e
+b #d64545
+c #ffd166
+d #fff6d6
+e #ffffff
+f #8a7a66
+g #3b88c3
+--
+.......A.......
+......BbB......
+CCC..BBBBB..CCC
+.CcC.AdddA.CcC.
+CCC..AdddA..CCC
+....AaAAAaA....
+.....BBBBB.....
+.....AeeeA.....
+....BBBBBBB....
+....AeeeeeA....
+....BBBBBBB....
+....AeeeeeA....
+...BbBBBBBbB...
+.FFfffffffffFF.
+GGGGGGGGGGGGGGG
+
+== beach-with-umbrella | 15 | Beach | twemoji:1f3d6
+a #66757f
+b #dd2e44
+c #ffe8b6
+d #f4900c
+e #3b88c3
+f #ffac33
+g #88c9f9
+--
+.........AA....
+.....BBCCBBC...
+....BBccBbBcCB.
+....BcccBbBccB.
+....BCCBbbBcccB
+........BbBCccB
+........AA..CCB
+........A......
+........A......
+........A......
+....DDDDADDD...
+.EEDDddffddDDD.
+EeeggDddddDggEE
+EEEeeEEEEEEeEEE
+...EEEEEEEEE...
+
+== log-cabin | 15 | Log cabin | drawn
+a #a5372d
+b #b9c4cc
+c #6b6b6b
+d #a8683a
+e #ffe08a
+f #4a2f20
+g #6b3e26
+h #6da544
+--
+.......A...BB..
+......AAA..CC..
+.....AAaAA.CC..
+....AAaaaAACC..
+...AAaaaaaaaC..
+..AAaaaaaaaaA..
+.AAaaaaaaaaaAA.
+.DdddddddddddD.
+.DeedddddFFddD.
+.DeedddddFFddD.
+.DdddddddFFddD.
+.GGGGGGGdFFdGG.
+.DdddddddFFddD.
+HHHHhhHHHhhHHHH
+HH.HHHH.HHHH.HH
+
+== campfire | 15 | Campfire | drawn
+a #f0801f
+b #ffc533
+c #fff0b8
+d #7a4a2b
+--
+.......A.......
+......AA.......
+......AAA......
+....A.AaAA.....
+....AAAaaAA....
+...AAabaaaAA...
+...AabbbaaaA...
+...AabBBbaaA...
+...ABBccBbAA...
+....ABccBAA....
+D...AABBAA...DD
+DDD..DDDD..DDDD
+..DDDDDDDDDDD..
+.DDDDD...DDDDD.
+DDDD.......DDDD
+
+== shinto-shrine | 15 | Torii gate | twemoji:26e9
+a #292f33
+b #dd2e44
+--
+AAA.........AAA
+AaaAAAAAAAAAaaA
+BbbbbaaaaabbbbB
+.BbbBBBbBBBbbB.
+..BB...B...BB..
+..BB..BbB..BB..
+BBbbBBBBBBBbbBB
+..BB.......BB..
+..BB.......BB..
+..BB.......BB..
+..BB.......BB..
+..BB.......BB..
+..BB.......BB..
+..AA.......AA..
+.AAA.......AAA.
+
+== european-castle | 15 | Castle | twemoji:1f3f0
+a #226699
+b #ccd6dd
+c #aab8c2
+d #66757f
+e #f2f9ff
+f #8899a6
+--
+.A...........A.
+.A...........A.
+.AA.........AA.
+AAA.........AAA
+BbbAAAAAAAAAbbB
+CccAaaaaaaaAccC
+CDcAAAaaaAAAcDC
+CccbbbAAAbbbccC
+CDcbbbeeebbbcDC
+CccbbeeeeebbccC
+CccbbbeDebbbccC
+CccbbbeDebbbccC
+CccbbbeDebbbccC
+CccbbFFdFFbbccC
+.CCBBFFFFFBBCC.
+
+== bank | 15 | Bank | twemoji:1f3e6
+a #66757f
+b #ccd6dd
+c #aab8c2
+d #8899a6
+e #292f33
+f #e1e8ed
+g #f5f8fa
+--
+.......A.......
+.....AABAA.....
+...AABbbbBAA...
+..ABbbbbbbbBA..
+CCCcccccccccCCC
+CbbbbbbbbbbbbbC
+BbbbbbbbbbbbbbB
+CCcccccccccccCC
+.DDADAAAAADADD.
+.BbAbAaaaAbAbB.
+.BbAbAEEEAbAbB.
+.BbAbAEeEAbAbB.
+.BbAbAEEEAbAbB.
+.CccCfffffCccC.
+BBBBGGGGGGGBBBB
+
+== binoculars | 15 | Binoculars | drawn
+a #39424e
+b #8fa0af
+c #9fd4f0
+--
+..AAA.....AAA..
+..AaA.....AaA..
+.AaaaA.A.AaaaA.
+.AAaaaAaAaaaAA.
+.AbAaaaaaaaAbA.
+.AbAaaAaAaaAbA.
+.AbAaA.A.AaAbA.
+AaAaaA.A.AaaAaA
+AAaaaaA.AaaaaAA
+AbAaaaA.AaaaAbA
+AbAaaaA.AaaaAbA
+AAAAAAA.AAAAAAA
+AcccccA.AcccccA
+AcccccA.AcccccA
+.AAAAA...AAAAA.
+
+== house | 15 | House | twemoji:1f3e0
+a #66757f
+b #ffe8b6
+c #a0041e
+d #55acee
+e #ffcc4d
+f #c1694f
+g #5c913b
+--
+.......A.......
+......ABA......
+..CC.ABbBA.....
+..CCABbbbBA....
+..CabbbbbaBA...
+.AAbbbbbabbBAA.
+.AbbbbbabbbbbA.
+.BbbDDbebbDDbB.
+.BbbDbbebbDDbB.
+.BbbbbbebbbbbB.
+.BbbbbbebbbbbB.
+.BbbFFbebbDDbB.
+.BbbFFbebbDDbB.
+.BbbFFbebbbbbB.
+GGGGGGGGGGGGGGG
+
+== igloo | 15 | Igloo | drawn
+a #ffd166
+b #8ec5e8
+c #eaf6fd
+d #2b3a67
+e #cfe3f2
+--
+.A...........A.
+....AA.........
+.....BBBBB.....
+...BBBbcbBBB...
+..BBbcbbbcbBB..
+.BBbbbbcbbbbBB.
+.BbcbbbbbbbcbB.
+BBbbbcbbbcbbbBB
+BbcbbbDDDbbbcbB
+BbbbcDdddDcbbbB
+BcbbbDdddDbbbcB
+BbbbbDdddDbbbbB
+BbbcbDDDDDbcbbB
+EEeEEEeeeEEEeEE
+.EEE.EEEEE.EEE.
+
+== building-construction | 15 | Tower crane | twemoji:1f3d7
+a #bd2032
+b #4b545d
+c #cdd7df
+d #f19020
+e #66757f
+--
+....A..........
+...A...........
+..AaA..........
+.AaabCAAAAAAAA.
+.AaAbaAAAAAAAAA
+..AaaA.........
+..AAAA.........
+..A..A.........
+..AAAA.....D...
+..A..AA....EE..
+.AaAAaA..EEEEEE
+.AAAAAA........
+.A....A........
+.A....A........
+AAAAAAAA.......
+
+== derelict-house-building | 15 | Old house | twemoji:1f3da
+a #292f33
+b #d99e82
+c #662113
+d #c1694f
+e #bcbec0
+--
+.......A.......
+......ABA......
+..C..ABbBA.....
+..CCABbbbC.....
+..CAbbbbCCCA...
+.AAbbbbbCCcCAA.
+.AbbbbbbbbCCbA.
+.BbbCCbbbCCbbB.
+.BBbDbbbbCbbbB.
+..BbbbbbbbbbbB.
+.BBbbbbbbbbbbB.
+.BbCDCbbbCCDbB.
+.BbCcCbbbbDDbB.
+.BbbDDbbbbbbbB.
+EEEEEEEEEEEEEEE
+
+== hut | 15 | Hut | twemoji:1f6d6
+a #ffd983
+b #c1694f
+c #d99e82
+d #662113
+--
+.......A.......
+......AA.......
+.....AAAAA.....
+....AAaaaAA....
+...AAaaaaaAA...
+..AAaaaaaaaAA..
+..AaaaaaaaaaA..
+.AAaaaaaaaaaAA.
+AAAaaaaaaaaaaAA
+.BBBBBBBBBaBBB.
+.BcccccccccccB.
+.BccccDDDccccB.
+.BccccDdDccccB.
+.BccccDdDccccB.
+.BCCCCDDDCCCCB.
+
+== windmill | 15 | Windmill | drawn
+a #a8683a
+b #d64545
+c #39424e
+d #fdf3e0
+e #5e3719
+f #6da544
+--
+AA...........AA
+AAA.........AAA
+.AAA.......AAA.
+..AAA.BBB.AAA..
+...AAABbBAAA...
+....AaCCCaA....
+....AaCCCaA....
+...AAAdddAAA...
+..AAADdddDAAA..
+.AAA.DdddD.AAA.
+AAA.CDdddDC.AAA
+AA..CddEddC..AA
+....CdEeEdC....
+....CdEEEdC....
+FFFFFFFFFFFFFFF
+
+== phone-booth | 20 | Phone booth | drawn
+a #c8372d
+b #fff6e0
+c #39424e
+d #cfe8fa
+--
+....AAAAAAAAAAAA....
+...AAAAAAAAAAAAAA...
+...AbCbCbCCbCbCbA...
+...AAAAAAAAAAAAAA...
+...AAddAddddAddAA...
+...AAddAddddAddAA...
+...AAAAAAAAAAAAAA...
+...AAddAddddAddAA...
+...AAddAddddAddAA...
+...AAAAAAAAAAAAAA...
+...AAddAddddAddAA...
+...AAddAddddAddAA...
+...AAAAAAAAAAAAAA...
+...AAddAddddAddAA...
+...AAddAddddAddAA...
+...AAAAAAAAAAAAAA...
+...AAAAAAAAAAAAAA...
+...AAAAAAAAAAAAAA...
+..CCCCCCCCCCCCCCCC..
+..CCCCCCCCCCCCCCCC..
+
+== sunrise-over-mountains | 20 | Mountain sunrise | twemoji:1f304
+a #ffcc4d
+b #f4900c
+c #ffe8b6
+d #5c913b
+e #3e721d
+--
+.AAAAAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAbbAAAAAAAAA
+AAAAAAAbAbbAbAAAAAAA
+AAAAbAAbbbbbbAAbAAAA
+AAAAAbbccccccbbAAAAA
+AAAAAbccccccccbAAAAA
+AAAbbccccccccccbbAAA
+AAAAbccccccccccbAAAA
+AAbbbccccccccccbbbAA
+AAbbbcccccccDDDDbAAA
+AAAAbccccccDDDDDDAAA
+AAAbbcccccDDDDDDDDAA
+AAAEEEEccDDDDDDDDDDA
+AAEEEEEEDDDDDDDDDDDA
+AEEEEEEEEDDDDDDDDDDD
+EEEEEEEEEEDDDDDDDDDD
+EEEEEEEEEEDDDDDDDDDD
+EEEEEEEEEEEDDDDDDDDD
+.EEEEEEEEEEEDDDDDDD.
+
+== totem-pole | 20 | Totem pole | drawn
+a #c0392b
+b #fff6e0
+c #2f3640
+d #3b88c3
+e #f0b429
+f #3f8f7a
+g #8a5a3b
+h #a8835a
+--
+......AAAAAAAA......
+......AbbAAbbA......
+......AbCAACbA......
+DDDDDDAAAEEAAADDDDDD
+.DDDDDAAEEEEAADDDDD.
+..DbDbAAEEEEAAbDbD..
+...DbDAAAEEAAADbD...
+......AAAAAAAA......
+......FFFFFFFF......
+......FbbFFbbF......
+......FbCFFCbF......
+......FFFFFFFF......
+......FbbbbbbF......
+......FCbCCbCF......
+......FFFFFFFF......
+......GGGGGGGG......
+......GbCGGCbG......
+......GGGGGGGG......
+......GGbbbbGG......
+HHHHHHHHHHHHHHHHHHHH
+
+== european-post-office | 20 | Town hall | twemoji:1f3e4
+a #d99e82
+b #edbb9f
+c #ffe8b6
+d #c1694f
+e #be1931
+f #ffac33
+g #aab8c2
+h #ccd6dd
+--
+.........AA.........
+........AAAA........
+........BBBB........
+........BBBB........
+.......ABBBBA.......
+......BBBBBBBB......
+......BBBBBBBB......
+AAAAAAAAAAAAAAAAAAAA
+cccccccccccccccccccc
+DDDDDDDDDDDDDDDDDDDD
+EEEEEEEEEEEEEEEEEEEE
+EEEEEEEEfEfEEEEEEEEE
+EEEEEEEffEEffEEEEEEE
+EEEEEEEEfEfEEEEEEEEE
+EEEEEEEEEEEEEEEEEEEE
+EEEggEEEEhhEEEEggEEE
+EEggggEEhhhhEEggggEE
+EEggggEEhhhhEEggggEE
+EEggggEEhhhhEEggggEE
+EEEEEEEEhhhhEEEEEEEE
+
+== taj-mahal | 20 | Taj Mahal | drawn
+a #c3cfe0
+b #5c6b86
+c #3b9bbf
+--
+.........AA.........
+.........AA.........
+........AAAA........
+.......AAAAAA.......
+......AAAAAAAA......
+.A....AAAAAAAA....A.
+.A....AAAAAAAA....A.
+AAA.A..AAAAAA..A.AAA
+.A.AAA.AAAAAA.AAA.A.
+.A.AAAAAAAAAAAAAA.A.
+AAAAAAAAbbbbAAAAAAAA
+.A.AbbAbbbbbbAbbA.A.
+.A.AbbAbbbbbbAbbA.A.
+.A.AAAAbbbbbbAAAA.A.
+.A.AbbAbbbbbbAbbA.A.
+.A.AbbAbbbbbbAbbA.A.
+AAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAA
+CCCCCCCCCCCCCCCCCCCC
+CC.CCC.CCCCCC.CCC.CC
+
+== motorway | 20 | Highway | twemoji:1f6e3
+a #88c9f9
+b #f5f8fa
+c #66757f
+d #5c913b
+e #a6d488
+f #77b255
+g #d99e82
+h #808285
+i #58595b
+--
+.AAAAAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAbbbbAA
+AAAAAAAAAAAAAbbbbbbA
+AAAAAAAAAAAAbbbbbbbA
+AAAAAAAAAAAAAbbbbbAA
+AAAAcAddddddddAcAAAA
+AAAAcddEddddEddcAAAA
+AAAAcddddddddddcAAAA
+AAAAcddddddddddcAAAA
+AAAAcAAAAAAAAAAcAAAA
+AAAAcAAAAAAAAAAcAAAA
+FFFFcFFGHHHHGFFcFFFF
+FFFFFFGiHHHHiGFFFFFF
+FFFFFGiHHHHHHiGFFFFF
+FFFFFGiHHHHHHiGFFFFF
+FFFFGiHHHHHHHHiGFFFF
+FFFGiiHHHHHHHHiiGFFF
+FFFGiHHHHHHHHHHiGFFF
+FFGiiHHHHHHHHHHiiGFF
+.GGiHHHHHHHHHHHHiGG.
+
+== school | 20 | School | twemoji:1f3eb
+a #808285
+b #ffe8b6
+c #a7a9ac
+d #a0041e
+e #e6e7e8
+f #6d6e71
+g #ffcc4d
+h #3b88c3
+i #55acee
+j #226699
+--
+..AAAAAAAAAAA.......
+..BBBBBBBBBBB.......
+..BBBccDccBBB.......
+..BBBceDeccBB.......
+..BBcceDDDcBB.......
+..BBcceeDDcBB.......
+..BBBceeeccBB.......
+FFBBBcccccBBBFFFFFFF
+GGBBBBBBBBBBBGGGGGGG
+GGBBBBBBBBBBBGGGGGGG
+GhBiiiBiiBiiBhhhGhhG
+GhBiiiBiiBiiBhhhGhhG
+GGBBBBBBBBBBBGGGGGGG
+GhBBiBBiiBiiBhhGGhhG
+GhBiiiBiiBiiBhhhGhhG
+GGBBiBBiBBiiBhhGGhGG
+GGBBBBBBBBBBBGGGGGGG
+GhBiiiBjjBiiBhhhGhhG
+GhBiiBBjjBiiBhhGGhhG
+GGBBBBBjjBBBBGGGGGGG
+
+== tent | 20 | Tent | twemoji:26fa
+a #f5b82e
+b #b9cbdb
+c #ffcc4d
+d #f4900c
+e #ffe8b6
+f #292f33
+g #ffac33
+h #6da544
+--
+.AA.................
+AAAA..........BB....
+AAAA.........BBBBBB.
+.AA.........BBBBBBB.
+....................
+.....CDDDDDDDDD.....
+....CCCDDDDDDDDD....
+....CCCDDDDDDDDD....
+....CeCDDDDDDDDD....
+...CCFCCDDDDDDDDD...
+...CeFeCDDDDDDDDD...
+..CCeFeCDDDDDDDDDD..
+..CCeFeCCDDDDDDDDD..
+..CeeFeeCDDDDDDDDD..
+.CCeFFeeCCDDDDDDDDD.
+.CCeFFFeCCDDDDDDDDD.
+CCeeFFFeeCDDDDDDDDD.
+CCeeFFFeeCCDDDDDDDDD
+CCGeFFFeGCCDDDDDDDDD
+HHHHHHHHHHHHHHHHHHHH
+
+== night-with-stars | 20 | City at night | twemoji:1f303
+a #226699
+b #ffffff
+c #3f484c
+d #ffcc4d
+e #292f33
+--
+.AAAAAAAAAAAAAAAAAA.
+AAbAAAAAAAAAAAAAAbAA
+AbAAAAAcccAAbAAAAAAA
+AbbAAAcccccAAAAAAAAA
+AAbAAAcccccAAAAAAAAA
+AAAAAAcccdcAAAAAAAAA
+AAAAAAcccccAAcccccAA
+EEEAAAcccdcAAcccdcAA
+EEEAAAcccccAAcccccAA
+EEEAAAccdccAAcccdcAA
+EEEAAAccdcEEEEEEccAA
+EEEEAAccccEEEdEEccAA
+EEEEEEEcccEEEEEEccAA
+EEEEddEcccEEdEEEccAA
+EEEEEEEcccEEEEEEcEEE
+EEEddEEcccEEEEEEcEEE
+EEEEEEEcccEEEEEEcEEE
+EEEEddEcccEdEEEEcEEE
+EEEEEEEcccEEEEEEcEEE
+.EEEEEEcccEEEEEEcEE.
+
+== wedding | 20 | Wedding chapel | twemoji:1f492
+a #bcbec0
+b #dd2e44
+c #f4abba
+d #662113
+--
+.........AA.........
+........AAAA........
+BBBBBB...AA...BBBBBB
+BBBBBB...AA...BBBBBB
+BBBBB....AA....BBBBB
+.BBBB...BBBB...BBBB.
+.......BBCCBB.......
+.......BCddCB.......
+.......CCddCC.......
+.......CCddCC.......
+.......CBBBBC.......
+......BBCCCCBB......
+....BBBCCCCCCBBB....
+..BBBCCCCCCCCCCBBB..
+.BBCCCCCCCCCCCCCCBB.
+..CCCCCCCddCCCCCCC..
+..CCCddCCddCCddCCC..
+..CCCddCCddCCddCCC..
+..CCCddCCddCCddCCC..
+..CCCddCCddCCddCCC..
+
+== hotel | 20 | Hotel | twemoji:1f3e8
+a #c1694f
+b #ffe8b6
+c #55acee
+d #ffcc4d
+e #3b88c3
+--
+..........AAAAAAAAA.
+.........AAAAAAAAAAA
+.........BBBBBBBBBBB
+.........BBBBBBBBBBB
+.AAAAAAAABccBcccBccB
+AAAAAAAAABccBcccBccB
+DDDDDDDDDBBBBBBBBBBB
+DDeDDDDDDBccBBcBBcBB
+DDeDDeeDDBccBcccBccB
+DDeeDeeDDBccBBcBBccB
+DDeeeeeDDBBBBBBBBBBB
+DDeDDeeDDBccBcccBccB
+DDeDDeeDDBccBcccBccB
+DDDDDDDDDBBBBBBBBBBB
+DcccDcccDBccBBcBBccB
+DcccDcccDBccBcccBccB
+DDcDDccDDBccBBcBBcBB
+DDDDDDDDDBBBBBBBBBBB
+DcccccccDBBBeeeeeBBB
+DcccccccDBBBeeeeeBBB
+
+== foggy | 20 | Foggy bridge | twemoji:1f301
+a #88c9f9
+b #e1e8ed
+c #fe5011
+d #ccd6dd
+e #f5f8fa
+--
+.AAAAAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAA
+bbbAAAbbbbbAAAAAAAAA
+bbbbbbbbbccbbbAAAAAA
+bDDDDbbbbccbbbbbbbbb
+DDDDDDbbccccbbbbbbbb
+DDDDDDDccccccbbbbDDb
+DDDDDDcCDccDccbbDDDD
+DDDDDccDDccDDccDDDDD
+DDDDcccDDccDDcccDDDD
+DDDccccDDccbbccccDbb
+DcccDDcDbccbbcbbcccb
+cEEEDccbbEEEbcbbbDDD
+EEEEEbcbEEEEEEEDDDDD
+EEEEEEEEEEDDDEDDDDDD
+EEDDDDEEEEDDDDDDDDDD
+DDDDDDDDDDDDDDDDDDDD
+DDDDDDDDDDDDDDDDDDDD
+.DDDDDDDDDDDDDDDDDD.
+
+== pyramids | 20 | Pyramids | drawn
+a #ffc533
+b #d9a94e
+c #f4dfa8
+d #c98f3a
+e #fbe9c2
+f #8a5a3b
+--
+...............AAA..
+..............AAAAA.
+........B.....AAAAA.
+.......BBc.....AAA..
+......BBBcc.........
+.....BBBBccc........
+....BBBBBcccc...B...
+...BBBBBBccccc.BBc..
+..BBBBBBBcccccBBBcc.
+.BBBBBBBBccccBBBBccc
+BBBBBBBBBcccBBBBBccc
+DDDDDDDDDDDDDDDDDDDD
+DDDDDDDDDDDDDDDDDDDD
+eFFeeeeeeFFeeFFFeeee
+FFFeeeeeFFFFeFFFFeee
+eeFFeeFFFFFFFFFFFFee
+eeeFFFFFFFFFFFFFFFFe
+eeeeeeFFFeeeeeFFFFee
+eeeeeeFeFeeeeeFeFeee
+DDDDDDDDDDDDDDDDDDDD
+
+== stonehenge | 20 | Stonehenge | drawn
+a #ffc533
+b #8a96a3
+c #6da544
+--
+..............AAA...
+.............AAAAA..
+.............AAAAA..
+..............AAA...
+..BBBBBBBBBBBBB.....
+..BBBBBBBBBBBBB.....
+..BBB...BBB..BB.BBB.
+..BBB...BBB..BB.BBB.
+..BBB...BBB..BB.BBBB
+B.BBB...BBB..BB.BBBB
+B.BBB...BBB..BB.BBBB
+B.BBBBB.BBB..BB.BBBB
+B.BBBBB.BBB..BB.BBBB
+BBBBBBB.BBB..BB.BBBB
+CCCCCCCCCCCCCCCCCCCC
+CCCCCCCCCCCCCCCCCCCC
+CC.CCCCC.CCCC.CCCCCC
+CCCCCCCCCCCCCCCCCCCC
+CCCCC.CCCCCCC.CCCC.C
+CCCCCCCCCCCCCCCCCCCC
+
+== globe-with-meridians | 20 | Globe | twemoji:1f310
+a #3b88c3
+--
+.......AAAAAA.......
+.....AAA.AA.AAA.....
+...AAAA..AA..AAAA...
+..AA.A...AA...A.AA..
+..AAAAAAAAAAAAAAAA..
+.AAAAAAAAAAAAAAAAAA.
+.A..A....AA....A..A.
+AA..A....AA....A..AA
+A..AA....AA....AA..A
+AAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAA
+A..AA....AA....AA..A
+AA..A....AA....A..AA
+.A..A....AA....A..A.
+.AAAAAAAAAAAAAAAAAA.
+..AAAAAAAAAAAAAAAA..
+..AA.A...AA...A.AA..
+...AAAA..AA..AAAA...
+.....AAA.AAAAAA.....
+.......AAAAAA.......
+
+== tokyo-tower | 20 | Tokyo Tower | twemoji:1f5fc
+a #dd2e44
+b #e1e8ed
+c #b9cbdb
+d #cdd6dd
+e #be1931
+f #8a96a3
+--
+.........A..........
+........AAA.........
+........bbb.........
+..CC....DDD.........
+CCCCC...AAA.........
+........AAA.........
+........DDD......CC.
+........DDD....CCCCC
+.......AAAAA........
+......DDDDDDD.......
+......DDDDDDD.......
+......DDDDDDD.......
+......AAAAAAA.......
+.....AAAAAAAA.......
+.....AA.EE..AA......
+....AA..EEE..AA.....
+...AAAAAAAAAAAAA....
+..AAAAAAAEAAAAAAA...
+.AAAA...EE....AAAA..
+FFFFFFFFFFFFFFFFFFFF
+
+== snow-capped-mountain | 20 | Snowy mountain | twemoji:1f3d4
+a #f1f1f1
+b #a8b6c0
+c #4b545d
+d #292f33
+e #ffffff
+f #5c903f
+--
+....................
+.........aB.........
+........aaaB........
+.......aaaaBB.......
+......CCCCCDDD......
+......CCCCCDDDB.....
+......CCCCDaDDDB....
+.....DCCCDaaaDDB....
+....DeCCeDCCCDDD....
+...DDeCCDCCCCDDDD...
+..DDDeCCDCCCCaDDD...
+..DDeCCCDCCCDaaDD...
+.DDDeCCDDCCCDCCDDDB.
+.DDeCCCDCCCCDCCDDDB.
+.DDCCCeDCCCCDCCDDDD.
+.DCCCCDDCCCCDCCDDDDD
+.DCCCCDDCCCCCDCDDDDD
+DCCCCDDDCCCCFFDDDDDD
+DFFFFFFFFFFFFFFFFFFD
+FFFFFFFFFFFFFFFFFFFF
+
+== clock-tower | 20 | Clock tower | drawn
+a #c9a15e
+b #4f7a6a
+c #ffe08a
+d #fffdf0
+e #39424e
+f #8a96a3
+--
+.........AA.........
+.........AA.........
+........AAAA........
+........AAAA........
+.......BBBBBB.......
+......BBBBBBBB......
+.....BBcBBBBcBB.....
+.....BBBBBBBBBB.....
+....AAAAAAAAAAAA....
+....AAddddddddAA....
+....AddddEEddddA....
+....AddddEEddddA....
+....AddddddddddA....
+....AAddddddddAA....
+....AAAAAAAAAAAA....
+.....AcAcAAcAcA.....
+.....AcAcAAcAcA.....
+.....AcAcAAcAcA.....
+....AAAAAAAAAAAA....
+FFFFFFFFFFFFFFFFFFFF
+
+== mount-fuji | 20 | Mount Fuji | twemoji:1f5fb
+a #e1e8ed
+b #ccd6dd
+c #aab8c2
+d #4b545d
+e #292f33
+--
+....................
+........aaBB........
+........aaBBB.......
+.......aaaaBB.......
+......CaCaaCBB......
+.....caaaaCaBBB.....
+.....aaCaaCaCBB.....
+....caaaaaCaCBBB....
+...CaaaaaaaaCCBBB...
+..DDEEaEEaaDaCEEEEE.
+DDDEEDEEDDDDDDEEEEEE
+DDDEDDEDDDDEDDDEEEEE
+DDEEDDEDDDDEEDDDEEEE
+DEEDDDEDDEDDEDDDEEEE
+DEEDDEDDDDDDDDDDEDEE
+EEDDDDDDDDDDDDDDEDEE
+EEDDDDDDDDDDDDDEEDEE
+EEDDDDDDDDDDDDDEEDEE
+....................
+....................
+
+== barber | 20 | Barber pole | twemoji:1f488
+a #ccd6dd
+b #99aab5
+c #ffffff
+d #dd2e44
+e #55acee
+f #8a96a3
+--
+.......AAAAAA.......
+......AAAAAAAA......
+......AAAAAAAA......
+......AAAAAAAA......
+....BBBBBBBBBBBB....
+....BBBBBBBBBBBB....
+.....ccccDDDDDD.....
+.....cccccccDDD.....
+.....EEEccccccD.....
+.....EEEEEccccc.....
+.....ccEEEEEEcc.....
+.....ccccEEEEEE.....
+.....DccccccEEE.....
+.....DDDccccccE.....
+.....DDDDDDcccc.....
+.....ccDDDDDDcc.....
+.....ccccDDDDDD.....
+....BBBBBBBBBBBB....
+....BBBBBBBBBBBB....
+FFFFFFFFFFFFFFFFFFFF
+
+== eiffel-tower | 20 | Eiffel Tower | drawn
+a #8a6a4a
+b #e8d8c0
+--
+.........AA.........
+.........AA.........
+.........AA.........
+........AAAA........
+........AAAA........
+........AAAA........
+.......AAAAAA.......
+.......AbAAbA.......
+.......AAAAAA.......
+......AAAAAAAA......
+......AAAAAAAA......
+......AAA..AAA......
+.....AAA....AAA.....
+.....AAA....AAA.....
+....AAAAAAAAAAAA....
+...AAAAAAAAAAAAAA...
+...AAAAA....AAAAA...
+..AAAA........AAAA..
+..AAA..........AAA..
+.AAAA..........AAAA.
+
+== earth-americas | 20 | The Americas | twemoji:1f30e
+a #88c9f9
+b #5c913b
+--
+.......AAAAAA.......
+.....bAAbbbbAAA.....
+...bbbbbbbbAAAAAA...
+..bbbbbbbbbAbbAAAA..
+..AAbbbbbbbbbbbAAA..
+.AAAbbbbbbbbbbAAAAA.
+.AAAbbbbbbbbAAAAAAA.
+AAAAAbbbbbbbAAAAAAAA
+AAAAAAbbbAAAAAAAAAAA
+AAAAAAAbbAAAAAAAAAAA
+AAAAAAAAbbAAAAAAAAAA
+AAAAAAAAAAAbbbbAAAAA
+AAAAAAAAAAAbbbbbAAAA
+.AAAAAAAAAbbbbbbbAA.
+.AAAAAAAAAAbbbbbAAA.
+..AAAAAAAAAAbbbbAA..
+..AAAAAAAAAAbbbAAA..
+...AAAAAAAAAbbAAA...
+.....AAAAAAbAAA.....
+.......AAAAAA.......
+
+== hindu-temple | 20 | Hindu temple | twemoji:1f6d5
+a #ff8044
+b #662113
+c #c7521e
+d #ffa06c
+e #292f33
+--
+..........AA........
+..........AAA.......
+..........AAA.......
+.........bb.........
+.........bb.........
+.........AA.........
+.........CC.........
+........CbbC........
+........CbbC........
+........CbbC........
+.......AAAAAA.......
+......CCCbbCCC......
+......CCbbbbCC......
+.....CCCbbbbCCC.....
+.....AAADDDDAAAC....
+...CCCCCbbbbCCCCC...
+...AAAADDDDDDAAAA...
+.CCCCCCeeeeeeCCCCCC.
+.CCCCCCeeeeeeCCCCCC.
+AAAAAADDDDDDDDAAAAAA
+
+== leaning-tower | 20 | Leaning Tower of Pisa | drawn
+a #d9c7a3
+b #6b5a3e
+c #4a3520
+d #6da544
+--
+............AAAAA...
+............AbAbA...
+............AAAAA...
+..........AAAAAAAA..
+..........AbAbAbAA..
+..........AbAbAbAA..
+.........AAAAAAAA...
+.........AbAbAbAA...
+.........AbAbAbAA...
+........AAAAAAAA....
+........AbAbAbAA....
+........AbAbAbAA....
+.......AAAAAAAA.....
+.......AbAbAbAA.....
+.......AbAbAbAA.....
+......AAAAAAAA......
+......AAAccAAA......
+......AAAccAAA......
+DDDDDDDDDDDDDDDDDDDD
+D.DDD.DD.DDDD.DDD.DD
+
+== luggage | 20 | Rolling luggage | twemoji:1f9f3
+a #292f33
+b #ccd6dd
+c #4289c1
+d #5dadec
+e #f5f8fa
+f #2a6797
+g #8a96a3
+--
+.......A....A.......
+.......B....B.......
+.......B....B.......
+....CCCCCCCCBCCC....
+...CCCCCCCCCCCCCC...
+...CdeFFFFFFFFFdC...
+...CddddddddddddC...
+...CddddddddddddC...
+..ACddddddddddddC...
+..ACCCCCCCCCCCCCC...
+..ACdeFFFFFFFFFdC...
+..ACddddddddddddC...
+..ACddddddddddddC...
+...CddddddddddddC...
+...CddddddddddddC...
+...CddddddddddddC...
+...CCCCCCCCCCCCCC...
+...AA.........AA....
+...AA..........A....
+GGGGGGGGGGGGGGGGGGGG
+
+== desert | 20 | Desert | twemoji:1f3dc
+a #ffcc4d
+b #ffac33
+c #77b255
+d #3e721d
+e #f4900c
+f #ffe8b6
+--
+...AAA..............
+..ABbbA.............
+..bbbbb.............
+..ABbbb.....CC......
+..AbbbA....DCCC.....
+...AAA.....CCCCC....
+........CC.CCCCD....
+........CCCCCCCC....
+........CCCCCCCC....
+......b.CCCCCCCCCCC.
+.....bbbCCCCCCCCCCC.
+....bbbbCCCCCCCCCCC.
+...bebbbCCCCCCCCCCC.
+..bbbbbbbDCCCCCCCCC.
+..bbbbbbbbbCCCCCCC..
+.bbbbbbbbFFCCCCCFFF.
+FFFFFFFFFFFCCCCCFFFF
+FFFFFFFFFFFCCCCFFFFF
+FFFFFFFFFFFFFFFFFFFF
+.FFFFFFFFFFFFFFFFFF.
+
+== snow-globe | 20 | Snow globe | drawn
+a #39424e
+b #5b9fd4
+c #ffffff
+d #8fd08a
+e #ffb3a6
+f #ffe0b0
+g #d64545
+h #ffd166
+--
+......AAAAAAAA......
+....AABBBBBBBBAA....
+...ABBBBcBBBBBBBA...
+..ABBcBBBBBBcBBBBA..
+.ABBBBBBBdBBBBBcBBA.
+.ABBBcBBdddBBcBBBBA.
+ABBBBBBBdddBBBBBBBBA
+ABcBBBBdddddBBBBcBBA
+ABBBBBBBdddBBeBBBBBA
+ABBBcBdddddddBeBBcBA
+ABBBBBBdddddBeeeBBBA
+ABBBBBdddddddfffBBBA
+.ABBcBBBBdBBBfBfBBA.
+.AcccccccdcccfBfccA.
+..AccccccccccccccA..
+...AAccccccccccAA...
+...GGGGGGGGGGGGGG...
+..GGGhhGGGhhGGGhhG..
+.GGGGGGGGGGGGGGGGGG.
+.GGGGGGGGGGGGGGGGGG.
+
+== treehouse | 20 | Treehouse | drawn
+a #5c913b
+b #c0392b
+c #f4e2bd
+d #4a2f20
+e #8a5a3b
+--
+....AAAAAAAAAA......
+...AAAAAAAAAAAAAA...
+..AAAAAAAAAAAAAAAA..
+.AAAAAAAABAAAAAAAAA.
+.AAAAAAABBBAAAAAAAA.
+AAAAAAABBBBBAAAAAAAA
+AAAAAABBBBBBBAAAAAAA
+.AAAABBBBBBBBBAAAAA.
+..AAAcccccccccAAAA..
+...AAcDDccDDccAAA...
+....AcDDccDDccAA....
+.....cccccDDcc......
+...EEEEEEEEEEEEE....
+...E..EEEE..D..D....
+......EEEE..DDDD....
+......EEEE..D..D....
+......EEEE..DDDD....
+......EEEE..D..D....
+.....EEEEEE.DDDD....
+AAAAAAAAAAAAAAAAAAAA
 
 == japanese-castle | 20 | Japanese castle | twemoji:1f3ef
 a #99aab5
@@ -53,3 +1826,420 @@ e #d99e82
 .EEEEEEEEEEEEEEEEEE.
 EEEEEEEEEEEEEEEEEEEE
 
+== colosseum | 20 | Colosseum | drawn
+a #ffc533
+b #d1a566
+c #5e4426
+d #a8835a
+--
+AA..................
+AaA.................
+AA..................
+........BBBBBBBBBBB.
+....BBBBbCbCbCbCbbB.
+..BBCbCbbbbbbbbbbbB.
+.BbbbbbbCCbCCbCCbbbB
+.BCCbCCbCCbCCbCCbCCB
+.BCCbCCbCCbCCbCCbCCB
+BbbbbbbbbbbbbbbbbbbB
+BCCbCCbCCbCCbCCbCCbB
+BCCbCCbCCbCCbCCbCCbB
+BCCbCCbCCbCCbCCbCCbB
+BbbbbbbbbbbbbbbbbbbB
+BCCbCCbCCbCCbCCbCCbB
+BCCbCCbCCbCCbCCbCCbB
+BCCbCCbCCbCCbCCbCCbB
+BbbbbbbbbbbbbbbbbbbB
+.BbbbbbbbbbbbbbbbbB.
+DDDDDDDDDDDDDDDDDDDD
+
+== carousel-horse | 20 | Carousel horse | twemoji:1f3a0
+a #ffcc4d
+b #f4900c
+c #dd2e44
+d #ccd6dd
+e #1c6399
+f #3b94d9
+g #8899a6
+--
+.......AA...........
+.......BB...........
+..CC...BA...........
+DCCCC..AA...........
+DdEdCC.BB...........
+DddddC.AA...........
+EEDDdD.AB...........
+DD.DdBBBB.FFDD.CCC..
+...DBBFEEFFFdDD..CC.
+...BBdFffffFddDD.CC.
+...BdddFFFFFdddD.CC.
+..DDdddddddddddD.C..
+DDDDDDDDDDDDDDdD....
+DdG....AA....DDDD...
+DGG....AB......DDD..
+DDGG...BB.......GD..
+.D.....AA.......GG..
+.......BB........GDD
+.......BA..........D
+.......A............
+
+== synagogue | 20 | Synagogue | twemoji:1f54d
+a #292f33
+b #a7a9ac
+c #67757f
+d #ffcc4d
+e #d1d3d4
+--
+.........AA.........
+........AAAA........
+.......AAbbAA.......
+......AAbbbbAA......
+.....AAbbCCbbAA.....
+.....AbCCddCCbA.....
+.....bbddCCddbb.....
+.....bbddCCdCbb.....
+..CCCbbddCCddbbCCC..
+.CCCCCbCCddCCbCCCCC.
+AAAAAAbbbCCbbbAAAAAA
+AAAAAAbbbbbbbbAAAAAA
+.EEEEEbbbbbbbbEEEEE.
+.ECCEEbbbbbbbbEECCE.
+.ECCEEbbbCCbbbEECCE.
+.ECCEEbbCCCCbbEECCE.
+.EEEEEbbCCCCbbEEEEE.
+.EEEEEbbCCCCbbEEEEE.
+.EEEEEbbCCCCbbEEEEE.
+.EEEEEEEEEEEEEEEEEE.
+
+== control-tower | 20 | Control tower | drawn
+a #39424e
+b #d64545
+c #9fd4f0
+d #a9b2bb
+e #39424e
+f #6da544
+g #ffffff
+--
+.........AA.........
+.........AA.........
+........AAAA........
+....BBBBBBBBBBBB....
+...AAAAAAAAAAAAAA...
+..AccAccAccAccAccA..
+..AccAccAccAccAccA..
+...AcAccAccAccAcA...
+...AAAAAAAAAAAAAA...
+....AAAAAAAAAAAA....
+......DDDDDDDD......
+......DDeDDeDD......
+......DDDDDDDD......
+......DDeDDeDD......
+......DDDDDDDD......
+......DDeDDeDD......
+......DDDDDDDD......
+.....DDDDDDDDDD.....
+FFFFFFFFFFFFFFFFFFFF
+FFggFFggFFFFggFFggFF
+
+== camping | 20 | Campsite | twemoji:1f3d5
+a #5c913b
+b #e1e8ed
+c #3e721d
+d #ffcc4d
+e #f4900c
+f #ffe8b6
+g #292f33
+h #662113
+i #78b159
+--
+..............A.....
+.....BB......AAA....
+...BBBBB....ACCAA...
+.BBBBBBBB...AAAAA...
+.BBBBBBBB...ACCCA...
+..BBBBBB...ACAAAC...
+...........AACCCAA..
+...........CCCACCC..
+..........AAAAAAAAA.
+.....DeeeeeeeCCCCCA.
+.....DDeeeeeeCACCCC.
+....DfDeeeeeeAAAAAAA
+....DGDeeeeeeeHH....
+...DDGfDeeeeeeHH....
+...DfGfDeeeeeeeH....
+..DDfGfDDeeeeeeHII..
+IIDffGffDeeeeeeeIII.
+IIDffGGfDeeeeeeeIIII
+IIIIIIIIIIIIIIIIIIII
+.IIIIIIIIIIIIIIIIII.
+
+== hammock | 20 | Hammock | drawn
+a #4f8f3a
+b #a8683a
+c #d64545
+d #ffd9d4
+e #e8c27a
+--
+.AAA.AAA....AAA.AAA.
+AAAAAAAAA..AAAAAAAAA
+AA.ABA.AA..AA.ABA.AA
+A..ABA..A..A..ABA..A
+...BB..........BB...
+...BB..........BB...
+...BB..........BB...
+...BBCC.......CBB...
+...BB.C......C.BB...
+...BB..CC..CC..BB...
+...BB..CCddCC..BB...
+...BB...CCCC...BB...
+...BB..........BB...
+...BB..........BB...
+..BBB..........BBB..
+..BBB..........BBB..
+.BBBB..........BBBB.
+EEEEEEEEEEEEEEEEEEEE
+EEEEEEEEEEEEEEEEEEEE
+EE.EEEE.EEEE.EEEE.EE
+
+== waterfall | 20 | Waterfall | drawn
+a #4f8f3a
+b #6b7280
+c #d6effb
+d #3b9be0
+e #a9b2bb
+f #9fd4f0
+--
+.AA...........AAA...
+AAAA.........AAaAA..
+BbbBBBCDCCDCCBbBbBBB
+BbbbbBcDccDccBbbbbbB
+BbbebBcDcccccBbbebbB
+BBbbbBccccDccBbbbbBB
+.BbbbBcDccDccBbbbbB.
+.BbebBcDccDccBbebbB.
+.BBbbBcDcccccBbbbBB.
+..BbbBccccDccBbbbB..
+..BbbBcDccDccBbbbB..
+..BBeBcDccDccBbeBB..
+...BbBcDcccccBbbB...
+...BBccccccDccBbB...
+..FFffffffffffffFF..
+.FFccfffccffccfffF..
+DDDDDdddDDDDDDddDDDD
+DDccDdddDcccDddDccDD
+DdDDdDDddDDDdDDdDDdD
+DDDDDCCDDDDDDCCDDDDD
+
+== stadium | 20 | Stadium | twemoji:1f3df
+a #66757f
+b #dd2f45
+c #226798
+d #e9eff3
+e #7450a0
+f #5c903f
+g #ccd6dc
+--
+......A.....b.......
+......CCC...BB......
+.BBB..A..........CC.
+.BB...A..........C..
+.A....A.............
+.A...DDDDDDDDD......
+.ADDDeeDeeeeDDDDDD..
+.DDDeeeDeeeeDeeeDDD.
+DDeDeeeeeeeeDeeeDeDD
+DeeeDeDDDffDDDeDeeeD
+GDeeeDffffffffDeeeDG
+GGGeeffffffffffeeGGG
+GGGGGGGffffffGGGGGGG
+GGGGGGGGGGGGGGGGGGGG
+GAAGGGGGAAAAGGGGGAAG
+GAAGAAGGAAAAGGAAGAAG
+GAAGAAGAAAAAAGAAGAAG
+.AAGAAGAAAAAAGAAGAA.
+..AGAAGAAAAAAGAAGG..
+.....AGAAAAAAGA.....
+
+== playground-slide | 20 | Playground slide | twemoji:1f6dd
+a #aeb3b2
+b #dd551f
+c #fa8948
+d #faa572
+e #fac19c
+--
+........AaA.........
+........A.A.........
+...A.A..BCA.........
+...C.A..BBBC........
+...BCCDDDDDBC.......
+...BBBCDDDDBBC......
+..A.BBBCEEEEBC......
+..AA..BBEEEEEBC.....
+..A..ABBCEEEEBB.....
+..AA...BBCEEEEBC....
+.A...AABBCEEEEBB....
+.AAA..A.BBCEEEEBC...
+.....a..BBBEEEEBBC..
+AAAA.....BBCEEEEBB..
+A.........BBEEEEDBBC
+..........BBBCDDDDBB
+..........ABBBCDDDDD
+..........A.BBCDD..A
+..............A.....
+..............A.....
+
+== desert-island | 20 | Desert island | twemoji:1f3dd
+a #3e721d
+b #ffcc4d
+c #ffac33
+d #5c913b
+e #d99e82
+f #c1694f
+g #f4900c
+h #3b88c3
+i #88c9f9
+--
+...............AAA..
+..BCCB...AAA..AAAAA.
+.BCccCB.AAAAAAAD....
+.BcccCB...DddDDDDD..
+.BCccC...DDDDE.DDDD.
+..BCCB..DDDD.EF..DD.
+........DDD..EE...D.
+........DD...FF.....
+........DD...EE.....
+........D....FF.....
+.............EE.....
+............EFF.....
+............EeE.....
+......GGGGGGFfF.....
+....GGGgggggggGGG...
+.HHIGGggggggggggGGI.
+HHhhiiGggggggggGiiHH
+HHhhhhHHHHHHHHHHhhHH
+.HHHHHhhhhhhhhHHHHH.
+.....HHHHHHHHHH.....
+
+== house-with-garden | 20 | House with a garden | twemoji:1f3e1
+a #66757f
+b #77b255
+c #ffe8b6
+d #a0041e
+e #55acee
+f #c1694f
+g #ffcc4d
+h #5c913b
+--
+...........a........
+..........AAA.......
+..B......AAccA......
+..BB.DD.AAcccca.....
+.BBB.DDAAcccccAA....
+.BBBBDDAccccccAAA...
+.BBBBAAccccccaccAA..
+BBBBBAcccccCAcCccAA.
+BBBBAccccccAccccccA.
+BBBBcccEEcccccEEccc.
+BBBBcccEEEccccEEccc.
+BBBBcccEEcccccEEccc.
+BBBBccccccccccccccc.
+.BBBccccccccccccccc.
+..BBccccFccccccEccc.
+..G.BccFFFccccEEccBB
+..G.BBcFFFccccEEccBB
+..G.BBcFFFccccccccBB
+HHHHHHHHHHHHHHHHHHHH
+HHHHHHHHHHHHHHHHHHHH
+
+== house-buildings | 20 | Village | twemoji:1f3d8
+a #292f33
+b #66757f
+c #ffcc4d
+d #ffe8b6
+e #662113
+f #3b88c3
+g #55acee
+h #c1694f
+--
+...............AA...
+.....AA.......AAAA..
+....AAAA...BB.ACCAA.
+...AACCAA.BBBBCCCCA.
+..AACCCCABBddBCCCCC.
+.AACCCCCBBddddBeefC.
+AACCCCCCBdddddBBeCC.
+ACCCCCCBdddDDBddBfC.
+.CffCeBdddddBdddBBC.
+.CffCBBddddBBddddBBA
+.CCfCeddGGddddGGdd..
+.CffCeddGGddddGGdd..
+.CCCCeddGGddddGGdd..
+.CCCCedddddddddddd..
+.AAAAAdddddddddddd..
+......ddHHddddGGdd..
+......ddHHddddGGdd..
+......ddHHddddGGdd..
+......ddHHdddddddd..
+.....BBBBBBBBBBBBBB.
+
+== world-map | 20 | World map | twemoji:1f5fa
+a #ccd6dd
+b #e1e8ed
+c #55acee
+d #88c9f9
+e #5c913b
+f #77b255
+--
+.A.........BBAA.....
+AAAAA...BBBBBcAAAA..
+AcccAAABBBdddccccAAA
+AccccccddddddEcccccA
+AccccccdddFFFEEEcccA
+AcEEEEcdddFFFEEEEEcA
+AccEEEcddFdFFEEEEccA
+AccEEEEddFdFFEEEEccA
+AccEEEEddFFFFcEEcccA
+AcccEccdFFFFFccccccA
+AccccccdddFFdccccccA
+AcccccEFdddFdcccEccA
+AcccccEFdddddcceEccA
+AcccccEFdddddcccEEcA
+AcccccEddddddccccccA
+AcccccEddddddccccccA
+.AAccccdddBBBAAAcccA
+..AAAAcBBBB....AAAAA
+.....AAB..........A.
+....................
+
+== fountain | 20 | Fountain | twemoji:26f2
+a #3b94d9
+b #1c6399
+c #88c9f9
+d #e1e8ed
+e #aab8c2
+f #3b88c3
+g #f2f9ff
+h #bbddf5
+i #50a5e6
+j #99aab5
+--
+....AAAA...B........
+..Aa...AA...BBBB....
+..A..C...A.BB..BB...
+.AA......AB......b..
+.A.....B.AA......BB.
+.....BBBBAA.......B.
+....BB...AACCC......
+.A..B....AC..CC...B.
+....B....AA...C.....
+....BDDDDAADDDCC....
+..DDeeeeeAAeeeeDDD..
+.DeeeeFgFAAFFFheeeD.
+DDeFFFFieeeeiFFFFeDD
+DDFFFiiiiDDiiiiFFFDD
+jDDFFFFiiiiiiFFFFDDj
+jjjjDDDFFFFFFDDDjjjj
+jjjjjjjjjjjjjjjjjjjj
+.jjjjjjjjjjjjjjjjjj.
+..jjjjjjjjjjjjjjjj..
+.....jjjjjjjjjj.....
